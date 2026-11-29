@@ -1,6 +1,6 @@
 {
- "corrida": "2026-11-28T18:42:55Z",
- "total": 74,
+ "corrida": "2026-11-29T19:03:02Z",
+ "total": 77,
  "ofertas": [
   {
    "id": "getonboard:full-stack-engineer-typescript-react-dynamic-devs-santiago-d476",
@@ -433,6 +433,30 @@
     "+2 TypeScript",
     "+4 .NET / C#",
     "+2 Remoto"
+   ],
+   "idioma": "en",
+   "estado": ""
+  },
+  {
+   "id": "remoteok:1138238",
+   "fuente": "RemoteOK",
+   "titulo": "Senior Full-stack Engineer (React/Node) (Backend-Focused) - Real Estate  - Brazil/Remote",
+   "empresa": "Truelogic Software",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-react-node-backend-focused-real-estate-brazil-remote-truelogic-software-1138238",
+   "ubicacion": "Latin America",
+   "salario": "",
+   "publicado": "2026-11-28",
+   "descripcion": "About Truelogic At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, weâve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping them achieve their digital transformation goals. Our team of 600+ highly skilled tech professionals, based in Latin America, drives digital disruption by partnering with U.S. companies on their most impactful projects. Whether collaborating with Fortune 500 giants or scaling startups, we deliver results that make a difference. By applying for this position, youâre taking the first step in joining a dynamic team that values your expertise and aspirations. We aim to align your skills with opportunities that foster exceptional career growth and success while contributing to transformative projects that shape the future. Our Client This company is far more than a traditional real estate brokerage â it is a tech-powered media company reinventing how real estate is bought, sold, and experienced, combining elite sales talent, cutting-edge technology, and world-class content creation to build a completely new industry approach; its ecosystem spans luxury residential real estate, a powerful education platform, and an in-house creative agency, forming a vertically integrated model that is reshaping the real estate landscape, while offering engineers the opportunity to join an organization that treats technology as a core strategic differentiator, empowers small, autonomous, high-impact teams with full ownership, and values great design, clean code, and exceptional user experience, all within a company that is actively building the future of real estate. Job Summary We are seeking a highly skilled Senior Full-Stack Engineer to join a high-impact fintech-focused engineering team building resilient, scalable, and data-intensive systems. This role requires deep expertise across the full stack, from designing PostgreSQL schemas and distributed backend services to delivering polished React/Next.js user experiences. The ideal candidate is a systems thinker who values reliability, operational excellence, and clean architecture, with experience handling complex financial workflows, asynchronous event processing, and high-stakes transactional data. You will work in a fast-paced environment with strong ownership, leveraging AI-assisted development tools and modern engineering practices to deliver robust production-grade solutions. Responsibilities Own the full lifecycle of product features, from database schema design and backend implementation to frontend delivery and production monitoring. Design, build, and maintain scalable event-driven and distributed systems with strong guarantees around reliability and data consistency. Develop and optimize complex PostgreSQL queries, migrations, and transactional workflows for high-performance financial operations. Build resilient integrations with third-party systems using webhooks, queues, retry mechanisms, and reconciliation processes. Implement reliability engineering patterns including idempotency, dead-letter queues (DLQs), outbox patterns, and fault-tolerant processing. Create responsive and high-quality user interfaces using React and Next.js. Contribute to architectural decisions and continuously improve system scalability, observability, and operational excellence. Leverage AI-assisted development tools such as Claude Code or similar platforms to improve engineering productivity and accelerate delivery. Participate in code reviews, mentor engineers, and promote best practices for handling sensitive financial and transactional data. Collaborate cross-functionally with product, design, and engineering stakeholders to deliver exceptional user experiences. Implement and maintain observability and monitoring solutions using tools such as Datadog or OpenTelemetry. Contribute to infrastructure automation and cloud resource m",
+   "tags": [
+    "exec"
+   ],
+   "puntaje": 44,
+   "motivos": [
+    "+3 React",
+    "+3 Fullstack",
+    "+1 Node",
+    "+2 Remoto",
+    "+2 Región accesible"
    ],
    "idioma": "en",
    "estado": ""
@@ -1119,7 +1143,7 @@
    "url": "https://www.getonbrd.com/jobs/backend-developer-python-django-hedgeapple-remote",
    "ubicacion": "Remote (fully_remote)",
    "salario": "3.000 - 5.000",
-   "publicado": "2026-11-28",
+   "publicado": "2026-11-29",
    "descripcion": "Required: 3+ years of professional experience with Python and Django. Strong juniors with real Django projects are welcome too. Comfortable with PostgreSQL or other SQL databases, REST APIs and Git Good spoken and written English. We work mostly through chat and short calls. At least 4 hours a day overlapping with US Central time Able to work independently, take ownership of your work and communicate clearly when you're blocked Nice to have: E-commerce experience (catalogs, checkout, payments, order flows) Experience building with LLM APIs or using AI coding tools like Claude Code, Cursor or Copilot Experience with Celery, Docker or automated testing (pytest) Experience integrating with third-party APIs or importing large product datasets As our Backend Developer, you'll build and maintain the Django and PostgreSQL platform that runs our e-commerce business. You'll work closely with our lead developers, who review your code and guide technical decisions, and directly with the owner on priorities and new features. Your responsibilities: Build and maintain backend features for products, orders, checkout, vendor integrations and reporting Help build our new HedgeApple website on our own Django platform Build AI features into our systems, such as product data, search and automations, using LLM APIs like Claude Write clean, tested code and take part in pull request reviews How we'll measure success: In your first 30 days, you've learned our codebase and shipped your first changes to production You deliver features reliably, with few bugs, and communicate clearly about progress and blockers Over time, you own whole parts of our platform and help us move faster as a small team E-commerce experience (catalogs, checkout, payments, order flows) Experience building with LLM APIs or using AI coding tools like Claude Code, Cursor or Copilot Experience with Celery, Docker or automated testing (pytest) Experience integrating with third-party APIs or importing large product datasets from vendors Some front-end experience (React or Django templates), enough to work across the stack when needed Fully remote Flexible schedule: just keep at least 4 hours of overlap with US Central time Long-term role: a stable, ongoing position with a growing business, not a short-term project Paid in USD, monthly Real ownership: your work goes live quickly, and you'll help shape a modern e-commerce platform from the inside Work with AI: we use AI tools every day and give you room to build with them Small, friendly team with direct access to the owner and no bureaucracy",
    "tags": [],
    "puntaje": 16,
@@ -1627,6 +1651,46 @@
    "puntaje": 8,
    "motivos": [
     "+2 Remoto"
+   ],
+   "idioma": "en",
+   "estado": ""
+  },
+  {
+   "id": "remoteok:1138237",
+   "fuente": "RemoteOK",
+   "titulo": "Senior Data Engineer - Real Estate",
+   "empresa": "Truelogic Software",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-data-engineer-real-estate-truelogic-software-1138237",
+   "ubicacion": "Latin America",
+   "salario": "",
+   "publicado": "2026-11-28",
+   "descripcion": "About Truelogic At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, weâve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping them achieve their digital transformation goals. Our team of 600+ highly skilled tech professionals, based in Latin America, drives digital disruption by partnering with U.S. companies on their most impactful projects. Whether collaborating with Fortune 500 giants or scaling startups, we deliver results that make a difference. By applying for this position, youâre taking the first step in joining a dynamic team that values your expertise and aspirations. We aim to align your skills with opportunities that foster exceptional career growth and success while contributing to transformative projects that shape the future. Â Our Client A tech-forward real estate brokerage headquartered in New York that grew from a top-ranked sales team into a full-service firm. The company combines traditional brokerage services with in-house media production, branding and a proprietary marketing technology platform, redefining how listings reach buyers in a fast-changing market. Job Summary Weâre looking for a hands-on Senior Data Engineer to build the pipelines behind our clientâs data advantage: listing data from dozens of MLS feeds, conversations from its AI assistant, and the deal outcomes that tie them together. Reporting to the Principal Data Engineer in a small, growing and AI-forward data team, youâll own the ingestion of new data sources, make the listings pipeline failover-safe, and backfill years of listing history into the lakehouse. This is a hands-on individual contributor role for someone who enjoys building reliable systems from messy real-world data and uses AI tools to do it faster. Â Responsibilities Build and run ingestion for new data sources, including additional MLS feeds, listing data partners, and public and private records. Make the listings pipeline reliable: CDC that survives database failovers, freshness monitoring, and alerting when feeds lag. Backfill three years of historical listing data into the lakehouse and build the archival access patterns that read from it. Build raw, cleaned and modeled layers in dbt, including normalization across feeds and entity resolution for properties, agents and offices. Add tests, data contracts and drift detection across roughly 160 listing fields, respecting each MLSâs data-use rules. Model AI assistant conversations, product events and deal outcomes so product and leadership can measure whatâs working. Help consolidate and right-size the ClickHouse footprint for cost and performance. Write specs before code and use AI coding tools daily to move faster. Â Qualifications and Job Requirements 5+ years of data engineering experience building production pipelines. Strong SQL and Python; working knowledge of TypeScript is a plus. Hands-on Postgres experience, including logical replication or CDC. Experience with an analytical database (ClickHouse preferred; Snowflake, BigQuery or Redshift are also a fit). Experience with dbt, building tested and documented models. Experience with lakehouse or object-storage formats (Parquet, Iceberg, Delta). Experience normalizing messy, inconsistent third-party data into a reliable model. Daily, practical use of AI coding assistants. Â What We Offer 100% Remote Work: Enjoy the freedom to work from the location that helps you thrive. All it takes is a laptop and a reliable internet connection. Highly Competitive USD Pay: Earn an excellent, market-leading compensation in USD, that goes beyond typical market offerings. Paid Time Off: We value your well-being. Our paid time off policies ensure you have the chance to unwind and recharge when needed. Work with Autonomy: Enjoy the freedom to manage your time as long as the work gets done. Focus on results, not the clock. Wo",
+   "tags": [
+    "exec"
+   ],
+   "puntaje": 8,
+   "motivos": [
+    "+2 Región accesible"
+   ],
+   "idioma": "en",
+   "estado": ""
+  },
+  {
+   "id": "remoteok:1138236",
+   "fuente": "RemoteOK",
+   "titulo": "Senior Data Engineer - Real Estate - Brazil",
+   "empresa": "Truelogic Software",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-data-engineer-real-estate-brazil-truelogic-software-1138236",
+   "ubicacion": "Latin America",
+   "salario": "",
+   "publicado": "2026-11-28",
+   "descripcion": "About Truelogic At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, weâve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping them achieve their digital transformation goals. Our team of 600+ highly skilled tech professionals, based in Latin America, drives digital disruption by partnering with U.S. companies on their most impactful projects. Whether collaborating with Fortune 500 giants or scaling startups, we deliver results that make a difference. By applying for this position, youâre taking the first step in joining a dynamic team that values your expertise and aspirations. We aim to align your skills with opportunities that foster exceptional career growth and success while contributing to transformative projects that shape the future. Â Our Client A tech-forward real estate brokerage headquartered in New York that grew from a top-ranked sales team into a full-service firm. The company combines traditional brokerage services with in-house media production, branding and a proprietary marketing technology platform, redefining how listings reach buyers in a fast-changing market. Job Summary Weâre looking for a hands-on Senior Data Engineer to build the pipelines behind our clientâs data advantage: listing data from dozens of MLS feeds, conversations from its AI assistant, and the deal outcomes that tie them together. Reporting to the Principal Data Engineer in a small, growing and AI-forward data team, youâll own the ingestion of new data sources, make the listings pipeline failover-safe, and backfill years of listing history into the lakehouse. This is a hands-on individual contributor role for someone who enjoys building reliable systems from messy real-world data and uses AI tools to do it faster. Â Responsibilities Build and run ingestion for new data sources, including additional MLS feeds, listing data partners, and public and private records. Make the listings pipeline reliable: CDC that survives database failovers, freshness monitoring, and alerting when feeds lag. Backfill three years of historical listing data into the lakehouse and build the archival access patterns that read from it. Build raw, cleaned and modeled layers in dbt, including normalization across feeds and entity resolution for properties, agents and offices. Add tests, data contracts and drift detection across roughly 160 listing fields, respecting each MLSâs data-use rules. Model AI assistant conversations, product events and deal outcomes so product and leadership can measure whatâs working. Help consolidate and right-size the ClickHouse footprint for cost and performance. Write specs before code and use AI coding tools daily to move faster. Â Qualifications and Job Requirements 5+ years of data engineering experience building production pipelines. Strong SQL and Python; working knowledge of TypeScript is a plus. Hands-on Postgres experience, including logical replication or CDC. Experience with an analytical database (ClickHouse preferred; Snowflake, BigQuery or Redshift are also a fit). Experience with dbt, building tested and documented models. Experience with lakehouse or object-storage formats (Parquet, Iceberg, Delta). Experience normalizing messy, inconsistent third-party data into a reliable model. Daily, practical use of AI coding assistants. Â What We Offer 100% Remote Work: Enjoy the freedom to work from the location that helps you thrive. All it takes is a laptop and a reliable internet connection. Highly Competitive USD Pay: Earn an excellent, market-leading compensation in USD, that goes beyond typical market offerings. Paid Time Off: We value your well-being. Our paid time off policies ensure you have the chance to unwind and recharge when needed. Work with Autonomy: Enjoy the freedom to manage your time as long as the work gets done. Focus on results, not the clock. Wo",
+   "tags": [
+    "exec"
+   ],
+   "puntaje": 8,
+   "motivos": [
+    "+2 Región accesible"
    ],
    "idioma": "en",
    "estado": ""
