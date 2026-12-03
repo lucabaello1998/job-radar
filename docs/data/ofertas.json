@@ -1,6 +1,6 @@
 {
- "corrida": "2026-12-02T08:34:52Z",
- "total": 77,
+ "corrida": "2026-12-03T13:10:23Z",
+ "total": 72,
  "ofertas": [
   {
    "id": "getonboard:full-stack-engineer-typescript-react-dynamic-devs-santiago-d476",
@@ -170,31 +170,6 @@
    "estado": ""
   },
   {
-   "id": "getonboard:software-engineer-full-stack-xintec-santiago-13d8",
-   "fuente": "GetOnBoard",
-   "titulo": "Software Engineer Full-Stack",
-   "empresa": "Xintec",
-   "url": "https://www.getonbrd.com/jobs/software-engineer-full-stack-xintec-santiago-13d8",
-   "ubicacion": "Chile (hybrid)",
-   "salario": "",
-   "publicado": "2026-11-18",
-   "descripcion": "Al menos 7 años de experiencia en desarrollo backend con C#/.NET y 5 años en frontend. Experiencia con .NET moderno y ASP.NET Core, además de mantenimiento de aplicaciones en .NET Framework 4.x. Dominio de React, TypeScript y JavaScript moderno, incluyendo manejo de estado y consumo de APIs. SQL Server avanzado y PostgreSQL intermedio, con experiencia en optimización de consultas, índices y planes de ejecución. Diseño y desarrollo de APIs REST, autenticación, autorización y prácticas de desarrollo seguro. Manejo de Git, Docker y Azure DevOps, incluyendo trabajo con pipelines de integración y despliegue continuo. Disponibilidad para modalidad híbrida ocasional en Santiago. Disponibilidad para incorporarse lo antes posible. Desarrollar requerimientos de los sprints dentro de una célula ágil. Mantener y evolucionar aplicaciones existentes. Elaborar documentación técnica según los estándares internos. Coordinarse directamente con QA y Operaciones. Aplicar buenas prácticas de desarrollo, seguridad y pruebas automatizadas. Experiencia práctica con herramientas como GitHub Copilot, Claude Code, Codex o similares, aplicadas al análisis de código, implementación, refactorización, pruebas y documentación. Capacidad para revisar y validar el código generado, resguardando su calidad, seguridad y el cumplimiento de los estándares del proyecto.",
-   "tags": [],
-   "puntaje": 52,
-   "motivos": [
-    "+3 React",
-    "+2 TypeScript",
-    "+4 .NET / C#",
-    "+3 Fullstack",
-    "+1 SQL",
-    "+1 Azure",
-    "+1 Contenedores",
-    "-2 Híbrido"
-   ],
-   "idioma": "es",
-   "estado": ""
-  },
-  {
    "id": "getonboard:desarrollador-full-stack-react-bc-tecnologia-santiago",
    "fuente": "GetOnBoard",
    "titulo": "Desarrollador Full-Stack React",
@@ -348,32 +323,6 @@
    "estado": ""
   },
   {
-   "id": "getonboard:senior-javascript-developer-leytonmedia-santiago-d2d0",
-   "fuente": "GetOnBoard",
-   "titulo": "Senior JavaScript Developer",
-   "empresa": "LeytonMedia",
-   "url": "https://www.getonbrd.com/jobs/senior-javascript-developer-leytonmedia-santiago-d2d0",
-   "ubicacion": "Chile (hybrid)",
-   "salario": "CLP 3.100 - 4.800",
-   "publicado": "2026-10-29",
-   "descripcion": "5+ años de experiencia como desarrollador/a JavaScript. Dominio de TypeScript, React y Node.js (Express, NestJS o similar). Experiencia con bases de datos relacionales y/o NoSQL (PostgreSQL, MySQL, MongoDB). Experiencia diseñando e integrando APIs. Manejo de Git, testing (Jest, Cypress u otros) y flujos de CI/CD. Experiencia en proyectos de mediana o gran escala. Capacidad de tomar ownership técnico y comunicar decisiones con claridad a equipos técnicos y de negocio. Diseñar, desarrollar y mantener aplicaciones web con React (frontend) y Node.js (backend). Participar en la definición de arquitectura, estándares de código y buenas prácticas del equipo. Construir e integrar APIs REST/GraphQL y servicios de terceros, incluyendo sistemas legados. Realizar code reviews y apoyar técnicamente a otros desarrolladores. Levantar requerimientos junto al Client Manager y traducir necesidades de negocio en soluciones técnicas. Velar por la calidad, seguridad, rendimiento y escalabilidad de las soluciones entregadas. Experiencia en la nube (AWS, GCP o Azure) y Docker. Next.js u otros frameworks SSR. Experiencia liderando técnicamente equipos pequeños o mentoreando. Experiencia en proyectos para clientes corporativos o institucionales. Inglés técnico. Jornada laboral reducida que favorece un balance saludable entre la vida personal y profesional. Programas integrales de bienestar dirigidos al cuidado físico y mental del equipo. cceso a una plataforma de formación con más de 2.000 cursos para potenciar el desarrollo profesional continuo.",
-   "tags": [],
-   "puntaje": 44,
-   "motivos": [
-    "+3 Next.js",
-    "+3 React",
-    "+2 TypeScript",
-    "+1 SSR",
-    "+1 Node",
-    "+1 SQL",
-    "+1 Azure",
-    "+1 Contenedores",
-    "-2 Híbrido"
-   ],
-   "idioma": "es",
-   "estado": ""
-  },
-  {
    "id": "getonboard:lead-frontend-engineer-react-net-niuro-remote",
    "fuente": "GetOnBoard",
    "titulo": "Lead Front-end Engineer (React/.NET)",
@@ -502,6 +451,29 @@
     "+2 TypeScript",
     "+3 Fullstack",
     "+1 Node",
+    "-2 Híbrido"
+   ],
+   "idioma": "es",
+   "estado": ""
+  },
+  {
+   "id": "getonboard:desarrollador-a-fullstack-semisenior-agroprime-santiago",
+   "fuente": "GetOnBoard",
+   "titulo": "Desarrollador/a Full-Stack Semisenior .NET y Angular",
+   "empresa": "Agroprime",
+   "url": "https://www.getonbrd.com/jobs/desarrollador-a-fullstack-semisenior-agroprime-santiago",
+   "ubicacion": "Chile (hybrid)",
+   "salario": "CLP 1.700 - 2.500",
+   "publicado": "2026-12-02",
+   "descripcion": "Buscamos un/a desarrollador/a full stack semisenior que quiera crecer en un dominio exigente, de la mano de un líder técnico senior. 3 años o más de experiencia en desarrollo de software, como full stack con .NET (C#, ASP.NET Core) y Angular (TypeScript). Experiencia con APIs REST, SQL Server y Entity Framework: modelos relacionales, consultas y migraciones. Pruebas automatizadas y revisión de código como parte de tu trabajo diario. Git y trabajo colaborativo. Autonomía en tareas de complejidad media y buena comunicación de avances y riesgos. Stack Backend: C#, .NET, ASP.NET Core, Entity Framework y SQL Server. Frontend: Angular y TypeScript, con PrimeNG y AG Grid. Móvil: Ionic y Capacitor. Nube: Microsoft Azure (App Service, Functions, Storage, Service Bus y monitoreo), Git y Azure DevOps. Desarrollar funcionalidades en frontend, backend y base de datos a partir del diseño y el documento funcional. Implementar reglas de cálculo y validaciones (remuneraciones, bonos, finiquitos) con pruebas unitarias y de integración, sobre todo en lo que toca montos. Construir APIs REST, procesos en segundo plano e integraciones con sistemas externos. Diseñar y optimizar consultas, modelos de datos y migraciones en SQL Server con Entity Framework. Desarrollar la app móvil del trabajador con Ionic y Capacitor. Desplegar y monitorear en Azure con pipelines de CI/CD en Azure DevOps. Diagnosticar y resolver incidencias, incluido producción cuando corresponda. Estimar y planificar en ciclos ágiles junto al líder técnico, producto y diseño. Apps móviles con Ionic o Capacitor. Azure Functions, Service Bus y pipelines en Azure DevOps. Experiencia en remuneraciones, ERP o software con cálculos legales. AG Grid o PrimeNG. Proyectos en entornos agrícolas o industriales. Trabajo híbrido: 3 días remotos y 2 en oficina en Providencia. Seguro de salud complementario. Vacaciones adicionales. Un producto en uso real, con impacto directo en miles de trabajadores de industrias intensivas como agrícola, agroindustria, manufactura. Diseño y documentación completos antes de programar. Aprender de gestión de personas de Chile, Perú, Argentina, Mexico junto a un líder técnico senior. Buen ambiente y oportunidades reales de crecer.",
+   "tags": [],
+   "puntaje": 36,
+   "motivos": [
+    "+2 TypeScript",
+    "+4 .NET / C#",
+    "+3 Fullstack",
+    "+1 SQL",
+    "+1 Azure",
     "-2 Híbrido"
    ],
    "idioma": "es",
@@ -651,28 +623,6 @@
    "estado": ""
   },
   {
-   "id": "remoteok:1138332",
-   "fuente": "RemoteOK",
-   "titulo": "Senior Full-stack Engineer (Python/React) - Advertising",
-   "empresa": "Truelogic Software",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-python-react-advertising-truelogic-software-1138332",
-   "ubicacion": "Latin America",
-   "salario": "",
-   "publicado": "2026-11-29",
-   "descripcion": "About Truelogic At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, weâve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping them achieve their digital transformation goals. Our team of 600+ highly skilled tech professionals, based in Latin America, drives digital disruption by partnering with U.S. companies on their most impactful projects. Whether collaborating with Fortune 500 giants or scaling startups, we deliver results that make a difference. By applying for this position, youâre taking the first step in joining a dynamic team that values your expertise and aspirations. We aim to align your skills with opportunities that foster exceptional career growth and success while contributing to transformative projects that shape the future. Our Client A global digital transformation organization that helps leading enterprises reimagine how they create, manage, and deliver customer experiences by combining technology, creativity, AI, and engineering. Job Summary We are seeking a seasoned Full-Stack Engineer (Python/React) to build and ship applications powering our AI-native digital platforms. In this role, you will work across the entire stack from backend services and data pipelines to polished, production-ready frontend interfaces. You will partner closely with cross-functional teams to prototype rapidly, maintain high technical standards, and help advance how we leverage AI across our development lifecycle. Responsibilities Build, ship, and maintain full-stack applications; translate design concepts and wireframes into polished, production-ready deliverables. Partner with Product, Design, and Engineering to identify requirements, design technical solutions, and deliver high-quality software. Create reusable components and patterns, write clean and testable code, and contribute to technical standards and roadmaps across the stack. Prototype new features quickly, troubleshoot complex systems, and resolve technical issues efficiently. Improve the observability, resilience, and security of our systems. Actively contribute to engineering practices, technical discussions, and help the team innovate using AI-enabled workflows. Qualifications and Job Requirements 6+ years of professional software development experience. Strong focus on Python ; proficiency in writing clean, efficient, and extensible backend services, APIs, and data processing pipelines. Strong, demonstrated experience building production frontend applications using modern frameworks. React is the preferred frontend language. Comfortable leveraging AI-enabled development tools and workflows. Experience orchestrating multi-step AI/agent-driven workflows , paired with strong judgment when reviewing AI-generated code. Deep experience building and consuming APIs , integrating frontend applications with backend services, and connecting third-party systems. Solid grounding in responsive design, accessibility, frontend performance, scalable UI architecture, and backend security. Experience with CI/CD pipelines, Git workflows, automated testing (Pytest and frontend equivalents), containerization, and cloud platforms. What We Offer 100% Remote Work: Enjoy the freedom to work from the location that helps you thrive. All it takes is a laptop and a reliable internet connection. Highly Competitive USD Pay: Earn an excellent, market-leading compensation in USD, that goes beyond typical market offerings. Paid Time Off: We value your well-being. Our paid time off policies ensure you have the chance to unwind and recharge when needed. Work with Autonomy: Enjoy the freedom to manage your time as long as the work gets done. Focus on results, not the clock. Work with Top American Companies: Grow your expertise working on innovative, high-impact projects with Industry-Leading U.S. Companies. Why Youâll Like Working Here A Culture T",
-   "tags": [
-    "exec"
-   ],
-   "puntaje": 32,
-   "motivos": [
-    "+3 React",
-    "+3 Fullstack",
-    "+2 Región accesible"
-   ],
-   "idioma": "en",
-   "estado": ""
-  },
-  {
    "id": "getonboard:full-stack-senior-con-ia-agentes-bc-tecnologia-remote-9cff",
    "fuente": "GetOnBoard",
    "titulo": "Full-Stack Senior con IA & Agentes",
@@ -707,6 +657,27 @@
    "motivos": [
     "+3 React",
     "+4 .NET / C#"
+   ],
+   "idioma": "es",
+   "estado": ""
+  },
+  {
+   "id": "getonboard:software-engineer-neuralworks-santiago-ab3e",
+   "fuente": "GetOnBoard",
+   "titulo": "Software Engineer Full-Stack",
+   "empresa": "NeuralWorks",
+   "url": "https://www.getonbrd.com/jobs/software-engineer-neuralworks-santiago-ab3e",
+   "ubicacion": "Chile (hybrid)",
+   "salario": "",
+   "publicado": "2026-12-02",
+   "descripcion": "Estudios de Ingeniería Civil en Computación o similar. Experiencia como Software Engineer de al menos 3 años en la creación de aplicaciones modernas basadas en Python y frameworks de JavaScript como Next.js, React.js, Vue.js o similar. Habilidad para crear una visión y propuestas de proyectos para alcanzarla y liderar la implementación de las componentes. Buen manejo comunicacional y skills colaborativos. Buen manejo de inglés, sobre todo en lectura donde debes ser capaz de leer un paper, artículos o documentación de forma constante. ¡En NeuralWorks nos importa la diversidad! Creemos firmemente en la creación de un ambiente laboral inclusivo, diverso y equitativo. Reconocemos y celebramos la diversidad en todas sus formas y estamos comprometidos a ofrecer igualdad de oportunidades para todos los candidatos. “Los hombres postulan a un cargo cuando cumplen el 60% de las calificaciones, pero las mujeres sólo si cumplen el 100%.” D. Gaucher , J. Friesen and A. C. Kay, Journal of Personality and Social Psychology, 2011. Te invitamos a postular aunque no cumplas con todos los requisitos. Como Software Engineer, tendrás un rol fundamental en la creación y evolución de productos, desde la investigación y el diseño hasta el desarrollo, pruebas, despliegue y mejora continua. Trabajarás estrechamente con un equipo multidisciplinario, donde serás responsable del producto y sus aplicaciones funcionales que brinden experiencias de usuario intuitivas, accesibles y eficientes. En conjunto con el equipo, definirás cómo el producto debe interactuar con los usuarios, qué características son críticas para resolver problemas del negocio y cómo podemos innovar continuamente para mejorar las funcionalidades existentes. Nos importa el detalle en cada parte del producto, y buscamos software engineers que no solo destaquen técnicamente, sino que también compartan nuestra visión de crear productos que cambien la forma en que nuestros clientes trabajan. Dentro De Tus Funciones, estarán: Diseñar, formular propuestas e implementar soluciones. Trabajar bajo sprints con objetivos claros. Ser parte de reuniones de equipo, presentando ideas, y mostrando tu avance. Documentar las herramientas, tu código y el racional de toma de decisiones y las lecciones aprendidas. Estar a cargo de la operación del producto. Es un trabajo muy dinámico, donde aprenderás de diferentes proyectos, colaborando con un equipo multidisciplinario, trabajando en un ambiente donde la curiosidad, colaboración y empatía son esenciales. Esperamos ver desplegadas tus ganas de aprender y enseñar. Conocimiento en arquitecturas cloud y CI/CD. Experiencia con modelos de machine learning. Experiencia en UX/diseño. MacBook Air M5 o similar Bono por desempeño Bono de almuerzo mensual y almuerzo de equipo los viernes Seguro Complementario de salud y dental Horario flexible Flexibilidad entre oficina y home office Medio día libre el día de tu cumpleaños Financiamiento de certificaciones Inscripción en Coursera con plan de entrenamiento a medida Estacionamiento de bicicletas Vestimenta informal Programa de referidos Salida de “teambuilding” mensual",
+   "tags": [],
+   "puntaje": 28,
+   "motivos": [
+    "+3 Next.js",
+    "+3 React",
+    "+3 Fullstack",
+    "-2 Híbrido"
    ],
    "idioma": "es",
    "estado": ""
@@ -792,23 +763,22 @@
    "estado": ""
   },
   {
-   "id": "getonboard:desarrollador-a-backend-nestjs-typescript-witi-remote",
+   "id": "getonboard:desarrollador-full-stack-java-net-bc-tecnologia-santiago",
    "fuente": "GetOnBoard",
-   "titulo": "Desarrollador/a Back-end (NestJS / TypeScript)",
-   "empresa": "WiTi",
-   "url": "https://www.getonbrd.com/jobs/desarrollador-a-backend-nestjs-typescript-witi-remote",
-   "ubicacion": "Remote (remote_local)",
+   "titulo": "Desarrollador Full-Stack Java / .NET",
+   "empresa": "BC Tecnología",
+   "url": "https://www.getonbrd.com/jobs/desarrollador-full-stack-java-net-bc-tecnologia-santiago",
+   "ubicacion": "Chile (hybrid)",
    "salario": "",
-   "publicado": "2026-11-23",
-   "descripcion": "TypeScript sólido y NestJS/Node. APIs REST bien diseñadas (versionado, validación, idempotencia, manejo de errores). AWS (ECS/EKS/Fargate, S3, SQS/SNS, RDS/DynamoDB o equivalentes). GitHub y pipelines de CI/CD (PRs con revisión, despliegue automatizado). Tests unitarios y de integración, Docker y observabilidad (logs, métricas, trazas). Modelado de datos en SQL y/o NoSQL. Residir en Chile, con disponibilidad para reuniones presenciales en Santiago. Diseñar y desarrollar APIs y servicios backend de la plataforma. Integrar sistemas internos y de terceros (pagos, facturación, datos), cuidando contratos, errores y reintentos. Participar en decisiones de diseño técnico y documentarlas. Operar lo que construyes en producción: monitoreo, incidentes y mejora continua. Trabajar con producto para entender el problema del usuario antes de programar. Mensajería, eventos y colas. Integraciones de pagos, facturación o ERP. Experiencia en e-commerce, marketplace, retail media o ad-tech. Infraestructura como código (Terraform/CloudFormation). Criterio de arquitectura, mentoría y revisión de código. Plan de carrera personalizado. Certificaciones. Cursos de idiomas. Trabajo remoto desde Chile, con disponibilidad para reuniones presenciales en Santiago cuando se requiera.",
+   "publicado": "2026-12-02",
+   "descripcion": "Profesional titulado de Analista Programador, Ingeniería en Informática, Ingeniería Civil Informática o carrera afín. Al menos 2 años de experiencia en proyectos de desarrollo de software. Experiencia en desarrollo Full Stack con Java y .NET. Experiencia con Java/J2EE, JSF, Hibernate, JSP y Apache Camel. Experiencia con C#, .NET Framework, .NET Core / .NET moderno y ASP.NET Core. Experiencia con servidores de aplicaciones Red Hat JBoss EAP, IBM WebSphere u Oracle WebLogic. Experiencia con Angular o AngularJS (desde la versión 1.5.0). Experiencia con bases de datos Oracle (PL/SQL) o SQL Server 2008 en adelante. Conocimientos de APIs y seguridad de servicios. Conocimientos de arquitectura SOA y servicios REST y SOAP. Manejo de control de versiones Git. Experiencia con Eclipse, JBoss Developer Studio, Visual Studio o Visual Studio Code. No encontrarse cursando estudios actualmente. Buscamos un profesional con experiencia en desarrollo y mantenimiento de aplicaciones frontend y backend, orientado a la calidad de los entregables, el trabajo colaborativo y la mejora continua. Proactividad y orientación a resultados. Comunicación efectiva. Trabajo en equipo. Capacidad de autoaprendizaje. Adaptabilidad a nuevos desafíos tecnológicos. Orientación a la calidad y mejora continua. Desarrollar e implementar soluciones de software, siguiendo las especificaciones técnicas y funcionales definidas por el equipo. Participar en el desarrollo y mantenimiento de aplicaciones frontend y backend. Ejecutar pruebas unitarias, revisiones de código y actividades de aseguramiento de calidad. Elaborar y mantener documentación técnica. Participar en la integración de aplicaciones, APIs y servicios. Cumplir con los estándares de desarrollo, seguridad y calidad establecidos por la organización. Identificar y comunicar oportunamente riesgos e impedimentos técnicos. Colaborar con equipos multidisciplinarios, contribuyendo a la mejora continua y al cumplimiento de los compromisos. Red Hat JBoss Fuse. ASP.NET MVC. TypeScript y JavaScript. Manejo de estructuras JSON. NPM, Bower y Gulp.",
    "tags": [],
-   "puntaje": 28,
+   "puntaje": 24,
    "motivos": [
-    "+2 TypeScript",
-    "+1 Node",
+    "+4 .NET / C#",
+    "+3 Fullstack",
     "+1 SQL",
-    "+1 Contenedores",
-    "+2 Remoto"
+    "-2 Híbrido"
    ],
    "idioma": "es",
    "estado": ""
@@ -914,22 +884,23 @@
    "estado": ""
   },
   {
-   "id": "getonboard:back-end-software-engineer-nestjs-cloud-native-aws-witi-remote-f21f",
+   "id": "getonboard:fullstack-developer-tcit-santiago",
    "fuente": "GetOnBoard",
-   "titulo": "Back-end Software Engineer – NestJS | Cloud Native | AWS",
-   "empresa": "WiTi",
-   "url": "https://www.getonbrd.com/jobs/back-end-software-engineer-nestjs-cloud-native-aws-witi-remote-f21f",
-   "ubicacion": "Remote (fully_remote)",
+   "titulo": "Full-Stack Developer",
+   "empresa": "TCIT",
+   "url": "https://www.getonbrd.com/jobs/fullstack-developer-tcit-santiago",
+   "ubicacion": "Chile (hybrid)",
    "salario": "",
-   "publicado": "2026-11-17",
-   "descripcion": "Experiencia desarrollando servicios backend con NestJS, TypeScript y Node.js. Dominio de Modules, Providers, Interceptors, Guards y Custom Decorators de NestJS. Experiencia aplicando tipado estricto, concurrencia y patrones asincrónicos. Experiencia comprobable con Arquitectura Hexagonal, puertos y adaptadores e inversión de dependencias. Experiencia práctica con Domain Driven Design. Experiencia trabajando en entornos Cloud Native sobre AWS. Experiencia con infraestructura como código mediante Terraform. Experiencia con Docker y pipelines de CI/CD mediante GitHub Actions. Experiencia diseñando y optimizando modelos de datos relacionales en MySQL. Experiencia trabajando con DynamoDB y modelado NoSQL. Experiencia implementando soluciones de búsqueda e indexación con Elasticsearch u OpenSearch. Desarrollar y evolucionar servicios backend con NestJS, TypeScript y Node.js. Implementar Modules, Providers, Interceptors, Guards y Custom Decorators. Aplicar tipado estricto, interfaces, concurrencia y patrones asincrónicos. Diseñar soluciones desacopladas mediante Arquitectura Hexagonal, puertos y adaptadores. Aplicar inversión de dependencias para separar dominio, aplicación e infraestructura. Utilizar Domain Driven Design para modelar dominios y definir sus límites. Trabajar con servicios de AWS y analizar recursos desde la consola y mediante AWS CLI. Diseñar soluciones orientadas a eventos mediante SNS, SQS y EventBridge. Crear y mantener infraestructura reproducible con Terraform. Construir y optimizar imágenes Docker utilizando multi-stage builds. Crear pipelines de CI/CD con GitHub Actions para testing, linting y despliegue. Diseñar, modelar y optimizar bases de datos relacionales y NoSQL. Implementar y ajustar soluciones de búsqueda distribuida e indexación. Colaborar con producto y liderazgo técnico, comunicando las decisiones de arquitectura de manera clara. Experiencia en sistemas backend de alta disponibilidad. Experiencia diseñando arquitecturas orientadas a eventos. Conocimiento de Single Table Design en DynamoDB. Experiencia optimizando imágenes Docker mediante multi-stage builds. Manejo de AWS CLI y buenas prácticas para la gestión segura de credenciales. Experiencia trabajando con búsquedas distribuidas y gestión de índices. Experiencia participando simultáneamente en distintas iniciativas de producto. Experiencia en plataformas digitales de retail o e-commerce. En WiTI promovemos un ambiente colaborativo donde la cultura del aprendizaje es parte fundamental. Entre nuestros beneficios están: Plan de carrera personalizado para el desarrollo profesional. Certificaciones para continuar creciendo en tu carrera. Cursos de idiomas, apoyando el desarrollo personal y profesional.",
+   "publicado": "2026-12-02",
+   "descripcion": "Ingeniería en Informática, Ingeniería Civil Informática, Ingeniería en Software o carrera afín. Experiencia en desarrollo de software. HTML, CSS, JavaScript. Fundamentos de React y Node.js Bases de datos SQL básicas. Git y control de versiones Conceptos de testing. Metodologías ágiles. Consumo de APIs. Desarrollar y mantener funcionalidades de software de baja y mediana complejidad, contribuyendo al desarrollo de productos tecnológicos mediante la aplicación de buenas prácticas de programación y el aprendizaje continuo. Desarrollar funcionalidades de software de acuerdo con los requerimientos definidos Corregir errores e incidencias identificadas en las aplicaciones. Realizar pruebas unitarias y validaciones básicas de código Participar en revisiones de código y aplicar buenas prácticas de desarrollo. Documentar funcionalidades y desarrollos realizados. Participar activamente en ceremonias ágiles y actividades de equipo. Mantener y actualizar aplicaciones existentes Participar en actividades de aprendizaje y actualización tecnológica. Deseable experiencia en proyectos",
    "tags": [],
    "puntaje": 24,
    "motivos": [
-    "+2 TypeScript",
+    "+3 React",
+    "+3 Fullstack",
     "+1 Node",
-    "+1 Contenedores",
-    "+2 Remoto"
+    "+1 SQL",
+    "-2 Híbrido"
    ],
    "idioma": "es",
    "estado": ""
@@ -942,7 +913,7 @@
    "url": "https://www.getonbrd.com/jobs/semi-senior-developer-backend-golang-bilingue-23people-remote",
    "ubicacion": "Remote (remote_local)",
    "salario": "2.300 - 2.500",
-   "publicado": "2026-12-01",
+   "publicado": "2026-12-03",
    "descripcion": "Al menos 1 año de experiencia desarrollando con Golang en ambientes productivos. Más de 2 años de experiencia construyendo APIs RESTful y/o gRPC, idealmente en arquitecturas de microservicios. Más de 1 año de experiencia trabajando con AWS, utilizando al menos uno o dos de los siguientes servicios: IAM, Lambda, EKS, Neptune, DynamoDB o RDS. Experiencia trabajando con Docker. Formación en Ingeniería en Informática o carrera afín. Nivel de inglés B2, para colaborar con equipos internacionales. Trabajarás como desarrollador backend en la implementación de modelos de detección de fraude en tiempo real, utilizando principalmente Golang para construir soluciones de alto rendimiento y baja latencia en entornos AWS. Te integrarás a una nueva iniciativa de Equifax LATAM, colaborando con un equipo internacional de Estados Unidos y contando con el acompañamiento técnico de profesionales senior. Participarás en un entorno dinámico y ágil, donde los modelos de detección de fraude evolucionan constantemente. Por eso, será importante tu capacidad de adaptación, autonomía y rapidez para resolver problemas. Buscamos una persona proactiva, colaborativa y con orientación al negocio, que disfrute trabajar en equipo, aportar soluciones y tenga interés en seguir desarrollándose profesionalmente. Desarrollo con Python. Manejo de bases de datos relacionales, grafos o NoSQL. Infraestructura como código y despliegues con Terraform y/o Helm. Métricas, monitoreo y herramientas de visualización, como DataDog. Desarrollo de pipelines de datos y procesos ETL. Despliegue de modelos de Machine Learning utilizando frameworks como Spark MLlib, TensorFlow o Scikit-learn. Certificaciones de AWS. Seguro complementario : Seguro de salud, vida y dental, para que estés protegido. Curso de inglés : En nuestro programa de formación en el idioma, ofrecemos dos modalidades para adaptarnos a tus necesidades y objetivos, con profesores nativos. Reembolso de certificaciones internacionales : Apoyamos el crecimiento profesional, por lo que te reembolsamos el costo de un examen de certificación internacional que quieras realizar. Bono de vacaciones : Recibe una compensación económica por cada semana de vacaciones que tomes. Aguinaldos en fiestas patrias y Navidad : Un bono en septiembre y en diciembre, para que la pases bien con tu familia. Día libre de cumpleaños : Puedes tomarlo el día previo, el mismo día, o el posterior a tu cumpleaños. Mejora tu espacio de trabajo: Te reembolsamos parte del costo de equipar tu home office para que trabajes cómodo y a gusto. Betterfly: App de bienestar que premia tus hábitos saludables con telemedicina, psicología y nutrición, sin costo.",
    "tags": [],
    "puntaje": 20,
@@ -988,6 +959,28 @@
    "motivos": [
     "+3 React",
     "+3 Fullstack",
+    "+1 Contenedores",
+    "-2 Híbrido"
+   ],
+   "idioma": "es",
+   "estado": ""
+  },
+  {
+   "id": "getonboard:desarrollador-a-full-stack-grupo-sud-santiago",
+   "fuente": "GetOnBoard",
+   "titulo": "Desarrollador(a) Full-Stack",
+   "empresa": "GRUPO SUD",
+   "url": "https://www.getonbrd.com/jobs/desarrollador-a-full-stack-grupo-sud-santiago",
+   "ubicacion": "Chile (hybrid)",
+   "salario": "CLP 2.400 - 3.100",
+   "publicado": "2026-12-02",
+   "descripcion": "Título profesional universitario o técnico de nivel superior en informática (Ingeniería Civil Informática, Ejecución en Computación, Analista Programador o afines). Entre 3 y 5 años como desarrollador(a) Full Stack en proyectos en producción. Python: APIs REST con FastAPI (o Flask/Django) y Pydantic, programación asíncrona y diseño por capas. Angular con TypeScript (componentes standalone, servicios, formularios reactivos) y maquetación con Bootstrap o similar. PostgreSQL y SQL escrito a mano: consultas, índices, transacciones y migraciones reversibles. Git, ramas y pull requests en GitHub, y revisión de código propio y de terceros. Pruebas automatizadas: pytest en backend y pruebas unitarias en frontend. Docker y pipelines de CI/CD (GitHub Actions o Jenkins). Integración de APIs de terceros (autenticación, webhooks, manejo de errores y reintentos). Haber integrado al menos un modelo de lenguaje vía API (Gemini, Claude u OpenAI), con manejo de prompts, control de costos y validación de respuestas. Inglés técnico nivel B1 o superior. Trabajo en equipo, pensamiento analítico, orientación al usuario, autonomía y comunicación clara. Reportarás al Líder Técnico, en la Gerencia de Transformación Digital y Operaciones. Desarrollo de nuevos módulos y proyectos (aprox. 55%): construir módulos y mejoras de los sistemas del grupo, desde el diseño técnico hasta producción, respetando la arquitectura común (modelo de datos, permisos por rol y alcance, y auditoría). Integración de desarrollos externos (aprox. 25%): revisar pull requests de proveedores contra criterios de aceptación, probar en QA, resolver la conexión con APIs, sesión y permisos internos, y dejar el código bajo los estándares del área. Soluciones con inteligencia artificial (aprox. 20%): llevar a producción funcionalidades con IA integrando modelos vía API y, junto al Líder Técnico, agentes y herramientas sobre las APIs internas, con control de costos, medición de calidad y confirmación humana para acciones que cambian datos. Preparar tus cambios para despliegue en los pipelines de CI/CD y apoyar el diagnóstico de incidencias en desarrollo, QA y producción. Mantener integraciones con plataformas del grupo como Defontana, Duemint y Unabase. Escribir pruebas automatizadas, trabajar con revisión de código vía pull request y documentar APIs, modelos de datos e integraciones. Aplicar buenas prácticas de seguridad y cumplir la Ley N° 21.719 de protección de datos personales. Integraciones con ERP contables, plataformas de pago o cobranza y facturación electrónica en Latinoamérica. Experiencia en sistemas de gestión empresarial (ERP, CRM, finanzas o tesorería). Modelos de permisos RBAC y sistemas multi-país y multi-sociedad. Azure (App Service, Static Web Apps) y Google Cloud (almacenamiento, BigQuery). Agentes y herramientas sobre APIs (por ejemplo, MCP), RAG con bases vectoriales y evaluación y observabilidad de soluciones con IA. Certificación Azure o Google Cloud, cursos de IA aplicada o metodologías ágiles. Conocimiento de la Ley N° 21.719. Contrato indefinido, jornada completa. Modalidad híbrida en Santiago. Proyectos con alcance regional (Chile, Perú, Colombia y México) e impacto directo en la operación del grupo. Trabajo con IA aplicada en producción y un stack moderno.",
+   "tags": [],
+   "puntaje": 20,
+   "motivos": [
+    "+2 TypeScript",
+    "+3 Fullstack",
+    "+1 SQL",
     "+1 Contenedores",
     "-2 Híbrido"
    ],
@@ -1077,6 +1070,27 @@
    "estado": ""
   },
   {
+   "id": "getonboard:software-engineer-full-stack-xintec-santiago",
+   "fuente": "GetOnBoard",
+   "titulo": "Software Engineer Full-Stack",
+   "empresa": "Xintec",
+   "url": "https://www.getonbrd.com/jobs/software-engineer-full-stack-xintec-santiago",
+   "ubicacion": "Chile (hybrid)",
+   "salario": "",
+   "publicado": "2026-12-02",
+   "descripcion": "Para postular, buscamos un perfil con experiencia comprobable de al menos 4 años como Software Engineer Full Stack o rol similar. Dominio de Java y Spring Boot para desarrollo backend. Experiencia sólida en desarrollo frontend con React . Experiencia comprobable en Google Cloud Platform (GCP) (excluyente). Manejo de APIs REST y bases de datos relacionales . Disponibilidad para modalidad híbrida en Santiago (excluyente). Conocimiento de CI/CD y contenedores ( Docker , Kubernetes ). Disponibilidad para incorporarse lo antes posible . Valoramos especialmente la capacidad de trabajar en equipo, colaborar con negocio y analítica, comunicar bien el avance y tomar responsabilidad sobre la calidad del software. También buscamos criterio para proponer mejoras, respetar buenas prácticas y participar activamente en revisiones de código. Buscamos incorporar a nuestro equipo a un/a Software Engineer Full Stack con experiencia sólida en el desarrollo de aplicaciones end-to-end sobre Google Cloud Platform . El rol forma parte de un equipo de tecnología dentro del rubro de servicios financieros, enfocado en construir y mantener soluciones escalables que soportan procesos críticos del negocio, tanto en backend como en frontend. Diseñar, desarrollar y mantener servicios backend con Java y Spring Boot . Construir y evolucionar interfaces de usuario con React . Desplegar y operar soluciones sobre Google Cloud Platform (GCP) . Integrar aplicaciones con servicios internos, APIs y bases de datos relacionales. Participar en revisiones de código, definición de arquitectura y buenas prácticas de desarrollo. Colaborar con equipos de negocio y analítica para traducir requerimientos en soluciones técnicas escalables. Experiencia previa en industrias reguladas (banca, seguros, servicios financieros). Certificaciones en GCP . Si además has trabajado en contextos de alta criticidad y trazabilidad, y conoces prácticas de desarrollo orientadas a escalabilidad, serás un gran aporte para nuestro equipo. Te ofrecemos: Aguinaldo (bonificación) de fiestas patrias y navidad. Seguro de salud complementario, vida y catastrófico. Caja de compensación Los Andes. Posibilidad de capacitación vinculada a las necesidades de la empresa. Bono de colación (almuerzo). Bono de vacaciones. La posición es híbrida en Santiago, Chile , para que puedas combinar colaboración presencial con trabajo flexible.",
+   "tags": [],
+   "puntaje": 20,
+   "motivos": [
+    "+3 React",
+    "+3 Fullstack",
+    "+1 Contenedores",
+    "-2 Híbrido"
+   ],
+   "idioma": "es",
+   "estado": ""
+  },
+  {
    "id": "getonboard:desarrollador-full-stack-senior-42labs-santiago",
    "fuente": "GetOnBoard",
    "titulo": "Full-Stack Sr (Java, Spring Boot, Angular, Apigee)",
@@ -1084,7 +1098,7 @@
    "url": "https://www.getonbrd.com/jobs/desarrollador-full-stack-senior-42labs-santiago",
    "ubicacion": "Chile (hybrid)",
    "salario": "",
-   "publicado": "2026-11-17",
+   "publicado": "2026-12-02",
    "descripcion": "Para este cargo necesitamos un perfil con experiencia comprobable en desarrollo Full Stack en aplicaciones empresariales . Deberás dominar la construcción y consumo de APIs REST y saber cómo documentarlas correctamente con Swagger/OpenAPI . Requisitos técnicos: Mínimo 4 años de experiencia comprobable utilizando las tecnologías requeridas. Experiencia desarrollando soluciones con Angular 20 y buenas prácticas en TypeScript/JavaScript , HTML5 y CSS3 . Experiencia con Java 17 y Spring Boot para construir servicios backend. Competencia en autenticación y autorización usando OAuth 2.0 , JWT y Bearer Token . Habilidad en integración con sistemas/servicios externos, gestionando consumo, compatibilidades y consideraciones de seguridad. Experiencia trabajando con SQL (principalmente Oracle ) para consultas y modelado orientado a negocio. Manejo de formatos JSON y YAML para intercambio/configuración. Experiencia en Git y uso de CI/CD en pipelines. Experiencias anteriores en el rubro financiero. Estilo de trabajo y habilidades blandas: Alta colaboración y comunicación: nos importa que puedas traducir requerimientos a soluciones claras y alinearte con el equipo. Responsabilidad y orientación a la calidad: propones mejoras y cuidas la mantenibilidad. Autonomía y criterio técnico: sabes resolver con foco en resultados y seguridad. Mentalidad de aprendizaje continuo: disfrutas retroalimentar y recibir feedback. Si te motiva trabajar en un entorno donde la transparencia y la colaboración son la base, este desafío es para ti. Buscamos un/a Desarrollador/a Full Stack Senior para liderar el desarrollo y evolución de aplicaciones empresariales en un entorno colaborativo. Serás responsable del ciclo completo de construcción y consumo de APIs REST, aportando criterio técnico para asegurar seguridad, escalabilidad y buenas prácticas. Desarrollar features full stack utilizando Angular 20 en el frontend y Java 17 + Spring Boot en el backend. Crear y consumir APIs REST , incluyendo documentación y contratos con Swagger/OpenAPI . Implementar seguridad con OAuth 2.0 , JWT y Bearer Token . Integrar sistemas y servicios externos, coordinando requerimientos funcionales y técnicos. Trabajar con TypeScript/JavaScript , HTML5/CSS3 y SQL (Oracle) para construir soluciones robustas orientadas a datos. Gestionar datos y configuraciones con JSON y YAML . Participar en flujos de desarrollo con Git y pipelines CI/CD , contribuyendo a la entrega continua. Además, actuarás como referencia técnica para revisar implementaciones, proponer mejoras y asegurar que el equipo mantenga un estándar alto de calidad. Valoramos especialmente experiencia con tecnologías que suelen aparecer en el despliegue e integración de plataformas: Experiencia con Apigee y/o API Gateway . Conocimiento de OpenShift y/o Kubernetes para orquestación y operación. Experiencia con Kafka para integración orientada a eventos. No es excluyente, pero suma para asumir con mayor rapidez contextos de infraestructura y flujos de comunicación complejos. Salud y protección integral, con seguros complementarios de salud, dental, de vida y catastrófico 100% financiados por nosotros (con opción de extender a tu familia). Además, estamos integrados a la red de beneficios de Caja Los Andes y la ACHS . Apoyos para tu estilo de vida: bonos mensuales para tu conexión a internet y tus plataformas de ocio favoritas, considerando que tu hogar es tu oficina. Tiempo y flexibilidad: Flexi Days y Party Time (tardes libres), celebraciones como cumpleaños con una tarde libre y tiempo extra para hitos como matrimonio, nacimiento de hijos o exámenes de título. Crecimiento y comunidad: Academia 42Labs , planes de desarrollo personalizados y acceso a Udemy Business . Nos mantenemos conectados en Discord y fortalecemos lazos en PartyTwoLabs (encuentros presenciales). Además, contamos con aguinaldos en Fiestas Patrias y Navidad, y trabajamos en un entorno híbrido con autonomía.",
    "tags": [],
    "puntaje": 16,
@@ -1197,38 +1211,6 @@
     "-2 Híbrido"
    ],
    "idioma": "es",
-   "estado": ""
-  },
-  {
-   "id": "remoteok:1138202",
-   "fuente": "RemoteOK",
-   "titulo": "Senior Software Developer",
-   "empresa": "Loopio Inc.",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-software-developer-loopio-inc-1138202",
-   "ubicacion": "Toronto",
-   "salario": "USD 125.300 - 167.000/año",
-   "publicado": "2026-11-27",
-   "descripcion": "Take your career to new heights with Loopio! ðâ¨ Loopio is a workplace that unleashes learning & growth opportunities for our Loopers. We provide autonomous, challenging work that allows each employee to master their craft. We attract and retain people who are naturally curious, have grit and are eager to grow and build their careers. At Loopio, we genuinely support each other, because true success comes from working as #oneteam. Loopio is on the hunt for a Senior Software Developer with an AI engineering background who thrives on solving complex problems and is driven by curiosity. If you have taken LLM-based systems from idea to production and want your work to help leading organizations respond to RFPs faster and with more confidence, this is the role for you. Youâll join a team of Engineers, ML practitioners, Product Managers, and Designers to design and ship AI-powered features, from agentic workflows that reason over long and messy documents to the evaluation and monitoring that keep them reliable in production. At Loopio, we value clean code, evidence-driven decisions, continuous improvement, and knowledge sharing. From shaping technical direction to mentoring teammates, youâll play a key role in scaling our systems and evolving our product. Weâre deeply collaborative. Whether itâs pair programming, technical design reviews, error-analysis sessions, or whiteboarding ideas, we believe the best solutions are built together. If youâre excited by owning problems from zero, letting evidence drive your decisions, and leaving things better than you found them, letâs build the future together. Note: This is an existing vacancy on the team What Youâll Be Doing: Owning problems end to end, from zero. You take an idea or problem through framing, a research plan, build, validation, shipping, and monitoring, and you make fast, honest pursue-or-kill calls along the way. Designing, building, and shipping LLM-based and agentic systems (tool use, multi-step workflows) that plan and execute work over long or messy documents, including layout-aware parsing, extraction, classification, and cross-document reasoning. Partnering closely with the ML team to turn research prototypes into reliable, maintainable features in a shared codebase with a proper test harness and CI workflow, including knowledge-graph-grounded retrieval where it fits. Building evaluation into everything you ship: eval sets and regression suites, at both the task level and the step level, that predict production behavior for single models and multi-step pipelines alike. Digging into the data before modeling, and running systematic error analysis when results fall short. You judge whether a problem demands precision, recall, or coverage, because a missed question costs the customer and a wrong suggestion costs trust. Going below the API when it makes sense: training, fine-tuning, or distilling models, and surveying the research literature to adapt what you find to the problem at hand. Operating AI features live, including tracing, failure triage, and managing cost and latency tradeoffs. Contributing to Loopioâs AI roadmap by evaluating third-party models, establishing patterns for agentic workflows, and defining technical and evaluation guidelines for AI-powered features. Designing and shipping reusable frameworks and shared libraries that raise the bar for how every team at Loopio builds, so good patterns scale instead of being reinvented. Interacting with and gathering detailed feedback from our customers, because you understand that creating a user-centric experience comes first. Explaining tradeoffs, metrics, and failure modes to product and engineering partners in plain language, with write-ups that let others follow your reasoning and act on your results. Mentoring and coaching others, providing technical guidance and helping build an environment of knowledge-sharing and encouraging feedback. Comfortably leading technical design discussions and fa",
-   "tags": [
-    "dev",
-    "design",
-    "amazon",
-    "react",
-    "hr",
-    "python",
-    "education",
-    "docker",
-    "technical",
-    "customer support",
-    "transcribing",
-    "testing"
-   ],
-   "puntaje": 16,
-   "motivos": [
-    "+3 React",
-    "+1 Contenedores"
-   ],
-   "idioma": "en",
    "estado": ""
   },
   {
@@ -1393,49 +1375,6 @@
    "estado": ""
   },
   {
-   "id": "getonboard:head-of-enterprise-architecture-integration-grupo-mariposa-remote",
-   "fuente": "GetOnBoard",
-   "titulo": "Head of Enterprise Architecture & Integration",
-   "empresa": "Grupo Mariposa",
-   "url": "https://www.getonbrd.com/jobs/head-of-enterprise-architecture-integration-grupo-mariposa-remote",
-   "ubicacion": "Remote (remote_local)",
-   "salario": "",
-   "publicado": "2026-10-28",
-   "descripcion": "Descripción: Buscamos un/a Head of Enterprise Architecture & Integration para convertir la arquitectura en autoridad efectiva del grupo. Trabajarás con los líderes de los pilares y las subsidiarias, y con las áreas de Platform Engineering, Data & Intelligence y Ciberseguridad, para que cada decisión de diseño sea consistente, segura y esté alineada con la estrategia en varios países a la vez. Es un rol para alguien con trayectoria liderando arquitectura que sabe influir sin depender de la jerarquía. Requisitos: Ingeniería en Sistemas, Ciencias de la Computación o afín. Más de 8 años liderando equipos de arquitectura empresarial y de soluciones. Más de 5 años en arquitectura de integración, datos o procesos de negocio. Experiencia en entornos con SAP y plataformas digitales conviviendo. Implementación de gobierno de arquitectura: ARB, ADR, estándares y roadmaps. Multi-cloud (Azure y GCP) en producción. Microservicios, APIs, eventos y patrones de integración, incluido SAP. Arquitectura de datos e IA y ciclo de vida de modelos y agentes. Modelado de procesos (BPMN) y seguridad desde el diseño. Perfil que buscamos: Pensamiento sistémico para conectar estrategia, procesos y tecnología en una visión integrada. Influencia sin autoridad para lograr que pilares y subsidiarias adopten estándares sin frenar la entrega. Comunicación ejecutiva para traducir decisiones de arquitectura en riesgo, costo y valor. Criterio para priorizar excepciones, deuda técnica y capacidad del equipo, y vocación para formar equipos. Definir la arquitectura de referencia, los principios, los patrones y los roadmaps del Digital Core, alineados con la estrategia del grupo. Aprobar estándares, tecnologías y excepciones en todas las capas mediante el ARB y los ADR. Dirigir los diseños de Platforms, Business Solutions y Data & AI dentro del cycle time objetivo. Definir las APIs, eventos y patrones que conectan SAP, las plataformas digitales y los sistemas legacy, reduciendo las integraciones punto a punto. Liderar la arquitectura de negocio y procesos (BPM) y, en conjunto con Data & AI, la arquitectura de referencia de datos e IA. Priorizar las excepciones, la deuda técnica y la documentación de las soluciones. Coordinar con Platform Engineering, Ciberseguridad y Data & Intelligence la seguridad desde el diseño, la observabilidad y los lineamientos de datos. Liderar, desarrollar y retener a los equipos de arquitectos y especialistas de procesos. Maestría y certificación TOGAF (o similar). Experiencia en grupos multi-subsidiaria o multi-país. Experiencia en la industria CPG o FMCG. Oportunidad de trabajar de forma remota. Ambiente de trabajo colaborativo y dinamico. Desarrollo profesional continuo y oportunidades de crecimiento.",
-   "tags": [],
-   "puntaje": 12,
-   "motivos": [
-    "+1 Azure",
-    "+2 Remoto"
-   ],
-   "idioma": "es",
-   "estado": ""
-  },
-  {
-   "id": "remoteok:1138182",
-   "fuente": "RemoteOK",
-   "titulo": "Sr Dynamics 365 App Developer (remote)",
-   "empresa": "Protective Life",
-   "url": "https://remoteOK.com/remote-jobs/remote-sr-dynamics-365-app-developer-remote-protective-life-1138182",
-   "ubicacion": "US Only",
-   "salario": "USD 84.000 - 125.000/año",
-   "publicado": "2026-11-26",
-   "descripcion": "The work we do has an impact on millions of lives, and you can be a part of it. WeÂ help protect our customers against lifeâs uncertainties.Â Regardless ofÂ where you work within theÂ company, youâll beÂ helping provide protection and peace of mind when our customers need it most. Job Summary and Objective of the Position The Application Developer will work as part of the Enterprise Delivery team under the direction of the Director of Dynamics Application Development. The position relies on experience and judgment to build, enhance, and support Dynamics 365 solutions for multiple areas of the business, requiring a broad degree of independence, knowledge, and problem-solving skills. The Application Developer will be responsible for designing and developing new Enterprise web components in Dynamics 365 using C#, SQL, .Net, JavaScript, CRM Plugins, Azure Functions, Power Automate, Power Apps, as well as extending and supporting existing applications. Additional responsibilities include designing and developing new applications and automations as well as extending and supporting existing solutions using the Power Platform including any of the following: Power Apps, Power Automate, Power Virtual Agents, Dataverse, Power FX, Azure Logic Apps, Azure Functions, Azure API Management Gateway, PCF Controls, and SQL Server. The ideal candidate will be a strong communicator, and self-starter working in an agile environment. They will require a high level of experience understanding business problems and coding technically sound solutions following industry best practices while exhibiting the ability to communicate in both a technical and non-technical or business manner, depending on the audience. Â They will be pivotal in adhering to standards for application development and implementation. A familiarity with other serverless microservices, automation, and low code platforms is a plus. This candidate will have the ability to simultaneously address, manage, and deliver multiple units of work within a given timeframe ensuring the timeline is adhered to, quality requirements are documented and followed, and acceptance criteria is met against deadlines.Â The candidate will possess strong institutional knowledge of the insurance and IT industries to craft the most effective and efficient solutions for the business. LOMA Certifications or other insurance industry knowledge preferred. Primary Job Functions: Work with business, digital agents, and IT partners to evaluate and propose solutions Collaborate with business and IT leadership to develop and communicate long term vision and comprehensive strategic plans for solution architecture and delivery Work with product owners, business users, and technical leads to define requirements, assess business value, and develop specifications for enterprise solutions Use Agile best practice to design, develop, and maintain solutions built in enterprise applications platforms Document and monitor application interfaces and architecture Develop and document architecture for enterprise applications and related integrations Drive standards for development and design techniques used by enterprise application teams Monitor emerging trends in enterprise application platforms and determine relevance and impactÂ Design and develop integrated business solutions that interact between multiple enterprise platforms within the cloud (Azure).Â Work Experience, Education, Certification / Training Required: Bachelorâs degree or equivalent certifications / experience required in Computer Science, Engineering, or related subject preferred 3+ years IT development experience required. Â Operational and/or Incident management experience a plus 1+ years of hands-on experience with Microsoft Dynamics 365 or equivalent experience Strong experience and understanding of Microsoft Power Platform with Azure Development (such as Logic Apps, Azure Functions, APIM) Strong experience with Dataverse (common data service) and Data mo",
-   "tags": [
-    "programming"
-   ],
-   "puntaje": 12,
-   "motivos": [
-    "+4 .NET / C#",
-    "+1 SQL",
-    "+1 Azure",
-    "+2 Remoto",
-    "-5 Solo EE.UU."
-   ],
-   "idioma": "en",
-   "estado": ""
-  },
-  {
    "id": "remotive:2091045",
    "fuente": "Remotive",
    "titulo": "Tier III Service Desk Engineer",
@@ -1477,25 +1416,6 @@
    "salario": "CLP 2.400 - 3.500",
    "publicado": "2026-11-12",
    "descripcion": "Experiencia senior construyendo y operando sistemas backend en producción. Dominio de Go y/o Node.js , con disposición para trabajar con ambos lenguajes. Capacidad para diseñar servicios, APIs y sistemas integrados mediante eventos o colas. Experiencia sólida con bases de datos relacionales y documentales. Criterio de seguridad: autenticación, autorización, OAuth2/OIDC, JWT y buenas prácticas de OWASP. Experiencia con testing automatizado, CI/CD, contenedores y observabilidad. Experiencia comprobable en liderazgo técnico: mentoría, code review y diseño de arquitectura. Habilidad para colaborar eficazmente tanto con perfiles técnicos como de negocio. Experiencia en el uso de herramientas de IA para el desarrollo, con criterio para delegar tareas y verificar resultados. Diseñar, desarrollar y mantener servicios backend en Go y Node.js . Crear APIs REST y contratos entre servicios documentados con OpenAPI. Modelar datos en PostgreSQL y MongoDB, optimizando el rendimiento y gestionando migraciones. Definir, junto al CTO, la arquitectura y las decisiones de stack tecnológico. Establecer estándares de código, testing, seguridad y documentación. Participar en code reviews, resolver bloqueos técnicos y mentorizar al equipo. Colaborar con el Product Owner en el refinamiento, diseño y estimación de soluciones. Documentar decisiones técnicas, gestionar la deuda técnica y asegurar la operatividad en producción. Liderar el uso responsable de asistentes y agentes de IA, supervisando resultados y promoviendo buenas prácticas. Es deseable contar con conocimientos en AWS y experiencia previa en productos financieros o entornos regulados. Tarde Libre por tu cumpleaños Seguro complementario 3 días de vacaciones adicionales Fruta de la temporada Entre otros..",
-   "tags": [],
-   "puntaje": 8,
-   "motivos": [
-    "+1 Node",
-    "+1 SQL"
-   ],
-   "idioma": "es",
-   "estado": ""
-  },
-  {
-   "id": "getonboard:back-end-developer-para-datos-industriales-detroit-s-a-santiago",
-   "fuente": "GetOnBoard",
-   "titulo": "Back-end Developer para Datos Industriales",
-   "empresa": "Detroit S.A.",
-   "url": "https://www.getonbrd.com/jobs/back-end-developer-para-datos-industriales-detroit-s-a-santiago",
-   "ubicacion": "Chile (no_remote)",
-   "salario": "CLP 2.000 - 2.500",
-   "publicado": "2026-10-28",
-   "descripcion": "Buscamos una persona con perfil Back-End Developer con experiencia en el desarrollo de plataformas de captura de datos industriales . Valoramos a quienes disfrutan trabajar con sistemas que deben operar de forma estable, incluso cuando reciben datos de múltiples fuentes o con alta frecuencia. Conocimientos a considerar (mínimos) JavaScript / Node.js Desarrollo de APIs Manejo y administración de bases de datos SQL (MySQL, SQLite) Autenticación, seguridad y asignación de roles de usuario Procesamiento, almacenamiento y consulta de datos en tiempo real Servicios en servidores Linux Manejo de Git y control de versiones Deseable (no obligatorio) Si además has trabajado con integraciones industriales y/o tecnologías de mensajería y comunicación, será una ventaja para el rol. Soft skills que esperamos Orientación a la calidad : cuidamos consistencia de datos, seguridad y mantenibilidad. Responsabilidad y autonomía para investigar, proponer y resolver incidentes o mejoras. Comunicación efectiva para coordinar avances y describir decisiones técnicas con claridad. Mentalidad de mejora continua , buscando optimizar consultas, reducir tiempos de respuesta y fortalecer la robustez. Como Back-End Developer, nuestro objetivo es que la plataforma funcione con alta confiabilidad y rendimiento, permitiendo capturar datos industriales, ponerlos a disposición de sistemas de monitoreo y asegurar trazabilidad de accesos. En tu día a día, serás responsable de: Desarrollar y mantener APIs que permitan ingestión, validación, consulta y exposición de datos. Implementar autenticación , seguridad y asignación de roles para controlar el acceso a recursos y datos. Administrar bases de datos SQL (por ejemplo, MySQL y SQLite), incluyendo modelado, consultas y mantenimiento. Diseñar flujos para procesamiento, almacenamiento y consulta de datos en tiempo real , considerando volumen y consistencia. Integrar y desplegar servicios en servidores Linux , cuidando configuración, operación y robustez. Utilizar Git y buenas prácticas de control de versiones para asegurar calidad y colaboración. Además, colaborarás con el equipo para proponer mejoras técnicas, diagnosticar problemas de performance o integridad de datos y asegurar que las soluciones se alineen con las necesidades del negocio y operación. Express.js Node-RED WebSocket JSON Protocolos de comunicación industrial: Modbus TCP/IP, RS485, CAN, MQTT Integración con plataformas de monitoreo industrial: SCADA , EMS Conocimientos de Docker Optimización de consultas SQL y manejo de grandes volúmenes de datos Con estos conocimientos, podrás aportar valor en integraciones con equipos en terreno y en el desempeño del ecosistema de datos industriales. En la empresa nos comprometemos a mantener una comunicación clara durante el proceso de selección y a conversar las condiciones del puesto una vez que conozcamos tu perfil. Queremos conocerte: si quieres , comparte tu experiencia en desarrollo back-end y tu forma de trabajar en mantenimiento de aplicaciones . Así podremos entender mejor cómo te integras al equipo y cómo abordas la mejora continua de productos y sistemas.",
    "tags": [],
    "puntaje": 8,
    "motivos": [
@@ -1560,26 +1480,6 @@
    "estado": ""
   },
   {
-   "id": "remoteok:1138187",
-   "fuente": "RemoteOK",
-   "titulo": "Senior Frontend Engineer",
-   "empresa": "LastPass",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-frontend-engineer-lastpass-1138187",
-   "ubicacion": "Europe",
-   "salario": "",
-   "publicado": "2026-11-26",
-   "descripcion": "About LastPass LastPass delivers Secure Access Essentials, helping individuals and organizations manage and protect access to AI, applications, and credentials straight from the browser. Trusted by more than 100,000 businesses and millions of users worldwide, LastPass blends strong security with everyday simplicity. From discovering unapproved AI and applications to reducing login friction and securing credentials across the business, LastPass delivers on its mission to give everyone seamless access to everything they need to work, move fast, and stay protected as their environments evolve. Curious about our products? Visit our websiteÂ and try it free! Â We welcome new ideas, support your growth, and recognize your value, if this aligns with what you are looking for in your next career move, Join Us! LastPass is looking for a Senior Frontend Engineer:Â In this role, you will evolve the LastPass browser extension. As a senior individual contributor, you will shape reliable in-browser experiences for millions of users â helping us deliver on our mission to give everyone seamless access to everything they need to work, move fast, and stay protected. About the team: You will join the Extension team within the Web Cluster at LastPass, a group of experienced and motivated engineers building the core web experiences for consumer users, including the browser extension. The team thrives on collaboration with cross-functional experts and product leaders to deliver impactful, user-centered solutions to customers every day. If you are passionate about complex problem solving and motivated by scale, then this is the role for you! Who will you work with? You will work alongside engineers with diverse skills and a broad focus, whose impact reaches across the engineering organization. You will frequently partner with Product Managers and Product Owners to align on product requirements, and with cross-functional experts and leaders. Your Engineering Manager will support your onboarding, day-to-day activities, and career development. What are some of the exciting challenges you will be working on? Shape the product by designing and shipping new features that solve customer and engineering needs Define the initiatives that drive the technological evolution of the application Evolve the browser extension across Chrome, Edge, Firefox, Safari, and Opera on the modern extension platform (Manifest V3, service workers, content scripts), keeping pace with changing browser capabilities Creating new features for the extension, including security-related capabilities Troubleshoot and debug internal and customer issues to resolve them quickly Influence and shape the engineering culture, creating an environment that is fulfilling to work in and successful in meeting customer needs Mentor and coach engineers in the team and organization to raise engineering capability What does it take to work at LastPass? Proven experience with JavaScript, TypeScript, and React, with solid HTML and CSS fundamental A track record of implementing unit and E2E tests, debugging, and integrating complex code Familiarity with OOP best practices, SOLID principles, Clean Code, and software design patterns Demonstrated ability to design, build, deliver, and maintain quality solutions on time, using version control, build, and bug tracking systems such as Git, GitLab CI, and Jira Experience with secure coding and building highly secure applications Hands-on experience with AI-assisted software development Recognised for excellent problem-solving skills and good written and verbal communication skills in English Known for attention to detail and strong organizational skills It's great, but not required : Experience with PHP Why LastPass? The leader in secure access High-growth, collaborative environment with inclusive teams Remote-first culture Competitive compensation Flexible Paid Time Off policies , including but not limited to: Quarterly Self-Care Days (4 extra paid days off an",
-   "tags": [
-    "programming"
-   ],
-   "puntaje": 8,
-   "motivos": [
-    "+2 Remoto"
-   ],
-   "idioma": "en",
-   "estado": ""
-  },
-  {
    "id": "getonboard:full-stack-software-engineer-llamabara-tech-sac-lima",
    "fuente": "GetOnBoard",
    "titulo": "Full-Stack Software Engineer",
@@ -1631,26 +1531,6 @@
    "publicado": "2026-11-26",
    "descripcion": "5+ years of hands-on Asterisk / VoIP engineering (SIP, dialplan, trunks, NAT/RTP, call-quality debugging) Real VICIdial internals experience — not only clicking the admin UI. You have worked in dialplan, AGI, campaign routing, the hopper, and related MySQL tables Strong PHP and Linux (this codebase is PHP 7.4 on AlmaLinux 9) You have led a small engineering team (hiring, reviewing, or both) Weekday overlap with U.S. Eastern Time Strong English, written and spoken (design docs, code review, and incident calls) Own the reliability, call quality, and engineering roadmap of the hosted dialer Read and change VICIdial internals, Asterisk dialplan, AGI/AMI, and the PHP portal with care for upgrades Design the voicemail-detection path, pacing, number-health, and compliance features above Keep the RingVex layer cleanly separated from the current VICIdial core so a future engine swap is possible Hire, onboard, and lead 1–3 developers; review their work; manage the hiring budget with the owner's approval Write clear designs, tests, and rollback plans; keep work in git Communicate with the owner in English, with weekday Eastern Time overlap Protect customer data: no production secrets in git, no full phone numbers in logs or tickets, no access beyond staging unless the owner explicitly grants it FreeSWITCH Answering-machine detection or other audio / speech machine learning Familiarity with TCPA / DNC constraints as an engineer (we are not asking for legal advice) Experience with carrier SIP (elastic / BYOC-style trunks) MySQL performance work on large call-log tables Full-time remote role USD $5,000–$7,000 per month Latin America preferred, especially Colombia Weekday overlap with U.S. Eastern Time required How employment is structured (for example direct contract or an employer-of-record arrangement) and any benefits are confirmed in the written offer. This posting is not a contract and is not legal advice. Process Intro call — fit, English, and role expectations Technical interview — VICIdial, Asterisk, SIP, and how you would lead a small team Paid short trial on a staging server (sanitized data, limited access, NDA first) If both sides want to continue, a written offer We will not ask you to work on the live production dialer during the trial.",
    "tags": [],
-   "puntaje": 8,
-   "motivos": [
-    "+2 Remoto"
-   ],
-   "idioma": "en",
-   "estado": ""
-  },
-  {
-   "id": "remoteok:1138211",
-   "fuente": "RemoteOK",
-   "titulo": "Software Engineer - Backend",
-   "empresa": "Sardine",
-   "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-backend-sardine-1138211",
-   "ubicacion": "Asia",
-   "salario": "USD 3.000.000 - 5.000.000/año",
-   "publicado": "2026-11-27",
-   "descripcion": "Who we are: Sardine is the leading agentic risk platform for fighting financial crime. Our integrated solution unifies data across risk teams to help organizations stop fraud in real time, prevent AI-driven attacks, and automate fraud and AML operations. Sardineâs platform is strengthened by one of the fastest-growing fraud consortiums in the market, spanning more than 6 billion profiled devices, 800 million consumers, and 3 million businesses worldwide. Leading companies including FIS, GoDaddy, Intuit, Edward Jones, ZoomInfo, and Checkout.com rely on Sardine to secure and grow trust in their products. Our culture: We hire talented, self-motivated individuals with extreme ownership and high growth orientation. We value performance and not hours worked. We believe you shouldn't have to miss your family dinner, your kid's school play, friends get-together, or doctor's appointments for the sake of adhering to an arbitrary work schedule. We're a remote-first team spread across time zones, so no office to report to - work from wherever helps you do your best work. Just a couple of things to keep in mind: pay is based on where you're located, and you'll need to keep a home base in the country you're hired in. So while we love the \"coffee shop today, mountains tomorrow\" life, this isn't a passport-optional, work-from-anywhere-on-Earth kind of remote - think flexible within your country, not borderless. Location: Remote - India To be considered for this position, you must reside in one of the following cities: Karnataka: Bangalore/Bengaluru Delhi: Delhi Harayana: Gurugram Chennai: Chennai Maharashtra: Mumbai Maharashtra: Pune About the Role: As a backend-focused Software Engineer, you will play a pivotal role in designing, constructing, and maintaining APIs, services, and systems across our engineering team. This multifaceted position involves developing new features on a large scale, refining internal tooling and processes, contributing to product and technical roadmaps, and assuming diverse responsibilities within the organization. The ideal candidate for the backend role will have a proven track record in building highly available APIs, with additional proficiency in data pipelines and the relevant domain. What you'll be doing: Design, create, and maintain robust, efficient, and reliable backend services to meet our platform's evolving needs. Collaborate closely with business stakeholders to architect and implement new services from inception to delivery. Contribute to developing new features and capabilities that deliver substantial value to our customers. Work with various engineering and product teams to synchronize efforts and deliver cutting-edge solutions. Craft and maintain user-facing technical documentation, enhancing user understanding and facilitating seamless adoption of our services. Play a pivotal role in shaping our company's engineering culture, ensuring the maintenance of high engineering standards across the organization. What youâll need: 7+ years of proven experience as a Software Engineer specializing in web backend development. Proficiency in Golang is a significant advantage. Additional experience in data engineering is highly desirable. A track record of successfully delivering high-quality production services and systems. Customer-centric approach with a strong emphasis on empathy towards users. Relevant industry experience, particularly in banking or fintech, and domain knowledge in fraud prevention or compliance. Proficient in English - from casual chats to formal reports. Technologies we use: Golang Ruby TypeScript (React + node) Bigtable Postgres / PostgreSQL GCP dataflow (apache beam) BigQuery Python Benefits we offer: Generous compensation in cash and equity Early exercise for all options, including pre-vested Work from anywhere: Remote-first Culture Flexible paid time off and Year-end break Health insurance, dental, and vision coverage for employees and dependents - US and Canada specific 4% matc",
-   "tags": [
-    "programming"
-   ],
    "puntaje": 8,
    "motivos": [
     "+2 Remoto"
