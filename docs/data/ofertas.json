@@ -1,6 +1,6 @@
 {
- "corrida": "2026-12-04T19:38:31Z",
- "total": 68,
+ "corrida": "2026-12-05T19:09:21Z",
+ "total": 70,
  "ofertas": [
   {
    "id": "getonboard:full-stack-engineer-typescript-react-dynamic-devs-santiago-d476",
@@ -595,26 +595,6 @@
     "+1 Contenedores"
    ],
    "idioma": "en",
-   "estado": ""
-  },
-  {
-   "id": "getonboard:full-stack-senior-con-ia-agentes-bc-tecnologia-remote-9cff",
-   "fuente": "GetOnBoard",
-   "titulo": "Full-Stack Senior con IA & Agentes",
-   "empresa": "BC Tecnología",
-   "url": "https://www.getonbrd.com/jobs/full-stack-senior-con-ia-agentes-bc-tecnologia-remote-9cff",
-   "ubicacion": "Remote (remote_local)",
-   "salario": "",
-   "publicado": "2026-10-30",
-   "descripcion": "Desarrollo de software Experiencia sólida desarrollando y manteniendo software en producción. Capacidad para comprender, diagnosticar y modificar sistemas existentes. Capacidad para diseñar y desarrollar tanto las piezas de software como los tests asociados. Capacidad para desarrollar tanto en front-end como en back-end. Dominio de varios lenguajes de programación o capacidad demostrable para aprenderlos rápidamente. Comprensión de cómo funciona la web, sus protocolos, APIs y servicios. Capacidad para investigar problemas productivos y determinar su causa. STACK DE REFERENCIA TECNOLOGÍAS El stack es principalmente Java/Kotlin con Spring, Micronaut o Grails , además de Python, TypeScript, Groovy, Swift y Go. No es excluyente: aceptan a alguien que sepa varios lenguajes y aprenda rápido. IA aplicada al desarrollo de software Experiencia práctica utilizando agentes de IA para desarrollar software, más allá del uso básico de asistentes de programación. Capacidad para descomponer problemas complejos en tareas que puedan ser ejecutadas por uno o varios agentes. Capacidad para delegar, coordinar y administrar el trabajo realizado por distintos agentes de IA. Capacidad para entregar a los agentes el contexto, instrucciones, herramientas y restricciones necesarias para ejecutar correctamente una tarea. Capacidad para revisar y validar críticamente código, análisis y soluciones generadas por agentes antes de incorporarlas a sistemas productivos. Capacidad para utilizar agentes en análisis de código existente, depuración, implementación, refactorización, generación de pruebas y documentación. Capacidad para mantener el control y la responsabilidad técnica sobre el resultado, independientemente de cuánto código o análisis haya sido generado por IA. Desarrollo de soluciones agénticas Conocimientos de integración de aplicaciones con LLMs. Llamada a herramientas/funciones y salidas estructuradas. Diseño de agentes capaces de interactuar con APIs, servicios y herramientas externas. Diseño de flujos de trabajo y ejecución de tareas de múltiples pasos. Manejo de contexto, estado y memoria. Manejo de errores, reintentos, tiempos de espera y límites de ejecución. Evaluación y pruebas de soluciones basadas en LLMs. Observabilidad y trazabilidad de las acciones realizadas por agentes. Conocimientos de seguridad asociados al uso de agentes y LLMs. Criterio técnico Esperamos especialmente que tenga el criterio técnico para decidir cuándo resolver un problema mediante programación tradicional, mediante IA o mediante una combinación de ambas. Lo que esperamos de este rol Buscamos una persona que disfrute tanto construir como mantener software. La mayor parte del trabajo será sobre sistemas que ya existen y se encuentran en producción: entenderlos, mantenerlos, corregirlos y evolucionarlos. Esperamos que la IA y los agentes sean herramientas que amplifiquen su capacidad como ingeniero/a, permitiéndole abordar problemas de desarrollo de manera más eficiente y autónoma, sin delegar en ellos su responsabilidad sobre el resultado. Al mismo tiempo, queremos que tenga los conocimientos necesarios para identificar oportunidades donde las capacidades agrícolas puedan incorporarse a nuestros productos y desarrollar esas soluciones cuando corresponda. La persona seleccionada deberá poder desarrollar software desde su diseño hasta su mantención, tanto en front-end como back-end y en los distintos lenguajes y plataformas que tiene Khipu, haciéndose responsable de las piezas de software en las que trabaja. Comprender, mantener y evolucionar sistemas existentes que llevan años en producción. Investigar, diagnosticar y corregir errores, incluyendo problemas e incidentes productivos. Diseñar y desarrollar nuevas funcionalidades sobre los productos actuales. Mejorar y refactorizar componentes existentes cuando sea necesario. Diseñar, desarrollar y mantener las pruebas asociadas a sus cambios. Participar en la operación y mantenimiento de los sistemas desarrollados por e",
-   "tags": [],
-   "puntaje": 28,
-   "motivos": [
-    "+2 TypeScript",
-    "+3 Fullstack",
-    "+2 Remoto"
-   ],
-   "idioma": "es",
    "estado": ""
   },
   {
@@ -1458,6 +1438,38 @@
    "estado": ""
   },
   {
+   "id": "remoteok:1138532",
+   "fuente": "RemoteOK",
+   "titulo": "Infrastructure Engineer",
+   "empresa": "Maximum Technologies, Inc.",
+   "url": "https://remoteOK.com/remote-jobs/remote-infrastructure-engineer-maximum-technologies-inc-1138532",
+   "ubicacion": "Toronto",
+   "salario": "",
+   "publicado": "2026-12-04",
+   "descripcion": "Maximum is AI infrastructure for banks, delivering an operating system purpose-built for the next century of banking. By embedding intelligence natively at the foundation, Maximum empowers banks to automate complex operations, surface real-time insights, and drive growth with innovative financial products. The entire platform is engineered from the ground up to defend against modern, sophisticated threats protecting the bank and its customers. About the Role Maximumâs infrastructure is what every other team runs on: when it breaks, everything breaks. Weâre hiring an Infrastructure Engineer to help keep a fast-growing banking platform and network reliable, hardened, and moving forward. Because we build core infrastructure for banks, a strong security mindset is non-negotiable here. Security isnât handed off to a separate team; itâs built into every cluster, network boundary, secret, and change we ship. Youâll join a small, experienced infrastructure team with a large footprint and plenty of meaningful work. Weâre looking for someone who can hit the ground running, take real ownership early, and help carry both day-to-day operational work and scoped platform projects: picking up a problem, figuring it out, and seeing it through. Our Stack Cloud & IaC : GCP (primary), AWS, and Azure managed with OpenTofu/Terraform, Scalr, OPA policy guardrails, and Pkl Kubernetes & GitOps : GKE clusters managed declaratively via ArgoCD, Helm, and self-hosted CI/CD runners Security & Networking: HashiCorp Vault, Istio service mesh (mTLS), next-gen firewalls, zero-trust private access, and Workload Identity Observability : Grafana stack (Mimir, Loki, Tempo, Alloy), Prometheus alerting, and centralized audit/SIEM logging Platform Workloads : Supporting Go, TypeScript, and Python services backed by PostgreSQL, NATS, Temporal, and Redis Responsibilities Security, Identity & Compliance Manage secrets, PKI, certificates, and dynamic credentials with HashiCorp Vault, External Secrets, and cert-manager Maintain and harden network boundaries, firewall rules, zero-trust access, and Istio service-mesh policies (mTLS and least-privilege workload access) Review IAM/access, maintain policy-as-code guardrails (OPA/Rego), remediate vulnerabilities, and keep clusters and platform tooling patched Continuously look for ways to better protect the sensitive financial data flowing through the platform Support security and regulatory audits by maintaining audit/SIEM logging, gathering evidence, and automating repeatable checks Infrastructure & Platform Engineering Write, test, and review OpenTofu/Terraform, Helm charts, Kubernetes manifests, ArgoCD configs, and Pkl definitions Review teammatesâ infrastructure changes, and have yours reviewed in turn Take ownership of scoped infrastructure projects end to end â upgrades, environment provisioning, CI/CD runners, and platform improvements Automate repetitive operational and security work with Python or Go Keep cloud costs in check across GCP, AWS, and Azure, and flag or clean up waste when you spot it Reliability, Observability & Operations Diagnose and fix infrastructure, networking, and deployment issues affecting other teams, whether the cause is in our systems or upstream at a provider Spot what isnât working as well as it should â slow pipelines, noisy alerts, fragile configs, manual toil â and fix problems before they turn into incidents Improve monitoring, dashboards, and alerting across our Grafana stack so issues surface early Carry out scheduled off-hours maintenance windows safely with minimal disruption Write blameless incident write-ups, put durable fixes in place so issues donât recur, and keep runbooks and documentation up to date Qualifications Must Haves 3-5 years of hands-on experience in an infrastructure-related role: Infrastructure, Platform, DevOps, SRE, Systems, Network, or Cloud Security Engineering (software engineers with strong hands-on infrastructure experience and genuin",
+   "tags": [
+    "redis",
+    "grafana",
+    "sys admin",
+    "infosec",
+    "python",
+    "customer support",
+    "dev",
+    "testing",
+    "marketing",
+    "exec",
+    "devops",
+    "finance"
+   ],
+   "puntaje": 8,
+   "motivos": [
+    "+1 Azure",
+    "+1 Contenedores"
+   ],
+   "idioma": "en",
+   "estado": ""
+  },
+  {
    "id": "getonboard:ai-engineering-lead-niuro-remote",
    "fuente": "GetOnBoard",
    "titulo": "AI Engineering Lead",
@@ -1476,6 +1488,26 @@
    "estado": ""
   },
   {
+   "id": "remoteok:1138553",
+   "fuente": "RemoteOK",
+   "titulo": "Business Development Representative",
+   "empresa": "Oscilar",
+   "url": "https://remoteOK.com/remote-jobs/remote-business-development-representative-oscilar-1138553",
+   "ubicacion": "Latin America",
+   "salario": "USD 49.000 - 64.500/año",
+   "publicado": "2026-12-04",
+   "descripcion": "At Oscilar, we're building the most advanced AI Risk Decisioningâ¢ Platform. Banks, fintechs, and digitally native organizations rely on us to manage their fraud, credit, and compliance risk with the power of AI. If you're passionate about solving complex problems and making the internet safer for everyone, this is your place. Why Join Us? Mission-driven teams: Work alongside industry veterans from Meta, Uber, Citi, and Confluent, all united by a shared goal to make the digital world safer. Ownership and impact: We believe in extreme ownership. You'll be empowered to take responsibility, move fast, and make decisions that drive our mission forward. Innovate at the cutting edge: Your work will shape how modern finance detects fraud and manages risk. Role Overview: Weâre gaining momentum and looking for driven Business Development Representatives to help generate qualified pipeline and support our growing sales organization. Youâll play a key role in identifying prospects, driving outbound activity, and creating opportunities for our Account Executives. If you thrive in a fast-paced environment and are passionate about building relationships and driving growth, this role is for you. What Youâll Do: Conduct outbound prospecting to identify and engage potential customers. Qualify inbound and outbound leads through calls, emails, and social outreach. Collaborate with Account Executives to drive pipeline growth and territory coverage. Maintain accurate data and activity tracking in CRM systems. Participate in regular coaching, team meetings, and performance reviews. What Youâll Bring: 1â2 years of experience in a BDR or SDR role, ideally in SaaS or fintech. Proven ability to meet or exceed activity and pipeline targets. Strong communication, organization, and time management skills. Familiarity with outbound tools such as Outreach, HubSpot, or Salesforce. A growth mindset and willingness to learn. Benefits and Other Perks: Compensation: Competitive salary and equity packages, including a 401k plan. Health : 100% Employer covered comprehensive health, dental, and vision insurance with a top tier plan for you and your dependents. (US) Balance: Unlimited PTO policy. Culture: Family-Friendly environment; Regular team events and offsites. Development: Unparalleled learning and professional development opportunities. Impact: Making the internet safer by protecting online transactions. Please mention the word **COMFY** and tag RMTcyLjE3MC4xOTAuMTQ4 when applying to show you read the job post completely (#RMTcyLjE3MC4xOTAuMTQ4). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "tags": [
+    "sales"
+   ],
+   "puntaje": 8,
+   "motivos": [
+    "+2 Región accesible"
+   ],
+   "idioma": "en",
+   "estado": ""
+  },
+  {
    "id": "getonboard:lead-voip-engineer-asterisk-vicidial-ringvex-llc-remote",
    "fuente": "GetOnBoard",
    "titulo": "Lead VoIP Engineer (Asterisk, Vicidial)",
@@ -1486,6 +1518,26 @@
    "publicado": "2026-11-26",
    "descripcion": "5+ years of hands-on Asterisk / VoIP engineering (SIP, dialplan, trunks, NAT/RTP, call-quality debugging) Real VICIdial internals experience — not only clicking the admin UI. You have worked in dialplan, AGI, campaign routing, the hopper, and related MySQL tables Strong PHP and Linux (this codebase is PHP 7.4 on AlmaLinux 9) You have led a small engineering team (hiring, reviewing, or both) Weekday overlap with U.S. Eastern Time Strong English, written and spoken (design docs, code review, and incident calls) Own the reliability, call quality, and engineering roadmap of the hosted dialer Read and change VICIdial internals, Asterisk dialplan, AGI/AMI, and the PHP portal with care for upgrades Design the voicemail-detection path, pacing, number-health, and compliance features above Keep the RingVex layer cleanly separated from the current VICIdial core so a future engine swap is possible Hire, onboard, and lead 1–3 developers; review their work; manage the hiring budget with the owner's approval Write clear designs, tests, and rollback plans; keep work in git Communicate with the owner in English, with weekday Eastern Time overlap Protect customer data: no production secrets in git, no full phone numbers in logs or tickets, no access beyond staging unless the owner explicitly grants it FreeSWITCH Answering-machine detection or other audio / speech machine learning Familiarity with TCPA / DNC constraints as an engineer (we are not asking for legal advice) Experience with carrier SIP (elastic / BYOC-style trunks) MySQL performance work on large call-log tables Full-time remote role USD $5,000–$7,000 per month Latin America preferred, especially Colombia Weekday overlap with U.S. Eastern Time required How employment is structured (for example direct contract or an employer-of-record arrangement) and any benefits are confirmed in the written offer. This posting is not a contract and is not legal advice. Process Intro call — fit, English, and role expectations Technical interview — VICIdial, Asterisk, SIP, and how you would lead a small team Paid short trial on a staging server (sanitized data, limited access, NDA first) If both sides want to continue, a written offer We will not ask you to work on the live production dialer during the trial.",
    "tags": [],
+   "puntaje": 8,
+   "motivos": [
+    "+2 Remoto"
+   ],
+   "idioma": "en",
+   "estado": ""
+  },
+  {
+   "id": "remoteok:1138556",
+   "fuente": "RemoteOK",
+   "titulo": "Software Engineer, Developer Relations",
+   "empresa": "Vultr",
+   "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-developer-relations-vultr-1138556",
+   "ubicacion": "Asia",
+   "salario": "",
+   "publicado": "2026-12-04",
+   "descripcion": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 countries for its flexible, scalable, global Cloud Compute, Cloud GPU, Bare Metal, and Cloud Storage solutions. In December 2024 Vultr announced an equity financing at a $3.5 billion valuation. Founded by David Aninowsky and self-funded for over a decade, Vultr has grown to become the worldâs largest privately-held cloud infrastructure company. Vultr Cares Medical Insurance stipend paid annually Professional Development Reimbursement 9 Company-Paid Holidays Generous Leave Policy + 1 month paid sabbatical every 5 years + Anniversary Bonus each year First year remote office setup + reimbursement per quarter each subsequent year for new equipment Internet reimbursement Fitness membership reimbursement Company paid Wellable subscription Join Vultr Vultr is seeking a highly skilled and experienced Software Engineer, Developer Relations to enhance our developer community experience through innovative web applications and comprehensive documentation. The ideal candidate is a versatile developer with strong technical writing skills who can bridge the gap between complex cloud infrastructure and practical developer resources. This is a highly visible role in a high-growth technology company, which will require hands-on web development, meticulous documentation practices, and a passion for empowering developers. This is your opportunity to join our fast growing team and leave your mark on Vultr and the future of Cloud Infrastructure. What to expect: Develop new web applications using Next.js, FastAPI, and Flask for developer community initiatives Maintain existing DevRel applications with Docker and Kubernetes deployments Create technical documentation for Vultr Docs including APIs and tutorials Document development workflows and maintenance procedures Collaborate with engineering teams to gather requirements and deliver solutions Engage with developer community to understand needs and incorporate feedback Work in a fast-paced environment impacting thousands of developers Â Our new team member will need: Strong web development skills with Next.js and modern JavaScript frameworks Experience with FastAPI and Flask for backend development Proficiency with containerization using Docker and Kubernetes orchestration Excellent technical writing and documentation abilities Ability to translate complex technical concepts into clear, developer-friendly content Self-motivated approach to managing multiple projects and deadlines Collaborative mindset for working with cross-functional teams Passion for developer experience and community engagement. Experience Candidate with 3 - 4 Years of relevant experience are preferred. Â Inclusion & Privacy We are an equal opportunity employer and are committed to creating an inclusive environment for all employees. We welcome applications from individuals of all backgrounds and experiences, and we prohibit discrimination based on race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, veteran status, or any other protected status under applicable laws. Vultr will consider qualified applicants with arrest or conviction records in accordance with applicable laws and will not conduct a background check until after an offer of employment has been extended and accepted. We also take your privacy seriously. We handle personal information responsibly and follow applicable laws, including U.S. privacy rules and Indiaâs Digital Personal Data Protection Act, 2023. Your data is used only for legitimate business purposes and is protected with proper security measures. Where allowed by law, applicants may request details about the data we collect, access or delete their information, with",
+   "tags": [
+    "marketing"
+   ],
    "puntaje": 8,
    "motivos": [
     "+2 Remoto"
