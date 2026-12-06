@@ -1,6 +1,6 @@
 {
- "corrida": "2026-12-05T19:09:21Z",
- "total": 70,
+ "corrida": "2026-12-06T19:06:11Z",
+ "total": 73,
  "ofertas": [
   {
    "id": "getonboard:full-stack-engineer-typescript-react-dynamic-devs-santiago-d476",
@@ -700,6 +700,26 @@
    "estado": ""
   },
   {
+   "id": "getonboard:desarrollador-full-stack-senior-tailormind-remote",
+   "fuente": "GetOnBoard",
+   "titulo": "Desarrollador Full-Stack Senior",
+   "empresa": "Tailormind",
+   "url": "https://www.getonbrd.com/jobs/desarrollador-full-stack-senior-tailormind-remote",
+   "ubicacion": "Remote (remote_local)",
+   "salario": "1.700 - 2.300",
+   "publicado": "2026-12-04",
+   "descripcion": "Buscamos una trayectoria mid a senior en ingeniería full-stack y una forma de trabajar orientada a decisiones claras. 3+ años de ingeniería full-stack. TypeScript o Python fuerte; te sientes cómodo/a en DB, API, UI y deploy. Fluidez con al menos un agente de código (Claude Code, Codex, Cursor u otro equivalente). Razonamiento escrito corto, claro y calibrado (sabes explicar y ajustar con precisión). Inglés funcional para leer y escribir. Valoramos también: Autonomía para abrir frentes, priorizar y cerrar con calidad. Disciplina de ingeniería: PRs pequeños, pruebas, despliegue y monitoreo. Comunicación efectiva y toma de decisiones responsable, incluso con información incompleta. Te haces dueño de problemas full-stack ambiguos de punta a punta. El código lo escriben agentes (Claude Code, Codex): tú abres varios frentes a la vez y decides qué entra, qué plan está mal, qué se publica y qué se corta. No medimos velocidad de tipeo, medimos criterio. Vas a: Convertir pedidos vagos en un spec corto. Elegir modelo de datos, forma de la API y arquitectura. Implementar de punta a punta: schema, backend, API, frontend, e infra. Probar, abrir PRs pequeños, desplegar y vigilar lo que envías. Llevar un diario de decisiones (qué, por qué, esperado y confianza %). Sumaría si: Ya has liderado el diseño end-to-end (desde spec breve hasta despliegue y observabilidad) en equipos pequeños o contextos de alta ambigüedad. Has usado agentes de código para acelerar implementación sin perder control de calidad (revisión, pruebas y criterio técnico). Tenés experiencia con arquitectura pragmática: saber cuándo simplificar, cuándo instrumentar y cuándo detenerse para evitar deuda. Tenés hábito de documentar decisiones y trade-offs con “confianza %”, para aprender rápido y corregir con evidencia. Ofrecemos: Remoto, async-first, solo Perú. La herramienta de agentes que prefieras, pagada. Contrato bajo ley peruana: planilla o RxH. 4 a 6 sueldos mínimos peruanos al mes según nivel. Trabajarás en una startup pequeña, con un proceso directo y orientado a claridad técnica.",
+   "tags": [],
+   "puntaje": 28,
+   "motivos": [
+    "+2 TypeScript",
+    "+3 Fullstack",
+    "+2 Remoto"
+   ],
+   "idioma": "es",
+   "estado": ""
+  },
+  {
    "id": "getonboard:fullstack-developer-gcp-ingles-avanzado-tcit-remote",
    "fuente": "GetOnBoard",
    "titulo": "Full-Stack Developer GCP (Inglés Avanzado)",
@@ -841,6 +861,27 @@
    "estado": ""
   },
   {
+   "id": "remoteok:1138619",
+   "fuente": "RemoteOK",
+   "titulo": "Senior Back-End Java Engineer (CX domain)",
+   "empresa": "Miratech",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-back-end-java-engineer-cx-domain-miratech-1138619",
+   "ubicacion": "Canada Only",
+   "salario": "",
+   "publicado": "2026-12-05",
+   "descripcion": "Company Description Miratech helps visionaries change the world. We are a global IT services and consulting company that brings together enterprise and start-up innovation. Today, we support digital transformation for some of the world's largest enterprises. By partnering with both large and small players, we stay at the leading edge of technology, remain nimble even as a global leader, and create technology that helps our clients further enhance their business. We are a values-driven organization, and our culture of Relentless Performance has enabled over 99% of Miratech's engagements to succeed by meeting or exceeding our scope, schedule, and/or budget objectives since our inception in 1989. Miratech has coverage across Â 5 continents and operates in over 25 countries around the world. Miratech retains nearly 1000 full-time professionals, and our annual growth rate exceeds 25%.Â Job Description We are looking for a Senior Full-Stack Java Engineer to help build a modern, AI-native contact-center platform for a global financial services client. You'll be part of a core engineering team that is moving routing, IVR workflows and contact-center logic out of vendor platforms and into custom-built services.Â You will build backend services with Java and Spring Boot and user interfaces with React. We are looking for an engineer first: someone who writes and designs real code, not someone who mainly configures platforms. Experience with contact-center routing or telephony is a strong advantage. We can teach the rest of the domain to a strong developer. Responsibilities: Design and build contact-center services in Java and Spring Boot, following SOLID principles, sound design patterns and a modular architecture. Develop and extend the routing engine, including interaction distribution logic and the move toward multi-region resiliency. Build components for the IVR workflow designer and workflow execution engine. Implement integrations with the voice and telephony layer (FreeSWITCH/LiveKit, SIP, and the existing SBC). Deliver digital channel capabilities, starting with chat and email. Contribute to call and screen recording features. Build React user interfaces for agents, supervisors and administrators. Design and consume REST APIs and event-driven services in a distributed environment. Use AI coding assistants (for example, Claude Code) responsibly. Check that generated code fits the target architecture, stays modular and meets quality and security guardrails. Write automated tests and maintain high code quality through code reviews and CI/CD practices. Work in an agile Scrum team with weekly sprints and daily stand-ups. Help define stories and technical approaches. Help keep a highly stable, risk-averse production environment reliable. Qualifications 7+ years of hands-on software development, with ownership of production applications. Strong engineering fundamentals: SOLID principles, design patterns, clean architecture, modularity and automated testing. Strong hands-on experience with Java and Spring Boot, including REST services, persistence and security. Solid frontend experience with React and TypeScript. Experience with microservices, distributed systems and event-driven architectures. Strong SQL and data modeling skills (PostgreSQL or similar). Experience with cloud-based and containerized applications. The ability to judge the trade-offs of technical decisions and explain them clearly. Strong communication skills and the ability to work closely with client engineering teams. Strong advantage (CX domain): Experience building or extending contact-center routing engines: queues, skills-based routing and interaction distribution, ideally in multi-region or high-availability setups. Telephony and voice expertise, such as SIP, SBCs, FreeSWITCH, LiveKit or programmable voice. Experience with IVR flows, workflow designers or workflow engines. Familiarity with contact-center platforms such as Amazon Connect, Genesys or similar. Nice to",
+   "tags": [
+    "programming"
+   ],
+   "puntaje": 24,
+   "motivos": [
+    "+3 React",
+    "+3 Fullstack"
+   ],
+   "idioma": "en",
+   "estado": ""
+  },
+  {
    "id": "getonboard:senior-software-engineer-neoevolution-ai-remote-679d",
    "fuente": "GetOnBoard",
    "titulo": "Senior Software Engineer",
@@ -857,6 +898,28 @@
     "+1 Node",
     "+1 SQL",
     "+2 Remoto"
+   ],
+   "idioma": "en",
+   "estado": ""
+  },
+  {
+   "id": "remoteok:1138621",
+   "fuente": "RemoteOK",
+   "titulo": "LATAM - Jr Solutions Developer",
+   "empresa": "Ruvixx",
+   "url": "https://remoteOK.com/remote-jobs/remote-latam-jr-solutions-developer-ruvixx-1138621",
+   "ubicacion": "Latin America",
+   "salario": "",
+   "publicado": "2026-12-05",
+   "descripcion": "Jr Solutions Developer - Remote (LATAM) Location: Remote (LATAM), with daily overlap with the team's working hours Type: Full-Time Contractor (starts with a 3-month trial period) Pay: $600 USD/month during the 3-month trial period; up to $1,000 USD/month after, based on performance Top Requirements: Hands-on experience building working software with AI coding tools (e.g., Claude, Cursor, ChatGPT, Gemini) Strong problem-solving, logical reasoning, and algorithmic thinking 1-3 years of experience in a technical role, or advanced coursework in Systems Engineering, Computer Engineering, or a related field Clear English communication to explain technical work and trade-offs Language: English (CVs in English required) ABOUT RUVIXX Ruvixx helps software companies protect their intellectual property and recover revenue from unlicensed use. Our small internal team builds the platforms that our operations teams rely on every day across Latin America, Brazil, and India. The tools you build directly power case management, communications, and compliance workflows for real users. WHY JOIN US Work directly with the team lead on live internal products used daily across multiple regions. Grow your ownership and autonomy over time with monthly performance reviews during your 3-month trial period. Flexible, results-focused remote schedule (40 hours/week) that values responsiveness and outcomes over hours online. Clear compensation progression tied directly to performance. WHAT YOU'LL DO Learn our internal platforms, codebase, and anti-piracy and compliance operations. Build, fix, and improve internal platform features using AI coding tools such as Claude. Investigate user-reported issues, identify root causes, and propose and implement simple, effective solutions. Adapt internal tools to regional and client-specific workflows, business rules, and data structures. Manage code with Git/GitHub and keep tasks organized and documented in ClickUp. Communicate progress, blockers, and technical trade-offs clearly to your team lead and cross-functional stakeholders. WHAT YOU BRING 1-3 years of experience in a technical role, or advanced coursework in Systems Engineering, Computer Engineering, or a related field. Hands-on experience building working software with AI tools (Claude, Cursor, ChatGPT, or Gemini), including guiding outputs, reviewing code, and iterating. Strong problem-solving and reasoning skills, with a focus on defining the problem clearly before building. Solid logical and algorithmic thinking with an understanding of how code and software products work. High initiative and reliability in a flexible, asynchronous remote environment. Clear written and spoken English to explain what you built, how it works, and why you made specific choices. Openness to direct feedback and continuous improvement. Bonus points for: Traditional coding experience (e.g., Python or JavaScript). Experience with APIs, integrations, or workflow automation. Familiarity with CRMs or project management tools (ClickUp, Jira, Trello, Asana). Ruvixx is an equal-opportunity employer. We hire based on merit, skill, and fit, and we welcome applicants from all backgrounds. Please mention the word **PLEASINGLY** and tag RMTMwLjEzMS45My4yMQ== when applying to show you read the job post completely (#RMTMwLjEzMS45My4yMQ==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "tags": [
+    "programming"
+   ],
+   "puntaje": 24,
+   "motivos": [
+    "+2 Remoto",
+    "+2 Región accesible",
+    "+2 Paga en USD"
    ],
    "idioma": "en",
    "estado": ""
@@ -1496,7 +1559,7 @@
    "ubicacion": "Latin America",
    "salario": "USD 49.000 - 64.500/año",
    "publicado": "2026-12-04",
-   "descripcion": "At Oscilar, we're building the most advanced AI Risk Decisioningâ¢ Platform. Banks, fintechs, and digitally native organizations rely on us to manage their fraud, credit, and compliance risk with the power of AI. If you're passionate about solving complex problems and making the internet safer for everyone, this is your place. Why Join Us? Mission-driven teams: Work alongside industry veterans from Meta, Uber, Citi, and Confluent, all united by a shared goal to make the digital world safer. Ownership and impact: We believe in extreme ownership. You'll be empowered to take responsibility, move fast, and make decisions that drive our mission forward. Innovate at the cutting edge: Your work will shape how modern finance detects fraud and manages risk. Role Overview: Weâre gaining momentum and looking for driven Business Development Representatives to help generate qualified pipeline and support our growing sales organization. Youâll play a key role in identifying prospects, driving outbound activity, and creating opportunities for our Account Executives. If you thrive in a fast-paced environment and are passionate about building relationships and driving growth, this role is for you. What Youâll Do: Conduct outbound prospecting to identify and engage potential customers. Qualify inbound and outbound leads through calls, emails, and social outreach. Collaborate with Account Executives to drive pipeline growth and territory coverage. Maintain accurate data and activity tracking in CRM systems. Participate in regular coaching, team meetings, and performance reviews. What Youâll Bring: 1â2 years of experience in a BDR or SDR role, ideally in SaaS or fintech. Proven ability to meet or exceed activity and pipeline targets. Strong communication, organization, and time management skills. Familiarity with outbound tools such as Outreach, HubSpot, or Salesforce. A growth mindset and willingness to learn. Benefits and Other Perks: Compensation: Competitive salary and equity packages, including a 401k plan. Health : 100% Employer covered comprehensive health, dental, and vision insurance with a top tier plan for you and your dependents. (US) Balance: Unlimited PTO policy. Culture: Family-Friendly environment; Regular team events and offsites. Development: Unparalleled learning and professional development opportunities. Impact: Making the internet safer by protecting online transactions. Please mention the word **COMFY** and tag RMTcyLjE3MC4xOTAuMTQ4 when applying to show you read the job post completely (#RMTcyLjE3MC4xOTAuMTQ4). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "descripcion": "At Oscilar, we're building the most advanced AI Risk Decisioningâ¢ Platform. Banks, fintechs, and digitally native organizations rely on us to manage their fraud, credit, and compliance risk with the power of AI. If you're passionate about solving complex problems and making the internet safer for everyone, this is your place. Why Join Us? Mission-driven teams: Work alongside industry veterans from Meta, Uber, Citi, and Confluent, all united by a shared goal to make the digital world safer. Ownership and impact: We believe in extreme ownership. You'll be empowered to take responsibility, move fast, and make decisions that drive our mission forward. Innovate at the cutting edge: Your work will shape how modern finance detects fraud and manages risk. Role Overview: Weâre gaining momentum and looking for driven Business Development Representatives to help generate qualified pipeline and support our growing sales organization. Youâll play a key role in identifying prospects, driving outbound activity, and creating opportunities for our Account Executives. If you thrive in a fast-paced environment and are passionate about building relationships and driving growth, this role is for you. What Youâll Do: Conduct outbound prospecting to identify and engage potential customers. Qualify inbound and outbound leads through calls, emails, and social outreach. Collaborate with Account Executives to drive pipeline growth and territory coverage. Maintain accurate data and activity tracking in CRM systems. Participate in regular coaching, team meetings, and performance reviews. What Youâll Bring: 1â2 years of experience in a BDR or SDR role, ideally in SaaS or fintech. Proven ability to meet or exceed activity and pipeline targets. Strong communication, organization, and time management skills. Familiarity with outbound tools such as Outreach, HubSpot, or Salesforce. A growth mindset and willingness to learn. Benefits and Other Perks: Compensation: Competitive salary and equity packages, including a 401k plan. Health : 100% Employer covered comprehensive health, dental, and vision insurance with a top tier plan for you and your dependents. (US) Balance: Unlimited PTO policy. Culture: Family-Friendly environment; Regular team events and offsites. Development: Unparalleled learning and professional development opportunities. Impact: Making the internet safer by protecting online transactions. Please mention the word **COMFY** and tag RMTMwLjEzMS45My4yMQ== when applying to show you read the job post completely (#RMTMwLjEzMS45My4yMQ==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
    "tags": [
     "sales"
    ],
