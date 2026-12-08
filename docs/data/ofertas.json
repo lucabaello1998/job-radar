@@ -1,5 +1,5 @@
 {
- "corrida": "2026-12-08T00:22:58Z",
+ "corrida": "2026-12-08T22:15:28Z",
  "total": 74,
  "ofertas": [
   {
@@ -190,31 +190,6 @@
     "+2 Remoto"
    ],
    "idioma": "en",
-   "estado": ""
-  },
-  {
-   "id": "getonboard:full-stack-developer-semi-senior-factor-it-santiago-00d4",
-   "fuente": "GetOnBoard",
-   "titulo": "Full-Stack Developer Semi Senior",
-   "empresa": "Factor IT",
-   "url": "https://www.getonbrd.com/jobs/full-stack-developer-semi-senior-factor-it-santiago-00d4",
-   "ubicacion": "Chile (hybrid)",
-   "salario": "",
-   "publicado": "2026-11-03",
-   "descripcion": "Buscamos experiencia práctica en proyectos productivos con las siguientes tecnologías: Frontend: React, Vue.js o Next.js. Backend: Node.js y NestJS. Lenguajes: JavaScript y TypeScript. APIs: Diseño, desarrollo e integración de APIs REST . Bases de datos: SQL relacional. Documentación y pruebas de APIs: Postman y Swagger. Control de versiones: Git y Bitbucket. CI/CD: Experiencia con Bitbucket Pipelines. Cloud: Experiencia o conocimientos prácticos en Google Cloud Platform (GCP) . Testing: Pruebas unitarias con Jest u otras herramientas equivalentes. Docker y Kubernetes. 🧪 Calidad y buenas prácticas Experiencia aplicando principios SOLID, YAGNI y Clean Architecture. Conocimientos de arquitectura de microservicios. Pruebas unitarias y validación de funcionalidades. Code Review y Clean Code. Manejo adecuado de errores y excepciones. Versionamiento y estrategias de branching. Integración y despliegue continuo (CI/CD). Seguridad aplicada al desarrollo. Documentación técnica y mejora continua. 🎓 Formación académica Profesional en Ingeniería de Sistemas, Ingeniería Informática, Ingeniería de Software o carreras afines. También podrán considerarse perfiles técnicos con experiencia equivalente y sólida trayectoria en desarrollo Full Stack. 📌 Experiencia Entre 2 y 4 años de experiencia en desarrollo Full Stack, frontend o backend en proyectos productivos. Experiencia construyendo e integrando soluciones web. Capacidad para participar en el desarrollo de funcionalidades de principio a fin. 🤝 Habilidades blandas Comunicación asertiva. Orientación al cliente. Trabajo en equipo y colaboración. Planificación y organización. Pensamiento analítico. Innovación y capacidad de aprendizaje. Proactividad y autonomía. Orientación a resultados. Desarrollar componentes frontend y servicios backend de complejidad media, siguiendo estándares técnicos. Implementar funcionalidades end-to-end, desde la interfaz de usuario hasta el backend y la capa de datos. Diseñar, desarrollar y consumir APIs REST. Implementar integraciones entre frontend y backend, gestionando flujos de datos y manejo de errores. Trabajar con bases de datos relacionales y servicios Cloud. Identificar, analizar y corregir bugs de complejidad media. Realizar mantenimiento correctivo y evolutivo de las aplicaciones. Identificar oportunidades de mejora de rendimiento en frontend y backend. Aplicar buenas prácticas de desarrollo, reutilización de componentes y principios de diseño de software. Gestionar ramas, merges y versionamiento del código. Participar en revisiones de código y actividades de mejora continua. Aplicar lineamientos de seguridad durante el desarrollo y manejo de información. Documentar funcionalidades, flujos y consideraciones técnicas. Participar en metodologías ágiles como Scrum o Kanban y colaborar con el equipo técnico en la evolución de las soluciones. ☁️ Plus: OCR en Google Cloud Platform Para uno de los integrantes de la célula será especialmente valorada la experiencia en: Soluciones de OCR en Google Cloud Platform. Servicios de lectura y extracción de información desde documentos. Procesamiento de documentos desde la nube. Integración de servicios OCR con aplicaciones backend y APIs. Construcción de flujos de extracción y procesamiento de información para procesos de negocio. Cargo: Full-Stack Developer Semi Senior. Modalidad: Híbrida. Ubicación: Santiago de Chile. Experiencia: 2 a 4 años. Cantidad de posiciones: 3.",
-   "tags": [],
-   "puntaje": 48,
-   "motivos": [
-    "+3 Next.js",
-    "+3 React",
-    "+2 TypeScript",
-    "+3 Fullstack",
-    "+1 Node",
-    "+1 SQL",
-    "+1 Contenedores",
-    "-2 Híbrido"
-   ],
-   "idioma": "es",
    "estado": ""
   },
   {
@@ -428,29 +403,6 @@
    "estado": ""
   },
   {
-   "id": "getonboard:desarrollador-a-full-stack-xintec-santiago",
-   "fuente": "GetOnBoard",
-   "titulo": "Desarrollador/a Full-Stack",
-   "empresa": "Xintec",
-   "url": "https://www.getonbrd.com/jobs/desarrollador-a-full-stack-xintec-santiago",
-   "ubicacion": "Chile (hybrid)",
-   "salario": "",
-   "publicado": "2026-11-03",
-   "descripcion": "Buscamos un/a Desarrollador/a Full Stack con experiencia comprobable en Node.js, React, Next.js y NestJS. Necesitamos a alguien que pueda desarrollar tanto backend como frontend de nuestras plataformas, trabajando de forma colaborativa con equipos de producto, diseño y DevOps para entregar soluciones escalables y de calidad. Requerimos: Experiencia sólida con Node.js. Dominio de React y Next.js. Experiencia con NestJS. Conocimiento de TypeScript. Familiaridad con APIs REST y/o GraphQL. Experiencia en GCP Valoramos además la capacidad de trabajar en equipo, comunicar avances y desafíos de forma clara, y mantener estándares de calidad (código testeable y documentado) a lo largo de todo el ciclo de desarrollo. Desarrollar y mantener APIs y servicios backend con Node.js y NestJS. Construir interfaces de usuario con React y Next.js. Colaborar en el diseño de arquitecturas y modelado de datos. Integrar servicios con sistemas existentes y APIs de terceros. Escribir código limpio, testeable y documentado. Participar en revisiones de código y ceremonias ágiles. Sumarían como puntos extra: Experiencia en GO Prácticas sólidas de testing y documentación. Te ofrecemos: Aguinaldo (bonificación) de fiestas patrias y navidad. Seguro de salud complementario, vida y catastrófico. Caja de compensación Los Andes. Posibilidad de capacitación vinculada a las necesidades de la empresa. Bono de colación (almuerzo). Bono de vacaciones Modalidad híbrida: 2 días por semana en Santiago Centro . Tipo de contrato: indefinido .",
-   "tags": [],
-   "puntaje": 40,
-   "motivos": [
-    "+3 Next.js",
-    "+3 React",
-    "+2 TypeScript",
-    "+3 Fullstack",
-    "+1 Node",
-    "-2 Híbrido"
-   ],
-   "idioma": "es",
-   "estado": ""
-  },
-  {
    "id": "getonboard:desarrollador-a-fullstack-semisenior-agroprime-santiago",
    "fuente": "GetOnBoard",
    "titulo": "Desarrollador/a Full-Stack Semisenior .NET y Angular",
@@ -532,6 +484,30 @@
    "estado": ""
   },
   {
+   "id": "getonboard:desarrollador-a-full-stack-boosmap-ciudad-de-mexico",
+   "fuente": "GetOnBoard",
+   "titulo": "Desarrollador/a Full-Stack",
+   "empresa": "Boosmap",
+   "url": "https://www.getonbrd.com/jobs/desarrollador-a-full-stack-boosmap-ciudad-de-mexico",
+   "ubicacion": "Mexico (hybrid)",
+   "salario": "",
+   "publicado": "2026-12-08",
+   "descripcion": "Indispensable Bases sólidas en Node.js , Go , Docker , React y TypeScript , demostrables con proyectos propios, práctica, trabajo previo o formación. Conocimientos básicos de bases de datos relacionales ( SQL ). Manejo de Git . Capacidad de leer código ajeno y hacer preguntas cuando algo no se entiende. Ganas reales de aprender y de recibir feedback. Comunicación clara, por escrito y en persona. Suma puntos Experiencia previa (práctica, freelance o proyectos personales) con herramientas de IA para programar. Nociones de testing y CI/CD . Conocimientos básicos de AWS / GCP . Que puedas comunicarte en ingles tanto hablado como escrito. Cómo trabajamos / qué valoramos Entender antes de entregar : la IA ayuda, pero tú debes poder explicar cada línea que subes. Preguntar temprano : preferimos una duda a tiempo que un problema después. Aprendizaje continuo : con revisión de código y espacio para crecer hacia roles más autónomos. Cuidado con lo que está en producción : hacemos cambios pequeños, probados y reversibles. Corregir errores y hacer mejoras en backend y frontend . Escribir y ampliar tests automatizados. Dar soporte de alto nivel: investigar incidentes, reproducir problemas y ayudar a diagnosticarlos. Colaborar en tareas de la migración a la nueva infraestructura y desarrollo de diferentes módulos tecnológicos. Usar IA para avanzar en tus tareas, y explicar qué hizo y por qué. Participar en code reviews , recibiendo feedback y aprendiendo de cada uno. Experiencia previa (práctica, freelance o proyectos personales) con herramientas de IA para programar. Nociones de testing y CI/CD. Conocimientos básicos de AWS/GCP. Valoramos especialmente a quienes demuestran curiosidad, piden feedback con intención y se enfocan en entender antes de avanzar.",
+   "tags": [],
+   "puntaje": 36,
+   "motivos": [
+    "+3 React",
+    "+2 TypeScript",
+    "+3 Fullstack",
+    "+1 Node",
+    "+1 SQL",
+    "+1 Contenedores",
+    "-2 Híbrido"
+   ],
+   "idioma": "es",
+   "estado": ""
+  },
+  {
    "id": "getonboard:full-stack-seniornode-js-typescript-y-react-con-ia-bc-tecnologia-santiago",
    "fuente": "GetOnBoard",
    "titulo": "Full-Stack SeniorNode.js, TypeScript y React. con IA",
@@ -549,6 +525,29 @@
     "+3 Fullstack",
     "+1 Node",
     "+1 SQL",
+    "-2 Híbrido"
+   ],
+   "idioma": "es",
+   "estado": ""
+  },
+  {
+   "id": "getonboard:full-stack-engineer-cloud-ai-boosmap-ciudad-de-mexico-santiago",
+   "fuente": "GetOnBoard",
+   "titulo": "Full-Stack Engineer – Cloud & AI",
+   "empresa": "Boosmap",
+   "url": "https://www.getonbrd.com/jobs/full-stack-engineer-cloud-ai-boosmap-ciudad-de-mexico-santiago",
+   "ubicacion": "Chile, Mexico (hybrid)",
+   "salario": "",
+   "publicado": "2026-12-08",
+   "descripcion": "Al menos 3 años de experiencia en desarrollo de software. Experiencia en desarrollo Full Stack, principalmente con Go (Golang), React y TypeScript. Experiencia en microservicios, APIs REST y bases de datos relacionales. Conocimientos y aplicación de arquitectura hexagonal, principios SOLID y patrones de diseño. Experiencia en desarrollo asistido por IA utilizando Claude Code. Conocimientos de AI-SDLC y Spec-Driven Development (SDD). Conocimientos de plataformas cloud, contenedores y CI/CD. Competencias Autonomía, pensamiento crítico, curiosidad tecnológica, capacidad de aprendizaje, resolución de problemas y orientación a generar valor para el negocio. Diseñar y desarrollar aplicaciones, APIs y microservicios. Participar en la modernización de nuestra plataforma tecnológica. Desarrollar soluciones de IA generativa, agentes y automatización inteligente. Aplicar metodologías AI-SDLC y Spec-Driven Development (SDD). Participar en decisiones de arquitectura y selección de tecnologías. Promover buenas prácticas de seguridad, calidad y escalabilidad. Contribuir y mantener en los distintos productos tecnológicos que actualmente tenemos en la compañia. Arquitectura: Clean Architecture, DDD, BFF, API Gateway, OAuth 2.0 y arquitecturas orientadas a eventos. Cloud: Google Cloud, Kubernetes, Terraform, Pub/Sub y Redis. Inteligencia artificial: integración de LLMs, LangGraph, Google ADK u otros frameworks de agentes, MCP, RAG y Context Engineering. Datos: PostgreSQL, BigQuery, ingeniería de datos, ETL/ELT e inteligencia de negocio. Mobile: React Native o tecnologías equivalentes. Observabilidad: OpenTelemetry, Grafana y Prometheus. Conocimiento de frameworks para el desarrollo de agentes y flujos de IA, tales como LangChain, LangGraph u otros equivalentes. Experiencia en integración y consumo de modelos LLM mediante plataformas cloud, tales como Google Vertex AI, Azure OpenAI y Amazon Bedrock .",
+   "tags": [],
+   "puntaje": 32,
+   "motivos": [
+    "+3 React",
+    "+2 TypeScript",
+    "+3 Fullstack",
+    "+1 SQL",
+    "+1 Contenedores",
     "-2 Híbrido"
    ],
    "idioma": "es",
@@ -944,7 +943,7 @@
    "ubicacion": "Latin America",
    "salario": "",
    "publicado": "2026-12-05",
-   "descripcion": "Jr Solutions Developer - Remote (LATAM) Location: Remote (LATAM), with daily overlap with the team's working hours Type: Full-Time Contractor (starts with a 3-month trial period) Pay: $600 USD/month during the 3-month trial period; up to $1,000 USD/month after, based on performance Top Requirements: Hands-on experience building working software with AI coding tools (e.g., Claude, Cursor, ChatGPT, Gemini) Strong problem-solving, logical reasoning, and algorithmic thinking 1-3 years of experience in a technical role, or advanced coursework in Systems Engineering, Computer Engineering, or a related field Clear English communication to explain technical work and trade-offs Language: English (CVs in English required) ABOUT RUVIXX Ruvixx helps software companies protect their intellectual property and recover revenue from unlicensed use. Our small internal team builds the platforms that our operations teams rely on every day across Latin America, Brazil, and India. The tools you build directly power case management, communications, and compliance workflows for real users. WHY JOIN US Work directly with the team lead on live internal products used daily across multiple regions. Grow your ownership and autonomy over time with monthly performance reviews during your 3-month trial period. Flexible, results-focused remote schedule (40 hours/week) that values responsiveness and outcomes over hours online. Clear compensation progression tied directly to performance. WHAT YOU'LL DO Learn our internal platforms, codebase, and anti-piracy and compliance operations. Build, fix, and improve internal platform features using AI coding tools such as Claude. Investigate user-reported issues, identify root causes, and propose and implement simple, effective solutions. Adapt internal tools to regional and client-specific workflows, business rules, and data structures. Manage code with Git/GitHub and keep tasks organized and documented in ClickUp. Communicate progress, blockers, and technical trade-offs clearly to your team lead and cross-functional stakeholders. WHAT YOU BRING 1-3 years of experience in a technical role, or advanced coursework in Systems Engineering, Computer Engineering, or a related field. Hands-on experience building working software with AI tools (Claude, Cursor, ChatGPT, or Gemini), including guiding outputs, reviewing code, and iterating. Strong problem-solving and reasoning skills, with a focus on defining the problem clearly before building. Solid logical and algorithmic thinking with an understanding of how code and software products work. High initiative and reliability in a flexible, asynchronous remote environment. Clear written and spoken English to explain what you built, how it works, and why you made specific choices. Openness to direct feedback and continuous improvement. Bonus points for: Traditional coding experience (e.g., Python or JavaScript). Experience with APIs, integrations, or workflow automation. Familiarity with CRMs or project management tools (ClickUp, Jira, Trello, Asana). Ruvixx is an equal-opportunity employer. We hire based on merit, skill, and fit, and we welcome applicants from all backgrounds. Please mention the word **PLEASINGLY** and tag RMTI4Ljg1LjUyLjE3Mw== when applying to show you read the job post completely (#RMTI4Ljg1LjUyLjE3Mw==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "descripcion": "Jr Solutions Developer - Remote (LATAM) Location: Remote (LATAM), with daily overlap with the team's working hours Type: Full-Time Contractor (starts with a 3-month trial period) Pay: $600 USD/month during the 3-month trial period; up to $1,000 USD/month after, based on performance Top Requirements: Hands-on experience building working software with AI coding tools (e.g., Claude, Cursor, ChatGPT, Gemini) Strong problem-solving, logical reasoning, and algorithmic thinking 1-3 years of experience in a technical role, or advanced coursework in Systems Engineering, Computer Engineering, or a related field Clear English communication to explain technical work and trade-offs Language: English (CVs in English required) ABOUT RUVIXX Ruvixx helps software companies protect their intellectual property and recover revenue from unlicensed use. Our small internal team builds the platforms that our operations teams rely on every day across Latin America, Brazil, and India. The tools you build directly power case management, communications, and compliance workflows for real users. WHY JOIN US Work directly with the team lead on live internal products used daily across multiple regions. Grow your ownership and autonomy over time with monthly performance reviews during your 3-month trial period. Flexible, results-focused remote schedule (40 hours/week) that values responsiveness and outcomes over hours online. Clear compensation progression tied directly to performance. WHAT YOU'LL DO Learn our internal platforms, codebase, and anti-piracy and compliance operations. Build, fix, and improve internal platform features using AI coding tools such as Claude. Investigate user-reported issues, identify root causes, and propose and implement simple, effective solutions. Adapt internal tools to regional and client-specific workflows, business rules, and data structures. Manage code with Git/GitHub and keep tasks organized and documented in ClickUp. Communicate progress, blockers, and technical trade-offs clearly to your team lead and cross-functional stakeholders. WHAT YOU BRING 1-3 years of experience in a technical role, or advanced coursework in Systems Engineering, Computer Engineering, or a related field. Hands-on experience building working software with AI tools (Claude, Cursor, ChatGPT, or Gemini), including guiding outputs, reviewing code, and iterating. Strong problem-solving and reasoning skills, with a focus on defining the problem clearly before building. Solid logical and algorithmic thinking with an understanding of how code and software products work. High initiative and reliability in a flexible, asynchronous remote environment. Clear written and spoken English to explain what you built, how it works, and why you made specific choices. Openness to direct feedback and continuous improvement. Bonus points for: Traditional coding experience (e.g., Python or JavaScript). Experience with APIs, integrations, or workflow automation. Familiarity with CRMs or project management tools (ClickUp, Jira, Trello, Asana). Ruvixx is an equal-opportunity employer. We hire based on merit, skill, and fit, and we welcome applicants from all backgrounds. Please mention the word **PLEASINGLY** and tag RMjAuMTY4LjEyOC4yNDQ= when applying to show you read the job post completely (#RMjAuMTY4LjEyOC4yNDQ=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
    "tags": [
     "programming"
    ],
@@ -1268,6 +1267,30 @@
    "estado": ""
   },
   {
+   "id": "remoteok:1138728",
+   "fuente": "RemoteOK",
+   "titulo": "Full Stack Java Engineer",
+   "empresa": "Miratech",
+   "url": "https://remoteOK.com/remote-jobs/remote-full-stack-java-engineer-miratech-1138728",
+   "ubicacion": "US Only",
+   "salario": "",
+   "publicado": "2026-12-07",
+   "descripcion": "Company Description Miratech helps visionaries change the world. We are a global IT services and consulting company that brings together enterprise and start-up innovation. Today, we support digital transformation for some of the world's largest enterprises. By partnering with both large and small players, we stay at the leading edge of technology, remain nimble even as a global leader, and create technology that helps our clients further enhance their business. We are a values-drivenÂ organizationÂ and our culture of Relentless Performance has enabled over 99% ofÂ Miratech'sÂ engagements to succeed by meeting or exceeding our scope, schedule, and/or budgetÂ objectivesÂ since ourÂ inceptionÂ in 1989.Â Miratech has coverage across 5 continents andÂ operatesÂ in over 25 countries around the world. Miratech retainsÂ nearly 1000Â full-time professionals, and our annual growth rate exceeds 25%. Job Description We are looking for a Full Stack Engineer to design, develop, and support scalable cloud-native applications that power Workforce Management (WFM), Customer Experience (CX), and operational business processes. You will use Java and Spring Boot to develop scalable backend services, React with TypeScript to create responsive user experiences, and Node.js where appropriate for supporting components. The role suits a hands-on engineer with strong software development fundamentals who can take features from technical design through implementation, testing, deployment, and production support. Experience with Workforce Management (WFM), Customer Experience (CX), or contact center solutions is an advantage Responsibilities: Design, develop, test, and maintain scalable backend services using Java, Spring Boot, and established software engineering practices. Build modern web applications using React, TypeScript, reusable components, responsive layouts, and accessible interaction patterns. Develop and consume REST APIs using an API-first approach; maintain clear OpenAPI/Swagger contracts and error handling. Design modular, maintainable solutions using microservices and appropriate object-oriented and event-driven design patterns. Use Node.js where appropriate for lightweight services, backend-for-frontend components, integrations, or development tooling. Design and optimize PostgreSQL data models and queries with attention to integrity, performance, and audit history. Design and implement reliable integrations with internal and external systems using REST APIs, webhooks, messaging, and other appropriate integration patterns. Containerize applications and contribute to cloud-based deployment patterns, configuration management, and environment consistency. Build and maintain Jenkins-based CI/CD pipelines with automated testing, quality gates, and repeatable deployments. Instrument applications with structured logging, metrics, tracing, and actionable error reporting. Troubleshoot functional and production issues and improve application performance, resilience, scalability, and maintainability. Collaborate with Product, UX, QA, DevOps, Architecture, and other engineers through design sessions, code reviews, planning, and continuous improvement. Qualifications 5+ years of full-stack software development experience, including ownership of production applications. Strong hands-on experience with Java and Spring technologies, particularly Spring Boot, REST services, persistence, security, and automated testing. Solid frontend development experience with Angular or React, TypeScript, HTML, CSS, component-based design, state management, and modern testing practices. Familiarity with Node.js for lightweight services, integrations, build tooling, or supporting components. Proven experience designing REST APIs, microservices, and maintainable applications in distributed environments. Strong SQL skills and experience designing efficient data models in PostgreSQL or comparable relational databases. Experience developing, deploying, or supporting cloud",
+   "tags": [
+    "programming"
+   ],
+   "puntaje": 16,
+   "motivos": [
+    "+3 React",
+    "+2 TypeScript",
+    "+3 Fullstack",
+    "+1 Node",
+    "-5 Solo EE.UU."
+   ],
+   "idioma": "en",
+   "estado": ""
+  },
+  {
    "id": "getonboard:full-stack-senior-java-y-angularjs-legacy-ps-grupo-hunting-santiago-43dc",
    "fuente": "GetOnBoard",
    "titulo": "Full-Stack Senior | Java y AngularJS Legacy",
@@ -1389,6 +1412,38 @@
    "estado": ""
   },
   {
+   "id": "remotive:2091045",
+   "fuente": "Remotive",
+   "titulo": "Tier III Service Desk Engineer",
+   "empresa": "Unio Digital",
+   "url": "https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045",
+   "ubicacion": "Worldwide",
+   "salario": "",
+   "publicado": "2026-12-07",
+   "descripcion": "Unió Digital is an Arizona-based managed service provider (MSP) delivering Managed IT Services, Low Voltage Cabling, Access Control, Video Surveillance, and Intrusion Services. We believe technology should be intuitive, not intimidating. We are looking for an experienced Tier 3 Service Desk Technician with exceptional problem-solving skills. You will serve as the escalation point within the team, resolving complex technical issues while also leading client onboarding and project initiatives. You are expected to be involved in direct end-user support when required. If you have a passion for ensuring top-quality user support and thrive in a collaborative environment, this role is for you. Duties · Lead and support our helpdesk environment for managed service clients · Coordinate and manage client projects, acting as a bridge between the technical team and the client to ensure project success · Provide above and beyond support to our clients and respond to queries for technical assistance in person, via phone, or electronically as required · Provide training and support to clients during the onboarding process to ensure they understand how to effectively use their new IT systems and services. · Develop project plans for client onboarding and standardization projects, outlining tasks, resources required, and estimated timelines · Install, configure, diagnose, test and resolve technical hardware and software issues · Maintain and update written client and process documentation to ensure effective knowledge management · Provide mentorship and guidance to Tier I and Tier II service desk technicians, fostering a collaborative and knowledgeable team environment · Contribute to the development and improvement of IT service management processes and practices · Evaluate and anticipate IT trends and recommend strategies and implement improvement initiatives Our Technology Stack · Helpdesk / Ticketing – HaloPSA · Documentation – Hudu · RMM – Intune / Immybot · Networking – Meraki · Email/Calendar/Voice/AD – Microsoft 365 · Security Cameras – Rhombus / Avigilon · Door Access – Avigilon Qualification · 6+ years of experience providing IT services and end-user support · Prior experience at a managed service provider is critical to understand the fast-paced nature of the industry · Client-oriented approach with a passion for delivering high-quality customer service · Proven experience leading IT projects · A self-starter who is eager to expand their qualifications · Background in providing direct end-user support · High level of attention to detail · Excellent verbal and written communication skills · IT-related degree and/or certifications (Cisco, A+, Network+, Microsoft, or equivalent) · Advanced technical knowledge, including experience with Azure AD, Active Directory, Intune, or other RMM agents Our Core Values Dream Big, Then Make it Real We flex our imagination and challenge ourselves to a higher standard. Do, rather than talk and tell. Client Driven Results Clients trust us to find solutions that deliver exceptional results. When they succeed, we succeed. Own Your Progress We continuously improve through rapid innovation and embracing our mistakes. Own it means a relentless pursuit of the solution. We Do It Right…even when no one’s watching. Period.",
+   "tags": [
+    "azure",
+    "cisco",
+    "security",
+    "video",
+    "documentation",
+    "hardware",
+    "helpdesk",
+    "onboarding",
+    "MSP",
+    "ticketing",
+    "Microsoft 365",
+    "IT systems"
+   ],
+   "puntaje": 12,
+   "motivos": [
+    "+1 Azure",
+    "+2 Remoto"
+   ],
+   "idioma": "en",
+   "estado": ""
+  },
+  {
    "id": "getonboard:senior-appian-developer-ycg-remote",
    "fuente": "GetOnBoard",
    "titulo": "Senior Appian Developer",
@@ -1501,38 +1556,6 @@
    "estado": ""
   },
   {
-   "id": "remoteok:1138532",
-   "fuente": "RemoteOK",
-   "titulo": "Infrastructure Engineer",
-   "empresa": "Maximum Technologies, Inc.",
-   "url": "https://remoteOK.com/remote-jobs/remote-infrastructure-engineer-maximum-technologies-inc-1138532",
-   "ubicacion": "Toronto",
-   "salario": "",
-   "publicado": "2026-12-04",
-   "descripcion": "Maximum is AI infrastructure for banks, delivering an operating system purpose-built for the next century of banking. By embedding intelligence natively at the foundation, Maximum empowers banks to automate complex operations, surface real-time insights, and drive growth with innovative financial products. The entire platform is engineered from the ground up to defend against modern, sophisticated threats protecting the bank and its customers. About the Role Maximumâs infrastructure is what every other team runs on: when it breaks, everything breaks. Weâre hiring an Infrastructure Engineer to help keep a fast-growing banking platform and network reliable, hardened, and moving forward. Because we build core infrastructure for banks, a strong security mindset is non-negotiable here. Security isnât handed off to a separate team; itâs built into every cluster, network boundary, secret, and change we ship. Youâll join a small, experienced infrastructure team with a large footprint and plenty of meaningful work. Weâre looking for someone who can hit the ground running, take real ownership early, and help carry both day-to-day operational work and scoped platform projects: picking up a problem, figuring it out, and seeing it through. Our Stack Cloud & IaC : GCP (primary), AWS, and Azure managed with OpenTofu/Terraform, Scalr, OPA policy guardrails, and Pkl Kubernetes & GitOps : GKE clusters managed declaratively via ArgoCD, Helm, and self-hosted CI/CD runners Security & Networking: HashiCorp Vault, Istio service mesh (mTLS), next-gen firewalls, zero-trust private access, and Workload Identity Observability : Grafana stack (Mimir, Loki, Tempo, Alloy), Prometheus alerting, and centralized audit/SIEM logging Platform Workloads : Supporting Go, TypeScript, and Python services backed by PostgreSQL, NATS, Temporal, and Redis Responsibilities Security, Identity & Compliance Manage secrets, PKI, certificates, and dynamic credentials with HashiCorp Vault, External Secrets, and cert-manager Maintain and harden network boundaries, firewall rules, zero-trust access, and Istio service-mesh policies (mTLS and least-privilege workload access) Review IAM/access, maintain policy-as-code guardrails (OPA/Rego), remediate vulnerabilities, and keep clusters and platform tooling patched Continuously look for ways to better protect the sensitive financial data flowing through the platform Support security and regulatory audits by maintaining audit/SIEM logging, gathering evidence, and automating repeatable checks Infrastructure & Platform Engineering Write, test, and review OpenTofu/Terraform, Helm charts, Kubernetes manifests, ArgoCD configs, and Pkl definitions Review teammatesâ infrastructure changes, and have yours reviewed in turn Take ownership of scoped infrastructure projects end to end â upgrades, environment provisioning, CI/CD runners, and platform improvements Automate repetitive operational and security work with Python or Go Keep cloud costs in check across GCP, AWS, and Azure, and flag or clean up waste when you spot it Reliability, Observability & Operations Diagnose and fix infrastructure, networking, and deployment issues affecting other teams, whether the cause is in our systems or upstream at a provider Spot what isnât working as well as it should â slow pipelines, noisy alerts, fragile configs, manual toil â and fix problems before they turn into incidents Improve monitoring, dashboards, and alerting across our Grafana stack so issues surface early Carry out scheduled off-hours maintenance windows safely with minimal disruption Write blameless incident write-ups, put durable fixes in place so issues donât recur, and keep runbooks and documentation up to date Qualifications Must Haves 3-5 years of hands-on experience in an infrastructure-related role: Infrastructure, Platform, DevOps, SRE, Systems, Network, or Cloud Security Engineering (software engineers with strong hands-on infrastructure experience and genuin",
-   "tags": [
-    "redis",
-    "grafana",
-    "sys admin",
-    "infosec",
-    "python",
-    "customer support",
-    "dev",
-    "testing",
-    "marketing",
-    "exec",
-    "devops",
-    "finance"
-   ],
-   "puntaje": 8,
-   "motivos": [
-    "+1 Azure",
-    "+1 Contenedores"
-   ],
-   "idioma": "en",
-   "estado": ""
-  },
-  {
    "id": "getonboard:ai-engineering-lead-niuro-remote",
    "fuente": "GetOnBoard",
    "titulo": "AI Engineering Lead",
@@ -1546,26 +1569,6 @@
    "puntaje": 8,
    "motivos": [
     "+2 Remoto"
-   ],
-   "idioma": "en",
-   "estado": ""
-  },
-  {
-   "id": "remoteok:1138553",
-   "fuente": "RemoteOK",
-   "titulo": "Business Development Representative",
-   "empresa": "Oscilar",
-   "url": "https://remoteOK.com/remote-jobs/remote-business-development-representative-oscilar-1138553",
-   "ubicacion": "Latin America",
-   "salario": "USD 49.000 - 64.500/año",
-   "publicado": "2026-12-04",
-   "descripcion": "At Oscilar, we're building the most advanced AI Risk Decisioningâ¢ Platform. Banks, fintechs, and digitally native organizations rely on us to manage their fraud, credit, and compliance risk with the power of AI. If you're passionate about solving complex problems and making the internet safer for everyone, this is your place. Why Join Us? Mission-driven teams: Work alongside industry veterans from Meta, Uber, Citi, and Confluent, all united by a shared goal to make the digital world safer. Ownership and impact: We believe in extreme ownership. You'll be empowered to take responsibility, move fast, and make decisions that drive our mission forward. Innovate at the cutting edge: Your work will shape how modern finance detects fraud and manages risk. Role Overview: Weâre gaining momentum and looking for driven Business Development Representatives to help generate qualified pipeline and support our growing sales organization. Youâll play a key role in identifying prospects, driving outbound activity, and creating opportunities for our Account Executives. If you thrive in a fast-paced environment and are passionate about building relationships and driving growth, this role is for you. What Youâll Do: Conduct outbound prospecting to identify and engage potential customers. Qualify inbound and outbound leads through calls, emails, and social outreach. Collaborate with Account Executives to drive pipeline growth and territory coverage. Maintain accurate data and activity tracking in CRM systems. Participate in regular coaching, team meetings, and performance reviews. What Youâll Bring: 1â2 years of experience in a BDR or SDR role, ideally in SaaS or fintech. Proven ability to meet or exceed activity and pipeline targets. Strong communication, organization, and time management skills. Familiarity with outbound tools such as Outreach, HubSpot, or Salesforce. A growth mindset and willingness to learn. Benefits and Other Perks: Compensation: Competitive salary and equity packages, including a 401k plan. Health : 100% Employer covered comprehensive health, dental, and vision insurance with a top tier plan for you and your dependents. (US) Balance: Unlimited PTO policy. Culture: Family-Friendly environment; Regular team events and offsites. Development: Unparalleled learning and professional development opportunities. Impact: Making the internet safer by protecting online transactions. Please mention the word **COMFY** and tag RMTI4Ljg1LjUyLjE3Mw== when applying to show you read the job post completely (#RMTI4Ljg1LjUyLjE3Mw==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
-   "tags": [
-    "sales"
-   ],
-   "puntaje": 8,
-   "motivos": [
-    "+2 Región accesible"
    ],
    "idioma": "en",
    "estado": ""
