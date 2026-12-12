@@ -1,6 +1,6 @@
 {
- "corrida": "2026-12-11T04:14:41Z",
- "total": 74,
+ "corrida": "2026-12-12T03:59:30Z",
+ "total": 75,
  "ofertas": [
   {
    "id": "remotive:2091137",
@@ -94,6 +94,30 @@
     "+2 Región accesible"
    ],
    "idioma": "en",
+   "estado": ""
+  },
+  {
+   "id": "getonboard:desarrollador-a-full-stack-typescript-nestjs-react-witi-remote",
+   "fuente": "GetOnBoard",
+   "titulo": "Desarrollador/a Full-Stack (TypeScript · NestJS · React)",
+   "empresa": "WiTi",
+   "url": "https://www.getonbrd.com/jobs/desarrollador-a-full-stack-typescript-nestjs-react-witi-remote",
+   "ubicacion": "Remote (remote_local)",
+   "salario": "",
+   "publicado": "2026-12-11",
+   "descripcion": "Mínimo 5 años en desarrollo de software y al menos 3 años con TypeScript en frontend y backend. Experiencia full-stack equilibrada (cercana a 50/50) en los mismos proyectos. NestJS avanzado: inyección de dependencias, guards, pipes, interceptors, exception filters y microservicios. React moderno: estado de servidor, caché e invalidación (TanStack Query o similar). PostgreSQL con ORM: modelado, migraciones y optimización de consultas. Colas, jobs y workers con Redis, BullMQ o equivalentes. IA generativa integrada en productos con usuarios reales (no basta su uso para programar, cursos ni pruebas de concepto). Pruebas automatizadas y arquitectura por capas, hexagonal o clean. Residir en Chile. Diseñar y desarrollar funcionalidades completas en frontend y backend. Construir API, lógica de negocio y procesos asíncronos con TypeScript y NestJS. Implementar interfaces con React, Vite, TanStack Query y Tailwind CSS. Modelar datos, crear migraciones y optimizar consultas en PostgreSQL con TypeORM. Implementar colas, jobs y workers con Redis y BullMQ. Integrar modelos de IA generativa en funcionalidades productivas, gestionando costos, errores y fallas. Escribir pruebas automatizadas y revisar código entre pares. Participar en decisiones de arquitectura y llevar cada funcionalidad hasta producción. Module Federation. Azure Entra ID o MSAL. Google Cloud o Vertex AI. OpenTelemetry. Experiencia en retail media o e-commerce. Nx, Docker y GitHub Actions. Inglés técnico A2 o superior. Plan de carrera personalizado. Certificaciones. Cursos de idiomas. Modalidad 100% remota desde Chile. Jornada completa, de lunes a viernes. Inicio en enero de 2027.",
+   "tags": [],
+   "puntaje": 52,
+   "motivos": [
+    "+3 React",
+    "+2 TypeScript",
+    "+3 Fullstack",
+    "+1 SQL",
+    "+1 Azure",
+    "+1 Contenedores",
+    "+2 Remoto"
+   ],
+   "idioma": "es",
    "estado": ""
   },
   {
@@ -570,6 +594,29 @@
    "estado": ""
   },
   {
+   "id": "getonboard:desarrollador-a-frontend-senior-next-js-react-witi-montevideo-santiago",
+   "fuente": "GetOnBoard",
+   "titulo": "Desarrollador/a Front-end Senior (Next.JS · React)",
+   "empresa": "WiTi",
+   "url": "https://www.getonbrd.com/jobs/desarrollador-a-frontend-senior-next-js-react-witi-montevideo-santiago",
+   "ubicacion": "Chile, Uruguay (hybrid)",
+   "salario": "",
+   "publicado": "2026-12-11",
+   "descripcion": "5 o más años de experiencia en desarrollo web, con al menos 2 años en React/Next.js en producción. Next.js App Router: Server Components, Server Actions, caché y SSG/ISR. React y TypeScript avanzado. Core Web Vitals y SEO técnico. Integración con APIs desde el servidor. Testing con Vitest/Jest y Testing Library. Git trunk-based y CI/CD. Buena comunicación escrita en español, autonomía y criterio técnico, orientación a producto y disposición a enseñar. Residir en Chile o Uruguay y poder asistir a la oficina: en Santiago 1 día a la semana o en Montevideo 2 a 3 días a la semana. Desarrollar y mantener funcionalidades del e-commerce con Next.js App Router, React y TypeScript. Implementar Server Components, Server Actions y estrategias de caché y renderizado (SSG/ISR). Integrar APIs desde el servidor de forma segura y eficiente. Optimizar el rendimiento (Core Web Vitals) y el SEO técnico del sitio. Escribir pruebas automatizadas con Vitest/Jest y Testing Library. Trabajar con Git trunk-based y pipelines de CI/CD. Colaborar con producto, diseño y backend, y compartir conocimiento con el equipo. gRPC/Protobuf con Node.js. Monorepos (Nx/Turborepo). Design systems multimarca (Tailwind, Radix, Storybook). Experiencia en e-commerce o retail y CMS headless. Observabilidad. Docker, Kubernetes y AWS. Desarrollo asistido por IA, con criterio. Plan de carrera personalizado. Certificaciones. Cursos de idiomas. Modalidad híbrida: en Santiago, 1 día a la semana en oficina; en Montevideo, 2 a 3 días a la semana en oficina. Jornada completa.",
+   "tags": [],
+   "puntaje": 32,
+   "motivos": [
+    "+3 Next.js",
+    "+3 React",
+    "+2 TypeScript",
+    "+1 Node",
+    "+1 Contenedores",
+    "-2 Híbrido"
+   ],
+   "idioma": "es",
+   "estado": ""
+  },
+  {
    "id": "getonboard:desarrollador-full-stack-bc-tecnologia-remote-58ae",
    "fuente": "GetOnBoard",
    "titulo": "Desarrollador Full-Stack",
@@ -671,26 +718,6 @@
     "-2 Híbrido"
    ],
    "idioma": "es",
-   "estado": ""
-  },
-  {
-   "id": "getonboard:senior-net-backend-engineer-modern-platform-niuro-remote",
-   "fuente": "GetOnBoard",
-   "titulo": "Lead .NET Back-end Engineer (Legacy & Modern Platform)",
-   "empresa": "Niuro",
-   "url": "https://www.getonbrd.com/jobs/senior-net-backend-engineer-modern-platform-niuro-remote",
-   "ubicacion": "Remote (remote_local)",
-   "salario": "",
-   "publicado": "2026-11-09",
-   "descripcion": "8+ years of software engineering experience, with 4+ recent years of senior-level C#/.NET, including hands-on .NET Framework and modern .NET (.NET 10). Proven experience as a Tech Lead or Lead Engineer: mentoring engineers and owning technical decisions. C1 English or higher, able to explain technical decisions clearly to US stakeholders. Deep .NET fundamentals (async/await, DI lifetimes, IDisposable, EF Core change tracking) and strong experience with ASP.NET Core, Entity Framework / EF Core and Dapper. Strong SQL and PostgreSQL performance tuning (execution plans, indexing), plus hands-on Redis and CQRS. AWS asynchronous pipelines (SQS, retries, dead-letter queues, IAM, CloudWatch) and production Terraform. Distributed systems experience: event-driven and clean architecture, idempotency, concurrency and background workers. Track record of safely maintaining large legacy codebases and troubleshooting production issues. Hands-on use of Claude Code in software engineering workflows. Skills C# .NET Framework .NET 10 ASP.NET Core Entity Framework Core Dapper SQL PostgreSQL Redis CQRS AWS Amazon SQS Terraform Event-Driven Architecture Distributed Systems Production Troubleshooting Technical Leadership Claude Code Lead and mentor backend engineers, set engineering standards and own technical decisions from design to delivery. Clarify business requirements, tax rules and acceptance criteria with Product and technical stakeholders. Maintain and safely evolve the legacy .NET Framework platform, using it as the reference for incremental migration. Design and build modern services and asynchronous workflows that handle retries, duplicates and concurrency with exactly-once effects on financial data. Lead production incident response and SQL/data-access performance work on both platforms, especially during tax season. Drive AI-assisted development with Claude Code and make sure generated output is validated before production. Clean Architecture Outbox Pattern Transactional Messaging .NET Framework Migration JSON Schema Tax Software Fintech Regulated Domains React MCP We provide the opportunity to participate in impactful and technically rigorous industrial data projects that drive innovation and professional growth. Our work environment emphasizes technical excellence, collaboration, and continuous innovation. Niuro supports a 100% remote work model, allowing flexibility in work location globally. We invest in career development through ongoing training programs and leadership opportunities, ensuring continuous growth and success. Upon successful completion of the initial contract, there is potential for long-term collaboration and stable, full-time employment, reflecting our long-term commitment to our team members. Joining Niuro means becoming part of a global community dedicated to technological excellence and benefiting from a strong administrative support infrastructure that enables you to focus on impactful work without distraction.",
-   "tags": [],
-   "puntaje": 28,
-   "motivos": [
-    "+4 .NET / C#",
-    "+1 SQL",
-    "+2 Remoto"
-   ],
-   "idioma": "en",
    "estado": ""
   },
   {
@@ -920,25 +947,6 @@
     "-2 Híbrido"
    ],
    "idioma": "es",
-   "estado": ""
-  },
-  {
-   "id": "getonboard:web-app-full-stack-engineer-niuro-remote-03c6",
-   "fuente": "GetOnBoard",
-   "titulo": "Web App Full-Stack Engineer",
-   "empresa": "Niuro",
-   "url": "https://www.getonbrd.com/jobs/web-app-full-stack-engineer-niuro-remote-03c6",
-   "ubicacion": "Remote (remote_local)",
-   "salario": "",
-   "publicado": "2026-11-09",
-   "descripcion": "Requirements Senior-level engineer with 5+ years of professional software development experience. Proven experience developing and maintaining production web applications. Strong backend development experience. Hands-on experience developing AI features. Practical experience working with large language models (LLMs). Practical experience with computer vision. C1 English level or higher. Hands-on experience with production web application development, AI feature development, Web APIs, software architecture, testing, and deployment. We value sound technical judgment, independent execution, and the ability to solve complex engineering problems while delivering measurable product impact. We are seeking a Senior Web App Full Stack Engineer to build and improve production web applications with a strong focus on backend systems and AI-powered capabilities. You will work across the stack, taking ownership of features from design and implementation through deployment and iteration. Design, implement, test, and maintain full stack web application features for production use. Build backend services and APIs that support reliable, scalable application functionality. Develop and integrate AI features using LLMs and computer vision techniques. Own technical delivery from problem definition through implementation, deployment, monitoring, and iteration. Investigate production issues, identify root causes, and implement durable fixes. Review performance data and use findings to improve application quality and user experience. Desirable (not required) Experience with deploying and operating AI/ML-powered features in production (reliability, latency, and monitoring). Track record of improving system performance using production metrics and experiments. Experience collaborating with cross-functional stakeholders across design, implementation, and iteration. This is a full-time, 100% remote engagement. You will work directly with the client's small product team and founders on a live product, with real ownership of the application and the opportunity to make a measurable impact. Upon successful completion of the initial contract, there is potential for long-term collaboration and stable, full-time employment, reflecting our long-term commitment to our team members. Joining Niuro means becoming part of a global community dedicated to technological excellence and benefiting from strong administrative support infrastructure that enables you to focus on impactful work without distraction.",
-   "tags": [],
-   "puntaje": 20,
-   "motivos": [
-    "+3 Fullstack",
-    "+2 Remoto"
-   ],
-   "idioma": "en",
    "estado": ""
   },
   {
@@ -1174,6 +1182,25 @@
    "estado": ""
   },
   {
+   "id": "getonboard:desarrollador-a-full-stack-senior-ps-grupo-hunting-santiago-4cef",
+   "fuente": "GetOnBoard",
+   "titulo": "Desarrollador/a Full-Stack Senior",
+   "empresa": "PS GRUPO HUNTING",
+   "url": "https://www.getonbrd.com/jobs/desarrollador-a-full-stack-senior-ps-grupo-hunting-santiago-4cef",
+   "ubicacion": "Chile (no_remote)",
+   "salario": "CLP 250 - 300",
+   "publicado": "2026-12-11",
+   "descripcion": "Al menos 4 años de experiencia reciente en desarrollo con el stack tecnológico indicado. Experiencia práctica, reciente y comprobable en AngularJS 1.x, específicamente en las versiones 1.3 y/o 1.8. Experiencia en Java 7, Java 8, Spring Boot, Oracle y Git. Experiencia en proyectos del sector bancario, FinTech o instituciones financieras. Experiencia en mantenimiento de aplicaciones existentes y resolución de incidencias técnicas. Residencia en Santiago o alrededores. Competencias que buscamos Proactividad e iniciativa. Capacidad de análisis y resolución de problemas. Trabajo en equipo y comunicación efectiva. Autocrítica y orientación a la mejora continua. Interés por la actualización tecnológica y el aprendizaje constante. Capacidad para identificar y proponer mejoras tecnológicas. Mantener, optimizar y desarrollar funcionalidades en aplicaciones existentes con AngularJS 1.x. Implementar y mantener servicios backend con Java 7, Java 8 y Spring Boot, según el entorno de cada aplicación. Trabajar con bases de datos Oracle, revisando consultas SQL, analizando problemas de datos y ajustando integraciones. Diagnosticar y corregir incidencias de punta a punta, desde la interfaz hasta el backend y la base de datos. Gestionar cambios con Git, participar en revisiones de código y apoyar las pruebas y documentación técnica. Identificar oportunidades de mejora y proponer estrategias de modernización gradual y micromigraciones tecnológicas. Colaborar con desarrolladores, Product Owners y Tech Leaders, aportando soluciones que permitan mejorar las plataformas existentes. Certificación en Java SE, como Oracle Certified Professional (OCP). Certificaciones o formación acreditable en Spring o bases de datos Oracle. Experiencia en integración de APIs REST y pruebas unitarias. Experiencia en modernización gradual o migraciones parciales de aplicaciones Legacy. Conocimientos en versiones modernas de Angular. Ubicación: Santiago, Región Metropolitana. Modalidad: híbrida, con presencialidad de dos días al mes. Renta líquida mensual: $3.000.000.",
+   "tags": [],
+   "puntaje": 16,
+   "motivos": [
+    "+3 Fullstack",
+    "+1 SQL"
+   ],
+   "idioma": "es",
+   "estado": ""
+  },
+  {
    "id": "getonboard:full-stack-senior-java-y-angularjs-legacy-ps-grupo-hunting-santiago-43dc",
    "fuente": "GetOnBoard",
    "titulo": "Full-Stack Senior | Java y AngularJS Legacy",
@@ -1284,7 +1311,7 @@
    "ubicacion": "US Only",
    "salario": "USD 150.000 - 195.000/año",
    "publicado": "2026-12-09",
-   "descripcion": "Senior Product Engineer RemoteÂ Â·Â Full-time About Shortcut Shortcut is the project management platform engineering teams actually like using. It's fast, opinionated, and free of the admin sprawl that slows other tools down. And with Korey , our AI agent, a rough idea becomes a dev-ready spec in seconds. Korey breaks the work into tasks, keeps an eye on project health, and coordinates work with coding agents like Cursor and Devin. In Shortcut, assigning a story to an agent works just like assigning it to a teammate. We're a lean, fully remote Series B team backed by Greylock and Battery Ventures. Everyone here ships, everyone learns from each other, and we use what we build every day. The Role As a Product Engineer, you'll own your projects from start to finish: understanding the user problem, building the solution alongside Product and Design, and measuring whether it worked. Most of that work will be on Korey. You've shipped LLM products before, so when Korey's answer falls short, you'll know whether the fix lives in the prompt, the retrieval, the tool calls or the agent harness, and how to prove it made things better. You won't just build Korey; you'll help decide what it becomes. What You'll Do Ship features on Korey end to end, full-stack in TypeScript on Node Shape Korey's architecture: retrieval, prompts, tool calls, agent lifecycles and state across contexts Build and improve eval pipelines that balance quality, latency, and cost, and tie changes to measurable outcomes for users Design APIs for both humans and agents Take turns as the on-call engineer Our stack: TypeScript and Node, Postgres, AWS, Zero (Rocicorp's sync engine), and large language models powering Korey. What We're Looking For 5+ years of software engineering experience, with a background building SaaS products Hands-on experience running full-stack TypeScript/JavaScript and server-side Node.js applications in production You've built and shipped a product with an LLM at its core, ideally on a TypeScript/JavaScript stack, including evals, observability, and safety guardrails Agent leverage: you use agentic coding tools daily, you know how to structure work so agents execute it well, and you rigorously verify what they produce Product taste and ownership: you dig into user problems and define clear outcomes, then cut through ambiguity and see open-ended work through Speed, in both senses: you'd rather ship and adjust course than wait for the perfect plan, and you keep pace with rapidly changing tools Compensation & Benefits 150K - 195K base salary, plus equity Flexible PTO, health/vision/dental, company holidays, and generous parental leave Annual learning stipend Remote (continental US) with a home-office stipend This role is remote within the United States, and the salary range listed reflects Shortcut's good-faith compensation expectations for this position. Final offers may vary based on experience, skills, and location. Candidates must be authorized to work in the United States. Shortcut does not currently sponsor employment visas for this role. Shortcut is proud to be an Equal Opportunity Employer. We value diverse backgrounds and perspectives and provide accommodations upon request. Please mention the word **CORRECT** and tag RMjAuNjQuMTA3LjE0NQ== when applying to show you read the job post completely (#RMjAuNjQuMTA3LjE0NQ==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "descripcion": "Senior Product Engineer RemoteÂ Â·Â Full-time About Shortcut Shortcut is the project management platform engineering teams actually like using. It's fast, opinionated, and free of the admin sprawl that slows other tools down. And with Korey , our AI agent, a rough idea becomes a dev-ready spec in seconds. Korey breaks the work into tasks, keeps an eye on project health, and coordinates work with coding agents like Cursor and Devin. In Shortcut, assigning a story to an agent works just like assigning it to a teammate. We're a lean, fully remote Series B team backed by Greylock and Battery Ventures. Everyone here ships, everyone learns from each other, and we use what we build every day. The Role As a Product Engineer, you'll own your projects from start to finish: understanding the user problem, building the solution alongside Product and Design, and measuring whether it worked. Most of that work will be on Korey. You've shipped LLM products before, so when Korey's answer falls short, you'll know whether the fix lives in the prompt, the retrieval, the tool calls or the agent harness, and how to prove it made things better. You won't just build Korey; you'll help decide what it becomes. What You'll Do Ship features on Korey end to end, full-stack in TypeScript on Node Shape Korey's architecture: retrieval, prompts, tool calls, agent lifecycles and state across contexts Build and improve eval pipelines that balance quality, latency, and cost, and tie changes to measurable outcomes for users Design APIs for both humans and agents Take turns as the on-call engineer Our stack: TypeScript and Node, Postgres, AWS, Zero (Rocicorp's sync engine), and large language models powering Korey. What We're Looking For 5+ years of software engineering experience, with a background building SaaS products Hands-on experience running full-stack TypeScript/JavaScript and server-side Node.js applications in production You've built and shipped a product with an LLM at its core, ideally on a TypeScript/JavaScript stack, including evals, observability, and safety guardrails Agent leverage: you use agentic coding tools daily, you know how to structure work so agents execute it well, and you rigorously verify what they produce Product taste and ownership: you dig into user problems and define clear outcomes, then cut through ambiguity and see open-ended work through Speed, in both senses: you'd rather ship and adjust course than wait for the perfect plan, and you keep pace with rapidly changing tools Compensation & Benefits 150K - 195K base salary, plus equity Flexible PTO, health/vision/dental, company holidays, and generous parental leave Annual learning stipend Remote (continental US) with a home-office stipend This role is remote within the United States, and the salary range listed reflects Shortcut's good-faith compensation expectations for this position. Final offers may vary based on experience, skills, and location. Candidates must be authorized to work in the United States. Shortcut does not currently sponsor employment visas for this role. Shortcut is proud to be an Equal Opportunity Employer. We value diverse backgrounds and perspectives and provide accommodations upon request. Please mention the word **CORRECT** and tag RMjAuMTcyLjIyMy4xOTM= when applying to show you read the job post completely (#RMjAuMTcyLjIyMy4xOTM=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
    "tags": [
     "programming"
    ],
@@ -1493,7 +1520,7 @@
    "ubicacion": "UK Only",
    "salario": "",
    "publicado": "2026-12-08",
-   "descripcion": "About Intermedia: Intermedia has established itself as a leading provider of cloud communications and collaboration tech that allows companies to connect better. We have a strong track record of growth, profitability, and creating an environment where everyone matters. Everyone. While we are fast-paced and admittedly a bit intense, we promise that you wonât be bored. You will find Intermedia is a place where you can indulge your passion for creating and supporting great cloud technology. Whatâs more, we always look to promote from within and have many employees who have been with us 10, 15, and 20+ years! Are you looking for a company where YOUR VOICE is heard? Where you can MAKE A DIFFERENCE? Do you THRIVE in a FAST-PACED work environment? Do you wake every morning EXCITED to work with GREAT PEOPLE and create SUCCESS TOGETHER? Then Intermedia is the place for you. Culture at Intermedia is built on teamwork and transparency.Â We hold each other accountable and always have each otherâs back! Are you ready to make your mark? About the Role: While primarily remote, this role may require occasional visits to the Bristol office or London. We are looking for a proactive and eager DevOps Engineer with experience in building, maintaining, and operating Linux based infrastructure at scale. This role is perfect for someone with a passion for automation and efficiency and thrives in a collaborative multi-national environment. What Youâll Be Doing Collaborate closely with fellow devops engineers and the development team to deploy and maintain application infrastructure. Assist in the development and support of tooling to streamline the deployment and maintenance of our products. Work with Github, Jenkins, and Chef to deploy applications from development through to production environments. Support both in-house and third-party applications, including handling deployments, upgrades, and troubleshooting. Build and manage automation pipelines for application deployment and maintenance. Engage in the day-to-day management of Linux servers via the command line Create monitoring dashboards and alerts in Grafana leveraging Prometheus and Alertmanager. Document processes and best practices clearly and concisely. Participate in incident solving on-call rotation. What You Will Bring to the Role 2+ years of experience in DevOps Engineering or a related field. Strong understanding of the Linux operating system and comfort working at the command line. Experience with using Chef or other configuration management tools to automate the creation and maintenance of servers and applications. Ability to design, implement, and manage CI/CD pipelines using GitHub, Github Actions, and Jenkins. Solid understanding of networking principles, including DNS, TCP/UDP, firewalls, and load balancers. A willingness to dive into both complex systems and more routine tasks, ensuring that everything runs smoothly. A foundational understanding of security best practices. Proficiency with scripting languages like Bash, Ruby, Python, or Go. Diversity, Inclusion, and Equal Opportunity We hire, promote, and compensate employees based on their ability to perform their job responsibilities, without regard to race, color, creed, religion, sex, gender, marital status, national origin, ancestry, age, citizenship, physical or mental disability, sexual orientation, or any other basis protected by applicable law (collectively referred to in our Code of Conduct as âProtected Classesâ). We do not tolerate employment discrimination in the workplace, and we are committed to making reasonable accommodations for identified disabilities or other limitations as required by all applicable laws. We are an equal opportunity employer and value diversity at our company. We do not discriminate on the basis of race, religion, color, national origin, gender, sexual orientation, age, marital status, veteran status, or disability status. Please mention the word **ENVY** and tag RMjAuNjQuMTA3L",
+   "descripcion": "About Intermedia: Intermedia has established itself as a leading provider of cloud communications and collaboration tech that allows companies to connect better. We have a strong track record of growth, profitability, and creating an environment where everyone matters. Everyone. While we are fast-paced and admittedly a bit intense, we promise that you wonât be bored. You will find Intermedia is a place where you can indulge your passion for creating and supporting great cloud technology. Whatâs more, we always look to promote from within and have many employees who have been with us 10, 15, and 20+ years! Are you looking for a company where YOUR VOICE is heard? Where you can MAKE A DIFFERENCE? Do you THRIVE in a FAST-PACED work environment? Do you wake every morning EXCITED to work with GREAT PEOPLE and create SUCCESS TOGETHER? Then Intermedia is the place for you. Culture at Intermedia is built on teamwork and transparency.Â We hold each other accountable and always have each otherâs back! Are you ready to make your mark? About the Role: While primarily remote, this role may require occasional visits to the Bristol office or London. We are looking for a proactive and eager DevOps Engineer with experience in building, maintaining, and operating Linux based infrastructure at scale. This role is perfect for someone with a passion for automation and efficiency and thrives in a collaborative multi-national environment. What Youâll Be Doing Collaborate closely with fellow devops engineers and the development team to deploy and maintain application infrastructure. Assist in the development and support of tooling to streamline the deployment and maintenance of our products. Work with Github, Jenkins, and Chef to deploy applications from development through to production environments. Support both in-house and third-party applications, including handling deployments, upgrades, and troubleshooting. Build and manage automation pipelines for application deployment and maintenance. Engage in the day-to-day management of Linux servers via the command line Create monitoring dashboards and alerts in Grafana leveraging Prometheus and Alertmanager. Document processes and best practices clearly and concisely. Participate in incident solving on-call rotation. What You Will Bring to the Role 2+ years of experience in DevOps Engineering or a related field. Strong understanding of the Linux operating system and comfort working at the command line. Experience with using Chef or other configuration management tools to automate the creation and maintenance of servers and applications. Ability to design, implement, and manage CI/CD pipelines using GitHub, Github Actions, and Jenkins. Solid understanding of networking principles, including DNS, TCP/UDP, firewalls, and load balancers. A willingness to dive into both complex systems and more routine tasks, ensuring that everything runs smoothly. A foundational understanding of security best practices. Proficiency with scripting languages like Bash, Ruby, Python, or Go. Diversity, Inclusion, and Equal Opportunity We hire, promote, and compensate employees based on their ability to perform their job responsibilities, without regard to race, color, creed, religion, sex, gender, marital status, national origin, ancestry, age, citizenship, physical or mental disability, sexual orientation, or any other basis protected by applicable law (collectively referred to in our Code of Conduct as âProtected Classesâ). We do not tolerate employment discrimination in the workplace, and we are committed to making reasonable accommodations for identified disabilities or other limitations as required by all applicable laws. We are an equal opportunity employer and value diversity at our company. We do not discriminate on the basis of race, religion, color, national origin, gender, sexual orientation, age, marital status, veteran status, or disability status. Please mention the word **ENVY** and tag RMjAuMTcyLjIyM",
    "tags": [
     "devops"
    ],
