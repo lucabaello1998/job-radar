@@ -1,7 +1,29 @@
 {
- "corrida": "2026-12-15T08:23:11Z",
- "total": 73,
+ "corrida": "2026-12-16T04:58:09Z",
+ "total": 72,
  "ofertas": [
+  {
+   "id": "getonboard:lead-frontend-engineer-react-net-niuro-remote-0c55",
+   "fuente": "GetOnBoard",
+   "titulo": "Lead Front-end Engineer (React/.NET)",
+   "empresa": "Niuro",
+   "url": "https://www.getonbrd.com/jobs/lead-frontend-engineer-react-net-niuro-remote-0c55",
+   "ubicacion": "Remote (remote_local)",
+   "salario": "",
+   "publicado": "2026-12-15",
+   "descripcion": "8+ years of software engineering experience 3+ years of production React and TypeScript, including hooks, state management, memoization, code splitting and ES6+ Hands-on production C#/.NET and Entity Framework experience, including EF queries, migrations and schema changes written by the candidate. Frontend-only or exposure-level .NET does not qualify 4+ years as Tech Lead, Team Lead or Engineering Manager, documented in work history while remaining hands-on in production code API contract design between React and .NET, including non-breaking EF schema changes and TypeScript types generated from C# DTOs Web accessibility and performance in production (WCAG 2.2 AA, Lighthouse 90+) Refactoring legacy code and troubleshooting production issues across browsers, devices and backend services Hands-on experience with Claude Code, with the ability to validate, test and explain AI-generated work Availability to work US Eastern hours, including tax season (October 15 to April) and an on-call rotation C1 English level or higher, able to explain technical decisions to US stakeholders Hands-on experience with API Design, Schema Migrations, Web Performance, Next.js, Tailwind and Testing. UX experience with a strong understanding of user-centered design principles and the ability to translate UX requirements into effective frontend solutions. Skills C# Entity Framework React TypeScript ES6+ API Design Schema Migrations WCAG 2.2 Web Performance Claude Code Next.js .NET Team Leadership Run daily execution for the team, unblock engineers and set processes that keep delivery quality high, including test-first development, roughly 300-line pull requests and Jira workflows. Own API contract design between React and .NET, treating the contract as the source of truth and generating TypeScript types from C# DTOs. Write and review production C#/.NET and Entity Framework code, including queries, migrations and non-breaking schema changes. Build and optimize React and TypeScript features to WCAG 2.2 AA and Lighthouse 90+ standards. Lead refactoring of legacy code and troubleshoot production issues across browsers, devices and backend services, including on-call coverage during tax season. Use Claude Code to accelerate delivery, validating, testing and explaining all AI-generated work before it ships. Next.js Tailwind CSS Figma Jest React Testing Library AWS Legacy .NET Migration PII Handling We provide the opportunity to participate in impactful and technically rigorous industrial data projects that drive innovation and professional growth. Our work environment emphasizes technical excellence, collaboration, and continuous innovation. Niuro supports a 100% remote work model, allowing flexibility in work location globally. We invest in career development through ongoing training programs and leadership opportunities, ensuring continuous growth and success. Upon successful completion of the initial contract, there is potential for long-term collaboration and stable, full-time employment, reflecting our long-term commitment to our team members. Joining Niuro means becoming part of a global community dedicated to technological excellence and benefiting from a strong administrative support infrastructure that enables you to focus on impactful work without distraction.",
+   "tags": [],
+   "puntaje": 56,
+   "motivos": [
+    "+3 Next.js",
+    "+3 React",
+    "+2 TypeScript",
+    "+4 .NET / C#",
+    "+2 Remoto"
+   ],
+   "idioma": "en",
+   "estado": ""
+  },
   {
    "id": "getonboard:desarrollador-semi-senior-vue-y-c-net-alluxi-remote-d2a3",
    "fuente": "GetOnBoard",
@@ -83,6 +105,29 @@
    "salario": "1.200 - 1.800",
    "publicado": "2026-11-16",
    "descripcion": "ENGLISH C1+ Proactive, communicative and comfortable with feedback Strong with our stack (React/Node/TypeScript/Postgres) AI-native: you use Cursor / Claude Code / etc, but you read, understand code you ship Experience working in similar setup Good English communication Details: Full-time only: this is not a part-time or freelance gig, we want someone fully committed Remote, long-term role with room to grow into a lead position as the team expands Fixed pay + Bonus (based on daily assessment of work, all factors) AI agent UX flows: smooth out and improve core user flows Internal CRM: build our own tool for client follow-ups Security: audit and harden the app (multi-tenant isolation, auth, webhooks) Sentry Coralogix Performance: make the app faster and more efficient Offline mode, big one: techs must be able to work in the field without signal Advanced statistics: big reporting/analytics upgrade of all users Affiliate CRM Plus ongoing smaller features and fixes Fixed pay + Bonus (based on daily assessment of work, all factors) Guaranteed salary growth + bonuses growth Potential Relocation to US",
+   "tags": [],
+   "puntaje": 48,
+   "motivos": [
+    "+3 React",
+    "+2 TypeScript",
+    "+3 Fullstack",
+    "+1 Node",
+    "+1 SQL",
+    "+2 Remoto"
+   ],
+   "idioma": "en",
+   "estado": ""
+  },
+  {
+   "id": "getonboard:senior-full-stack-engineer-cocoon-remote-35a1",
+   "fuente": "GetOnBoard",
+   "titulo": "Senior Full-Stack Engineer",
+   "empresa": "Cocoon",
+   "url": "https://www.getonbrd.com/jobs/senior-full-stack-engineer-cocoon-remote-35a1",
+   "ubicacion": "Remote (remote_local)",
+   "salario": "6.700 - 8.350",
+   "publicado": "2026-12-15",
+   "descripcion": "7+ years of software-engineering experience, including recent full-stack product development and shipping production software. Deep TypeScript and React experience, including architecting and building modern web applications—not just UI components. Strong full-stack range, including APIs, integrations, and data access; PostgreSQL and Node.js or Java/Spring Boot experience is valuable. Experience building and shipping production mobile applications, ideally with React Native / Expo or a comparable cross-platform framework. Experience directing AI coding agents through specifications, context, skills, and automated tests, carefully validate their output, to materially improve your speed and quality. Experience shipping AI-enabled features to real users using LLMs, agents, retrieval/RAG, document AI, or similar, and evaluating quality, managing failures, and improving them in production. Strong product sense: you help shape what gets built, challenge assumptions, and turn product direction into polished software without a pixel-by-pixel handoff. High ownership and agency, with experience taking products or major features from concept through production and owning the outcome. Ability to move quickly without sacrificing engineering judgment, ideally in a startup or other high-autonomy environment. Take responsibility for outcomes, proactively identifying problems and opportunities and bringing recommendations for how to address them. Ability to make pragmatic tradeoffs among speed, quality, architecture, and business needs. Ability to shape product design and user experience from the technical side in partnership with our CEO, Product team, and Principal Engineer. Bring a strong technical and product point of view: constructively challenge specifications or proposed approaches when needed, help resolve incomplete requirements, and move ideas toward concrete solutions rather than waiting for every detail to be defined. Experience modernizing legacy web architectures without turning targeted migrations into wholesale rewrites; WordPress or headless CMS migration experience is a plus. Near-fluent professional English (C1 or equivalent). Full-stack product delivery Lead development of Cocoon's homeowner, partner, and internal apps, from first prototype to production. Own features end to end, from product requirements and architecture through implementation, deployment, monitoring, and iteration. Build the APIs, integrations, validation, and tests your features require, working within the broader platform architecture owned by our Principal Engineer. Build clean, responsive production interfaces without requiring pixel-by-pixel specifications. AI-native engineering Use AI coding tools throughout the software development journey, including rapid prototyping, testing, debugging, refactoring, documentation, and code review wherever they materially improve speed or quality. Set quality gates for AI-assisted work, and develop effective approaches to context engineering, specifications, agent workflows, tool use, validation, automated testing, and review of AI-generated work. AI-enabled product development Work with our Principal Engineer and Product team to build and ship AI-enabled product capabilities and experiences. Build AI capabilities with appropriate attention to reliability, evaluation, guardrails, cost, latency, and user experience, not simply by connecting an LLM API. Design how AI shows up in the product: streaming states, citations or confidence cues, editable outputs, fast retries, and graceful failure when models stall or miss. Web architecture and modernization Own the evolution of Cocoon's front-end and web application architecture. Lead replacement of our existing headless CMS / WordPress-dependent front-end architecture, and take ownership of the front-end codebase from our outsourced development team. Mobile application development Define and lead Cocoon's evolution from mobile web to a native mobile application, from ar",
    "tags": [],
    "puntaje": 48,
    "motivos": [
@@ -196,27 +241,6 @@
     "+1 SQL",
     "+2 Remoto",
     "+2 Región accesible"
-   ],
-   "idioma": "en",
-   "estado": ""
-  },
-  {
-   "id": "getonboard:lead-frontend-engineer-react-net-niuro-remote",
-   "fuente": "GetOnBoard",
-   "titulo": "Lead Front-end Engineer (React/.NET)",
-   "empresa": "Niuro",
-   "url": "https://www.getonbrd.com/jobs/lead-frontend-engineer-react-net-niuro-remote",
-   "ubicacion": "Remote (remote_local)",
-   "salario": "",
-   "publicado": "2026-11-27",
-   "descripcion": "Mandatory: demonstrable hands-on professional experience building and maintaining production .NET applications with C# and Entity Framework. Frontend-only experience or theoretical .NET exposure is not sufficient. 5+ years of professional software engineering experience, with at least 3 years of production-level React experience. Proven experience leading engineering teams as a Tech Lead, Team Lead, or Engineering Manager (must be clearly documented in your resume). Deep expertise in modern React, including hooks, functional components, and state management. Strong proficiency in TypeScript, ES6+, RESTful APIs, and asynchronous JavaScript. C1 English level or higher. Hands-on experience with REST APIs, Software Architecture, Technical Leadership. UX experience with a strong understanding of user-centered design principles and the ability to translate UX requirements into effective frontend solutions Deep expertise in .NET and Entity Framework, including hands-on C# development. The platform is backend-driven, so this role works directly in the .NET codebase. Skills React .NET C# Entity Framework TypeScript JavaScript REST APIs State Management Software Architecture Technical Leadership Lead and mentor a team of frontend and cross-functional engineers, setting daily technical direction and code review standards. Architect and build complex React components and feature modules with minimal supervision. Optimize application performance using code splitting, memoization, and efficient state management. Collaborate with backend engineers to design API contracts and contribute directly to .NET backend tasks when necessary. Identify and resolve team bottlenecks, diagnose production issues across browsers, and maintain high standards for testing and documentation. Jest React Testing Library Fintech We provide the opportunity to participate in impactful and technically rigorous industrial data projects that drive innovation and professional growth. Our work environment emphasizes technical excellence, collaboration, and continuous innovation. Niuro supports a 100% remote work model, allowing flexibility in work location globally. We invest in career development through ongoing training programs and leadership opportunities, ensuring continuous growth and success. Upon successful completion of the initial contract, there is potential for long-term collaboration and stable, full-time employment, reflecting our long-term commitment to our team members. Joining Niuro means becoming part of a global community dedicated to technological excellence and benefiting from a strong administrative support infrastructure that enables you to focus on impactful work without distraction.",
-   "tags": [],
-   "puntaje": 44,
-   "motivos": [
-    "+3 React",
-    "+2 TypeScript",
-    "+4 .NET / C#",
-    "+2 Remoto"
    ],
    "idioma": "en",
    "estado": ""
@@ -510,40 +534,6 @@
    "estado": ""
   },
   {
-   "id": "remotive:2069746",
-   "fuente": "Remotive",
-   "titulo": "Tech Lead Full-Stack Rails Engineer",
-   "empresa": "Mitre Media",
-   "url": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746",
-   "ubicacion": "USA, Canada, USA timezones",
-   "salario": "$170k - $200k",
-   "publicado": "2026-11-14",
-   "descripcion": "About Mitre Media Mitre Media is redefining FinTech with AI-driven tools that empower millions of investors. Our portfolio, including Dividend.com and MutualFunds.com, leverages LLMs to deliver novel data insights and visually rich user experiences. For over a decade, we’ve served individual investors, financial advisors, and top asset managers like BlackRock and Vanguard through our premium data, tools, and advertising solutions. Join our lean, entrepreneurial team to shape the future of AI-powered investing from your location ±3 hours from Eastern Time. Our users are deeply engaged, spending over 5 minutes per visit with a bounce rate below 10%, researching investments across hundreds of different categories. With 40 million brokerage accounts in the U.S., we take pride in building tools that make a real impact, fostering a culture of trust, innovation, and dynamism. If you’re passionate about financial technology and AI, we’d love to connect! About the Role As a Full-Stack Rails Tech Lead, you’ll architect and implement LLM-powered web applications within our microservices-based Rails 8 platform. Reporting directly to our CTO, you’ll collaborate with a small, high-impact team to deliver user experiences across Dividend.com, MutualFunds.com and other brands within our portfolio. This role combines expert Ruby on Rails skills with AI integration expertise, requiring you to leverage LLMs in your development workflow, state management and user interactions. You’ll work in a remote-first hybrid environment, which encourages in person collaboration, using ShapeUp to manage projects that trade-off on-time delivery for de-scoped outcomes. As a technical leader, you'll have a seat at the table shaping system architecture, implementing core features all while embracing an entrepreneurial mindset and a “get things done” mentality. Responsibilities Architect and maintain Rails applications (Rails 8) Integrate LLMs into our microservices architecture for state management and real-time user experiences. Enhance front-end experiences with Hotwire, StimulusJS, or React, ensuring seamless AI-driven interactions. Optimize LLM inference for low latency and cost, using caching and asynchronous processing. Required Technical Skills Back-End Ruby (5+ years, expert-level) Ruby on Rails (Rails 6-8 preferred) PostgreSQL (or MySQL) Elasticsearch Redis Docker Front-End StimulusJS or JavaScript ES6 Tailwind CSS HTML HTTP AI Integration Experience integrating AI/ML models (e.g., LLMs, NLP) with web applications Familiarity with LLM frameworks (e.g., LangChain, Hugging Face) or APIs (e.g., xAI, Anthropic) Nice-to-Have Technical Skills Kubernetes for microservices orchestration React for advanced front-end components Graph databases for complex financial data Contributions to open-source RoR or AI projects Required Soft Skills Entrepreneurial mindset with a passion for AI and FinTech Natural leader who mentors and inspires teammates Problem-solver with a “get things done” mentality Excellent communication, thriving in remote and cross-team collaboration Attention to detail, ensuring clean, maintainable code Team player comfortable as an individual contributor Why Join Us? Impactful Work : Build AI-powered tools that help millions of investors make informed decisions from data-driven insights. Cutting-Edge Tech : Work with Rails 8, LLMs, and modern tools like Hotwire, Databricks, and xAI’s API in a microservices architecture. Autonomy and Influence : Collaborate directly with our CEO and CTO to shape our AI-driven platform, with freedom to innovate. Competitive Compensation : $160,000–$200,000 CAD/USD (based on experience) and benefits. Remote Flexibility : Remote-first (±3 hours from ET) with hybrid in office collaboration in Toronto or NYC Growth Opportunities : Budget for AI and Rails conferences (e.g., NeurIPS, RailsConf), plus access to cutting-edge AI tools for experimentation. Dynamic Culture : Join a small, no-ego team passionate about trust, inno",
-   "tags": [
-    "api",
-    "CSS",
-    "docker",
-    "elasticsearch",
-    "fullstack",
-    "html",
-    "javascript",
-    "kubernetes",
-    "postgresql",
-    "react",
-    "ror",
-    "ruby/rails"
-   ],
-   "puntaje": 32,
-   "motivos": [
-    "+3 React",
-    "+3 Fullstack",
-    "+1 SQL",
-    "+1 Contenedores"
-   ],
-   "idioma": "en",
-   "estado": ""
-  },
-  {
    "id": "getonboard:desarrollador-a-frontend-senior-next-js-react-witi-montevideo-santiago",
    "fuente": "GetOnBoard",
    "titulo": "Desarrollador Front-end (Next.JS · React)",
@@ -561,6 +551,28 @@
     "+2 TypeScript",
     "+1 Node",
     "+1 Contenedores",
+    "-2 Híbrido"
+   ],
+   "idioma": "es",
+   "estado": ""
+  },
+  {
+   "id": "getonboard:desarrollador-java-y-react-agilistik-santiago",
+   "fuente": "GetOnBoard",
+   "titulo": "Desarrollador Java y React",
+   "empresa": "Agilistik",
+   "url": "https://www.getonbrd.com/jobs/desarrollador-java-y-react-agilistik-santiago",
+   "ubicacion": "Chile (hybrid)",
+   "salario": "",
+   "publicado": "2026-12-15",
+   "descripcion": "Buscamos un/a desarrollador/a que disfrute construir soluciones modernas y con estándares. Necesitamos a alguien con base sólida en Java 17 , experiencia desarrollando en React y Next.js , y conocimientos comprobables de PostgreSQL . Valoramos además la familiaridad con GCP , para contribuir en despliegues e integraciones en la nube. Requisitos técnicos (esperados): Experiencia trabajando con Java 17 en el desarrollo de servicios/APIs. Experiencia con React y Next.js para construir interfaces escalables y mantenibles. Conocimientos sólidos en PostgreSQL : modelado, consultas, joins y optimización básica. Capacidad para trabajar con el ciclo completo: desarrollo, pruebas, integración y despliegue (según aplique). Experiencia y competencias: Buena comunicación técnica para coordinar decisiones y resolver bloqueos. Responsabilidad sobre la calidad del resultado: pruebas, revisión de código y análisis de errores. Orientación a producto: entender el objetivo funcional y aterrizarlo en implementación. Trabajo en equipo en contextos ágiles, con mentalidad de mejora continua. Proactividad para aprender y proponer mejoras (arquitectura, performance, seguridad, experiencia de usuario). Si te motivan los desafíos, disfrutas iterar con el equipo y te interesa construir software que impacte a clientes reales de Chile y LATAM, este rol es para ti. Como parte de Agilistik, nos enfocamos en que el equipo entregue software de calidad de forma continua. En este rol serás responsable de diseñar, construir y mantener funcionalidades full-stack, asegurando que tanto el backend como el frontend se integren correctamente y respondan a las necesidades del negocio. Desarrollar APIs y servicios con Java 17 , aplicando buenas prácticas de diseño, seguridad y mantenibilidad. Construir interfaces con React y Next.js , cuidando performance, usabilidad y consistencia de la experiencia de usuario. Integrar y/o administrar datos con PostgreSQL , modelando y consultando información de manera eficiente. Participar en el despliegue e integración en GCP (deseable), apoyando la automatización y el ciclo de vida de los entornos. Colaborar con el equipo para estimar, planificar, ejecutar y revisar el trabajo dentro de un marco ágil. Realizar análisis técnico, revisión de código (code review) y soporte en resolución de incidentes y bugs. Contribuir a la mejora continua: estándares de calidad, pruebas, documentación y alineamiento con la arquitectura. Nos importa especialmente que tengas un enfoque colaborativo: trabajarás junto a analistas, arquitectos, QA y el equipo de producto para asegurar que lo construido sea correcto, usable y entregable. Experiencia o exposición en Google Cloud Platform (GCP) para despliegues, servicios administrados o integración con infraestructura. Conocimiento de buenas prácticas de seguridad en APIs (autenticación/autorización) y manejo de datos. Experiencia con testing automatizado (unit/integration) y/o pipelines de CI/CD. Participación en proyectos SAFe/ICAgile o adopción de prácticas de agilidad a escala. Experiencia trabajando con patrones de arquitectura y diseño de software orientado a mantenibilidad. En Agilistik, valoramos a nuestro equipo y ofrecemos una serie de beneficios atractivos: Seguro complementario de salud y seguro de vida para tu tranquilidad y la de tu familia. Bonos especiales por aguinaldos en septiembre y Navidad, cada uno por CLP $100.000, además de una bonificación adicional por tu cumpleaños de CLP $50.000. Oportunidades constantes de capacitación y certificaciones ágiles, fomentando un desarrollo profesional continuo y de alto impacto. Estamos comprometidos con crear un entorno de trabajo que priorice tanto tu bienestar como tu crecimiento profesional. Únete a nuestro equipo para ser parte de proyectos desafiantes y un ambiente colaborativo y dinámico.",
+   "tags": [],
+   "puntaje": 28,
+   "motivos": [
+    "+3 Next.js",
+    "+3 React",
+    "+1 SQL",
+    "+2 Región accesible",
     "-2 Híbrido"
    ],
    "idioma": "es",
@@ -671,6 +683,26 @@
    "estado": ""
   },
   {
+   "id": "getonboard:lead-net-backend-engineer-platform-migration-niuro-remote",
+   "fuente": "GetOnBoard",
+   "titulo": "Lead .NET Back-end Engineer (Platform Migration)",
+   "empresa": "Niuro",
+   "url": "https://www.getonbrd.com/jobs/lead-net-backend-engineer-platform-migration-niuro-remote",
+   "ubicacion": "Remote (remote_local)",
+   "salario": "",
+   "publicado": "2026-12-15",
+   "descripcion": "8+ years of software engineering experience, with 4+ recent years of senior-level C#/.NET on modern .NET (.NET 6, 8 or later) C1 English level or higher, with the ability to explain technical decisions clearly to US stakeholders Technical leadership within the last 3 years as a Tech Lead or Lead Engineer with direct responsibility for engineers, including mentoring, code reviews, planning, and technical decisions Practical command of DI lifetimes in background workers: DbContext scoping, creating one DbContext per message in a BackgroundService (IServiceScopeFactory or DbContext factory), and parallel processing Experience designing idempotent Amazon SQS consumers end to end: at-least-once delivery, idempotency keys or unique constraints committed with financial writes, retries, dead-letter queues, IAM permissions, and monitoring Deep .NET fundamentals: async/await cost, .Result blocking, IDisposable vs GC, EF Core change tracking and AsNoTracking, and criteria for choosing EF Core vs Dapper Strong SQL and PostgreSQL performance tuning, including diagnosing slow queries from execution plans and fixing them with indexes or query changes Hands-on production Terraform for infrastructure services depend on, including queues, IAM, and alarms Experience with CQRS and Redis caching while keeping the database as the source of truth Track record of safely maintaining large legacy codebases and troubleshooting production issues Hands-on experience with Claude Code or similar coding agents, including how generated output is validated before production Availability for US-hours overlap and tax season (October to April), including an on-call rotation Hands-on experience with Entity Framework Core, AWS, Event-Driven Architecture. Skills C# Modern .NET Entity Framework Core Dapper BackgroundService PostgreSQL SQL AWS Amazon SQS AWS IAM Terraform Redis CQRS Event-Driven Architecture Claude Code Claude Lead and mentor backend engineers, set engineering standards, and own technical decisions from design through delivery. Turn ambiguous business and tax requirements into technical plans with risks, trade-offs, and acceptance criteria, and secure approval from engineering and stakeholder leadership. Maintain and safely evolve the legacy .NET Framework platform as the reference for incremental migration to modern .NET. Design asynchronous workflows that handle retries, duplicate or out-of-order messages, and concurrent workers with exactly-once effects on financial data. Lead production incident response and SQL data-access performance work across both platforms, especially during tax season. Drive AI-assisted development with Claude Code, ensuring generated output is understood, tested, and validated before production. .NET 10 Outbox Pattern Transactional Messaging JSON Schema React MCP We provide the opportunity to participate in impactful and technically rigorous industrial data projects that drive innovation and professional growth. Our work environment emphasizes technical excellence, collaboration, and continuous innovation. Niuro supports a 100% remote work model, allowing flexibility in work location globally. We invest in career development through ongoing training programs and leadership opportunities, ensuring continuous growth and success. Upon successful completion of the initial contract, there is potential for long-term collaboration and stable, full-time employment, reflecting our long-term commitment to our team members. Joining Niuro means becoming part of a global community dedicated to technological excellence and benefiting from a strong administrative support infrastructure that enables you to focus on impactful work without distraction.",
+   "tags": [],
+   "puntaje": 28,
+   "motivos": [
+    "+4 .NET / C#",
+    "+1 SQL",
+    "+2 Remoto"
+   ],
+   "idioma": "en",
+   "estado": ""
+  },
+  {
    "id": "getonboard:senior-net-backend-engineer-modern-platform-niuro-remote",
    "fuente": "GetOnBoard",
    "titulo": "Lead .NET Back-end Engineer (Legacy & Modern Platform)",
@@ -708,26 +740,6 @@
     "+2 Remoto"
    ],
    "idioma": "es",
-   "estado": ""
-  },
-  {
-   "id": "getonboard:software-developer-java-remote-val-esway-consulting-llc-remote",
-   "fuente": "GetOnBoard",
-   "titulo": "Software Developer (Java) |",
-   "empresa": "Val Esway Consulting, LLC",
-   "url": "https://www.getonbrd.com/jobs/software-developer-java-remote-val-esway-consulting-llc-remote",
-   "ubicacion": "Remote (fully_remote)",
-   "salario": "4.300 - 6.000",
-   "publicado": "2026-12-07",
-   "descripcion": "3+ years building production software; Java preferred, but strong backend engineers in other languages are welcome Daily use of AI coding tools, with the judgment to question, test and explain what they produce Clear communication in English (thinking and clarity matter more than perfect grammar) At least 4 hours a day overlapping US Eastern time Humble, hungry and smart: you put the team first, keep learning on your own, and work through disagreements well This role is less about typing code and more about directing AI well and catching its mistakes. You'll learn the system from its documentation, pick up tickets within your first days, and help review pull requests. First 2 weeks (paid trial): ship a small fix to production with tests, and explain every line By day 30: take tickets from spec to deploy with light review By day 60: own a feature end to end, including database changes and a rollback plan Stack: Java (most of the backend), PHP, React/JavaScript, MySQL and AWS (EC2, RDS). Bonus points if you have experience with: PHP or React in production. Multi-tenant databases or SaaS data pipelines. Amazon or e-commerce data. We’re also excited by engineers who can quickly adapt their approach to our AI-assisted workflow—writing, testing, and reviewing with strong attention to correctness. Compensation & schedule $25–35/hour USD as a full-time contractor, paid monthly. Your country’s major holidays plus flexible time off. Quarterly feedback and annual reviews. Fully remote. We’ll provide the next steps after we’ve reviewed fit for the role.",
-   "tags": [],
-   "puntaje": 28,
-   "motivos": [
-    "+3 React",
-    "+2 Remoto",
-    "+2 Paga en USD"
-   ],
-   "idioma": "en",
    "estado": ""
   },
   {
@@ -907,7 +919,7 @@
    "url": "https://www.getonbrd.com/jobs/semi-senior-developer-backend-golang-bilingue-23people-remote",
    "ubicacion": "Remote (remote_local)",
    "salario": "2.300 - 2.500",
-   "publicado": "2026-12-14",
+   "publicado": "2026-12-15",
    "descripcion": "Al menos 1 año de experiencia desarrollando con Golang en ambientes productivos. Más de 2 años de experiencia construyendo APIs RESTful y/o gRPC, idealmente en arquitecturas de microservicios. Más de 1 año de experiencia trabajando con AWS, utilizando al menos uno o dos de los siguientes servicios: IAM, Lambda, EKS, Neptune, DynamoDB o RDS. Experiencia trabajando con Docker. Formación en Ingeniería en Informática o carrera afín. Nivel de inglés B2, para colaborar con equipos internacionales. Trabajarás como desarrollador backend en la implementación de modelos de detección de fraude en tiempo real, utilizando principalmente Golang para construir soluciones de alto rendimiento y baja latencia en entornos AWS. Te integrarás a una nueva iniciativa de Equifax LATAM, colaborando con un equipo internacional de Estados Unidos y contando con el acompañamiento técnico de profesionales senior. Participarás en un entorno dinámico y ágil, donde los modelos de detección de fraude evolucionan constantemente. Por eso, será importante tu capacidad de adaptación, autonomía y rapidez para resolver problemas. Buscamos una persona proactiva, colaborativa y con orientación al negocio, que disfrute trabajar en equipo, aportar soluciones y tenga interés en seguir desarrollándose profesionalmente. Desarrollo con Python. Manejo de bases de datos relacionales, grafos o NoSQL. Infraestructura como código y despliegues con Terraform y/o Helm. Métricas, monitoreo y herramientas de visualización, como DataDog. Desarrollo de pipelines de datos y procesos ETL. Despliegue de modelos de Machine Learning utilizando frameworks como Spark MLlib, TensorFlow o Scikit-learn. Certificaciones de AWS. Seguro complementario : Seguro de salud, vida y dental, para que estés protegido. Curso de inglés : En nuestro programa de formación en el idioma, ofrecemos dos modalidades para adaptarnos a tus necesidades y objetivos, con profesores nativos. Reembolso de certificaciones internacionales : Apoyamos el crecimiento profesional, por lo que te reembolsamos el costo de un examen de certificación internacional que quieras realizar. Bono de vacaciones : Recibe una compensación económica por cada semana de vacaciones que tomes. Aguinaldos en fiestas patrias y Navidad : Un bono en septiembre y en diciembre, para que la pases bien con tu familia. Día libre de cumpleaños : Puedes tomarlo el día previo, el mismo día, o el posterior a tu cumpleaños. Mejora tu espacio de trabajo: Te reembolsamos parte del costo de equipar tu home office para que trabajes cómodo y a gusto. Betterfly: App de bienestar que premia tus hábitos saludables con telemedicina, psicología y nutrición, sin costo.",
    "tags": [],
    "puntaje": 20,
@@ -1213,6 +1225,26 @@
    "estado": ""
   },
   {
+   "id": "remoteok:1138958",
+   "fuente": "RemoteOK",
+   "titulo": "Full-Stack Engineer (Frontend Leaning) - ElevenAI",
+   "empresa": "ElevenLabs",
+   "url": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-frontend-leaning-elevenai-elevenlabs-1138958",
+   "ubicacion": "UK Only",
+   "salario": "",
+   "publicado": "2026-12-14",
+   "descripcion": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always. We have expanded from voice into three main platforms: ElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale. ElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages. ElevenAPI gives developers access to our leading AI audio foundational models. Everything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders. If you want to work hard and create lasting positive impact, we want to hear from you. How we work High-velocity: Rapid experimentation, lean autonomous teams, and minimal bureaucracy. Impact not job titles: We donât have job titles. Instead, itâs about the impact you have. No task is above or beneath you. AI first: We use AI to move faster with higher-quality results. We do this across the whole companyâfrom engineering to growth to operations. Excellence everywhere: Everything we do should match the quality of our AI models. Global team: We prioritize your talent, not your location. What we offer Innovative culture: Youâll be part of a generational opportunity to define the trajectory of AI, surrounded by a team pushing the boundaries of whatâs possible. Growth paths: Joining ElevenLabs means joining a dynamic team with countless opportunities to drive impact - beyond your immediate role and responsibilities. Learning & development : ElevenLabs proactively supports professional development through an annual discretionary stipend. Social travel : We also provide an annual discretionary stipend to meet up with colleagues each year, however you choose. Annual team offsite: Each year, we bring your entire team together in a new location - past offsites have included Croatia, Italy and CancÃºn Co-working : If youâre not located near one of our main hubs, we offer a monthly co-working stipend. About the role We are looking for a frontend-leaning full-stack engineer to build the product experience of ElevenAI, our new voice-first AI assistant for dictation, meetings and everyday work. ElevenAI started life as a dictation tool our own team uses every day, and it is now launching to the world. It is a small team with a live product, real users and a lot of open ground. The people who join now will decide how it feels, and what it does next. This is a product role as much as an engineering one. You will own the surfaces people touch every day, from the first-run experience to the moment text lands in the app they are working in. The best version of this work is fast, quiet and trustworthy, and it takes real craft to get there. Your responsibilities will include: Building and polishing the core ElevenAI experience across web, desktop and mobile, including dictation, meeting capture and notes. Designing interactions where latency, reliability and feel matter: live transcription, keyboard shortcuts, text insertion into other apps, and permissions people trust. Owning features end to end, from a short proposal and prototype through to launch and support in production, reaching into the backend when the feature needs it. Turning feedback from early users and colleagues into shipped improvements, quickly. You might be a product engineer who has shipped a complex inte",
+   "tags": [
+    "programming"
+   ],
+   "puntaje": 12,
+   "motivos": [
+    "+3 Fullstack"
+   ],
+   "idioma": "en",
+   "estado": ""
+  },
+  {
    "id": "getonboard:software-engineer-grupo-lagos-santiago-543b",
    "fuente": "GetOnBoard",
    "titulo": "Software Engineer (6 Meses)",
@@ -1242,7 +1274,7 @@
    "ubicacion": "US Only",
    "salario": "USD 150.000 - 195.000/año",
    "publicado": "2026-12-09",
-   "descripcion": "Senior Product Engineer RemoteÂ Â·Â Full-time About Shortcut Shortcut is the project management platform engineering teams actually like using. It's fast, opinionated, and free of the admin sprawl that slows other tools down. And with Korey , our AI agent, a rough idea becomes a dev-ready spec in seconds. Korey breaks the work into tasks, keeps an eye on project health, and coordinates work with coding agents like Cursor and Devin. In Shortcut, assigning a story to an agent works just like assigning it to a teammate. We're a lean, fully remote Series B team backed by Greylock and Battery Ventures. Everyone here ships, everyone learns from each other, and we use what we build every day. The Role As a Product Engineer, you'll own your projects from start to finish: understanding the user problem, building the solution alongside Product and Design, and measuring whether it worked. Most of that work will be on Korey. You've shipped LLM products before, so when Korey's answer falls short, you'll know whether the fix lives in the prompt, the retrieval, the tool calls or the agent harness, and how to prove it made things better. You won't just build Korey; you'll help decide what it becomes. What You'll Do Ship features on Korey end to end, full-stack in TypeScript on Node Shape Korey's architecture: retrieval, prompts, tool calls, agent lifecycles and state across contexts Build and improve eval pipelines that balance quality, latency, and cost, and tie changes to measurable outcomes for users Design APIs for both humans and agents Take turns as the on-call engineer Our stack: TypeScript and Node, Postgres, AWS, Zero (Rocicorp's sync engine), and large language models powering Korey. What We're Looking For 5+ years of software engineering experience, with a background building SaaS products Hands-on experience running full-stack TypeScript/JavaScript and server-side Node.js applications in production You've built and shipped a product with an LLM at its core, ideally on a TypeScript/JavaScript stack, including evals, observability, and safety guardrails Agent leverage: you use agentic coding tools daily, you know how to structure work so agents execute it well, and you rigorously verify what they produce Product taste and ownership: you dig into user problems and define clear outcomes, then cut through ambiguity and see open-ended work through Speed, in both senses: you'd rather ship and adjust course than wait for the perfect plan, and you keep pace with rapidly changing tools Compensation & Benefits 150K - 195K base salary, plus equity Flexible PTO, health/vision/dental, company holidays, and generous parental leave Annual learning stipend Remote (continental US) with a home-office stipend This role is remote within the United States, and the salary range listed reflects Shortcut's good-faith compensation expectations for this position. Final offers may vary based on experience, skills, and location. Candidates must be authorized to work in the United States. Shortcut does not currently sponsor employment visas for this role. Shortcut is proud to be an Equal Opportunity Employer. We value diverse backgrounds and perspectives and provide accommodations upon request. Please mention the word **CORRECT** and tag RNTEuOC4xMDguMjEy when applying to show you read the job post completely (#RNTEuOC4xMDguMjEy). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "descripcion": "Senior Product Engineer RemoteÂ Â·Â Full-time About Shortcut Shortcut is the project management platform engineering teams actually like using. It's fast, opinionated, and free of the admin sprawl that slows other tools down. And with Korey , our AI agent, a rough idea becomes a dev-ready spec in seconds. Korey breaks the work into tasks, keeps an eye on project health, and coordinates work with coding agents like Cursor and Devin. In Shortcut, assigning a story to an agent works just like assigning it to a teammate. We're a lean, fully remote Series B team backed by Greylock and Battery Ventures. Everyone here ships, everyone learns from each other, and we use what we build every day. The Role As a Product Engineer, you'll own your projects from start to finish: understanding the user problem, building the solution alongside Product and Design, and measuring whether it worked. Most of that work will be on Korey. You've shipped LLM products before, so when Korey's answer falls short, you'll know whether the fix lives in the prompt, the retrieval, the tool calls or the agent harness, and how to prove it made things better. You won't just build Korey; you'll help decide what it becomes. What You'll Do Ship features on Korey end to end, full-stack in TypeScript on Node Shape Korey's architecture: retrieval, prompts, tool calls, agent lifecycles and state across contexts Build and improve eval pipelines that balance quality, latency, and cost, and tie changes to measurable outcomes for users Design APIs for both humans and agents Take turns as the on-call engineer Our stack: TypeScript and Node, Postgres, AWS, Zero (Rocicorp's sync engine), and large language models powering Korey. What We're Looking For 5+ years of software engineering experience, with a background building SaaS products Hands-on experience running full-stack TypeScript/JavaScript and server-side Node.js applications in production You've built and shipped a product with an LLM at its core, ideally on a TypeScript/JavaScript stack, including evals, observability, and safety guardrails Agent leverage: you use agentic coding tools daily, you know how to structure work so agents execute it well, and you rigorously verify what they produce Product taste and ownership: you dig into user problems and define clear outcomes, then cut through ambiguity and see open-ended work through Speed, in both senses: you'd rather ship and adjust course than wait for the perfect plan, and you keep pace with rapidly changing tools Compensation & Benefits 150K - 195K base salary, plus equity Flexible PTO, health/vision/dental, company holidays, and generous parental leave Annual learning stipend Remote (continental US) with a home-office stipend This role is remote within the United States, and the salary range listed reflects Shortcut's good-faith compensation expectations for this position. Final offers may vary based on experience, skills, and location. Candidates must be authorized to work in the United States. Shortcut does not currently sponsor employment visas for this role. Shortcut is proud to be an Equal Opportunity Employer. We value diverse backgrounds and perspectives and provide accommodations upon request. Please mention the word **CORRECT** and tag RMTcyLjIxMC42LjEwMg== when applying to show you read the job post completely (#RMTcyLjIxMC42LjEwMg==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
    "tags": [
     "programming"
    ],
@@ -1329,27 +1361,6 @@
    "estado": ""
   },
   {
-   "id": "getonboard:desarrollador-full-stack-golang-3it-santiago",
-   "fuente": "GetOnBoard",
-   "titulo": "Desarrollador Full-Stack Golang",
-   "empresa": "3IT",
-   "url": "https://www.getonbrd.com/jobs/desarrollador-full-stack-golang-3it-santiago",
-   "ubicacion": "Chile (hybrid)",
-   "salario": "CLP 1.800 - 2.000",
-   "publicado": "2026-12-10",
-   "descripcion": "🏥 Cuidamos tu salud: seguro de vida y complementario de salud MetLife, con cobertura ampliada y dental para ti y tus cargas legales. 📚 Sigue aprendiendo: acceso a Udemy Business, formación continua y oportunidades para fortalecer tus competencias técnicas y profesionales. 🎂 Tiempo para ti: hasta 2 días administrativos al año, medio día libre por tu cumpleaños y beneficios adicionales asociados a parentalidad. 💰 Un extra que suma: bono anual de desempeño, tarjeta de alimentación PLUXEE y aguinaldos de Fiestas Patrias y fin de año. ✨ Convenios para tu día a día: Caja Los Andes, Mundo ACHS, Beneficios Buk y descuento en seguro para mascotas. Área: 3IT Ubicación: Santiago, Región Metropolitana Modalidad: Híbrida, con asistencia presencial según requerimiento Lo que necesitamos para este rol: Dominio avanzado de Golang. Experiencia con bases de datos. Conocimientos en .NET y .NET Core. Manejo de Git y buenas prácticas de desarrollo. Formación en Ingeniería en Informática o carrera afín. Experiencia en desarrollo de software y ambientes productivos. Conocimientos en APIs, integración de servicios y/o microservicios. De 3 a 5 años de experiencia reciente con las tecnologías solicitadas en el sector bancario o financiero. En 3IT te integras a proyectos tecnológicos de distintas industrias con el respaldo de un equipo que acompaña tu experiencia y desarrollo. Podrás aportar desde tu especialidad, seguir fortaleciendo tus capacidades y ser parte de una cultura donde la colaboración, la confianza y el aprendizaje continuo forman parte de cómo trabajamos. Esta vacante está acogida a la Ley 21.015, como parte de nuestro compromiso con la inclusión y la igualdad de oportunidades.",
-   "tags": [],
-   "puntaje": 8,
-   "motivos": [
-    "+4 .NET / C#",
-    "+3 Fullstack",
-    "-3 Presencial",
-    "-2 Híbrido"
-   ],
-   "idioma": "es",
-   "estado": ""
-  },
-  {
    "id": "getonboard:senior-software-engineer-solution-architect-arqon-remote",
    "fuente": "GetOnBoard",
    "titulo": "Senior Software Engineer / Solution Architect",
@@ -1410,26 +1421,6 @@
    "estado": ""
   },
   {
-   "id": "remoteok:1138799",
-   "fuente": "RemoteOK",
-   "titulo": "Staff Customer Engineer",
-   "empresa": "Collibra",
-   "url": "https://remoteOK.com/remote-jobs/remote-staff-customer-engineer-collibra-1138799",
-   "ubicacion": "Asia",
-   "salario": "",
-   "publicado": "2026-12-09",
-   "descripcion": "Joining Collibraâs Customer Engineering team We're shaping the way some of the largest organizations in the world manage data by helping customers connect the right data and insights for all Data Citizens. We are building a team of exceptional people to help us deliver on that promise. As a Staff Customer Engineer, you are the guiding force behind bringing Collibra's product and vision to customers and prospects. You are responsible for both net-new and expansion opportunities in existing accounts. Staff Customer Engineers establish knowledgeable and trusted relationships from day one and serve as thoughtful technical advisors. Supporting the APAC region, you will be responsible for the technical relationship with customers throughout the entire customer journey, both pre- and post-sale. You will fill an essential and highly respected role in the sales organization at Collibra. This role is based in Singapore and will be employed through Remote, Collibraâs employment partner. While your day-to-day work, team, and responsibilities will be fully integrated with Collibra, your employment contract, payroll, benefits, and local statutory requirements will be administered by Remote in accordance with local employment laws. A Staff Customer Engineer at Collibra is responsible for Mapping solutions to value across large and dynamic organizations, bridging both business and technical requirements. Participating in discovery and driving qualification of new opportunities and expansion customers. Preparing and conducting product demonstrations, highlighting how Collibra's Platform can support our Enterprise customers' needs. Advising and supporting customers' technical stakeholders to accelerate Collibra adoption and value realization, i.e., being the primary point of contact for solution and product-related queries. Identifying, evaluating, recommending, and executing value-based workshops and proofs of concept/value. Preparing and providing input for functional and technical sections of RFPs/RFQs. Supporting sales and marketing activities, webcasts, field enablement, and asset creation. Providing advice and feedback to product management and engineering to enhance our offerings. You have 6+ years in a Sales, Customer Engineering, or Sales Consulting role. Experience in Sales or Customer Engineering in Enterprise land-and-expand motions. Experience in value-based selling, cost-benefit and ROI analysis Broad knowledge of data governance, data catalog, data quality, and data privacy, and how that relates to delivering agentic AI solutions with high quality appropriate data sources. Experience should include a broad range of disciplines, including value-based selling, cost-benefit and ROI analysis, and process and project management. Broad experience as a Data Management practitioner in cataloging, integration, data quality, and data and/or enterprise architecture, including setting up and/or participating in governance boards. Experience in regulatory compliance/audit would be an advantage.. Experience with leading PaaS providers, data lakes, databases, and integration platforms. Experience in the data space is required. Experience with how data platforms deliver models and agents to business applications with appropriate safeguards, such as policy enforcement, risk and control mapping, and monitoring. Working knowledge of modern AI data patterns, such as metadata and knowledge graphs, RAG, and MCP-based integrations, plus experience with leading cloud platforms, data lakes, databases, and integration tools. Demonstrated proficiency in leveraging AI tools (e.g., Claude, Gemini, ChatGPT, Copilot) to solve real-world business challenges, drive measurable outcomes, or streamline workflows. A bachelor's degree or equivalent work experience is required. This position is not eligible for visa sponsorship. You are An effective communicator who can turn a platform shift into a clear business story, not just a demo. A sales- and customer-focus",
-   "tags": [
-    "programming"
-   ],
-   "puntaje": 8,
-   "motivos": [
-    "+2 Remoto"
-   ],
-   "idioma": "en",
-   "estado": ""
-  },
-  {
    "id": "getonboard:senior-engineering-manager-even-remote",
    "fuente": "GetOnBoard",
    "titulo": "Senior Engineering Manager",
@@ -1448,21 +1439,26 @@
    "estado": ""
   },
   {
-   "id": "getonboard:back-end-developer-grupo-mariposa-remote",
-   "fuente": "GetOnBoard",
-   "titulo": "Back-end Developer",
-   "empresa": "Grupo Mariposa",
-   "url": "https://www.getonbrd.com/jobs/back-end-developer-grupo-mariposa-remote",
-   "ubicacion": "Remote (remote_local)",
-   "salario": "",
-   "publicado": "2026-11-27",
-   "descripcion": "Desarrollar y mantener servicios backend de alta calidad utilizando Golang y Java. Diseñar, implementar y gestionar sistemas de mensajería basados en Kafka. Optimizar y mantener sistemas de almacenamiento en caché utilizando Redis. Colaborar con otros desarrolladores, diseñadores y equipos de producto para desarrollar nuevas funcionalidades. Realizar pruebas y asegurar la calidad del código mediante revisiones de código y pruebas automatizadas. Desplegar y gestionar aplicaciones en entornos de producción. Documentar el código y las APIs desarrolladas Estamos en busca de un Desarrollador Backend Senior altamente capacitado para unirse a nuestro equipo de forma remota. Si eres un apasionado del desarrollo de software y cuentas con experiencia en Java, Golang, MongoDB, Kafka, Redis y Arquitectura de Microservicios, ¡nos encantaría conocerte! 3 años de experiencia como Backend Developer. Conocimientos Técnicos: Lenguajes de programación: Java, Go y Nest Sistemas de mensajería: Kafka (requerido). Almacenamiento en caché: Redis (requerido). Habilidades: Conocimientos en el desarrollo de APIs RESTful. Capacidad para trabajar en un entorno ágil y colaborativo. Comunicación asertiva y amable. Ambiente de trabajo colaborativo y dinámico. Desarrollo profesional continuo y oportunidades de crecimiento. Flexibilidad de horarios y equilibrio entre vida laboral y personal.",
-   "tags": [],
+   "id": "remoteok:1138937",
+   "fuente": "RemoteOK",
+   "titulo": "Platform Engineer",
+   "empresa": "Kagi",
+   "url": "https://remoteOK.com/remote-jobs/remote-platform-engineer-kagi-1138937",
+   "ubicacion": "Remoto",
+   "salario": "USD 90.000 - 140.000/año",
+   "publicado": "2026-12-14",
+   "descripcion": "About Kagi Kagi is your companion for a better web. We're building a friendly internet where you can explore, learn, and interact with confidence - free from ads, tracking, and distractions. Kagi builds advanced, user-centric technology to empower you, not replace you. Our products include Kagi Search, Kagi Assistant, Kagi Mail, Kagi News, Kagi Summarizer, and Kagi Translate. Every product reflects our commitment to a surveillance-free internet, designed around the user. About the Platform Services Team The Platform team is responsible for the foundational services that every Kagi product depends on, including identity, auth, billing, AI . We're building the internal substrate so the rest of Kagi can ship faster and with more confidence. The team is small and moves deliberately. We value correctness, good API contracts, and systems that hold up under pressure. The Role / What You'll Do This is a role for someone who thinks carefully about API contracts and service boundaries, can work with internal stakeholders to anticipate shared needs, and can execute independently through ambiguity. You will: Build and maintain identity services: OIDC, user migration pipelines, SSO, MFA enforcement Build and maintain billing services that support web and native applications correctly and at scale Build compliance and trust tooling: harm reporting, regulatory tooling required to operate in the EU, UK, Australia, and other markets Define internal platform APIs and service contracts that product teams can build reliably on top of Contribute to developer tooling and open source scaffolding to improve engineering velocity across the organization Build tooling that allow the business to understand user needs across the organization while respecting their privacy Must-Haves 5+ years of backend or platform engineering experience in production environments Experience designing and operating distributed services with well-defined boundaries - you know how to split a monolith safely High-level and forward thinking operating mode - you build systems that scale over time, as well as with load Strong understanding of auth and identity systems: OIDC, OAuth 2.0, SSO, token validation, and the failure modes that come with them Comfort with data migration at scale: you've moved users or records between systems without losing data or trust The discipline to write internal services that others can depend on - good API design, useful error messages, clear documentation Please mention the word **RIGHTLY** and tag RMTcyLjIxMC42LjEwMg== when applying to show you read the job post completely (#RMTcyLjIxMC42LjEwMg==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "tags": [
+    "dev",
+    "engineer",
+    "programming",
+    "api"
+   ],
    "puntaje": 8,
    "motivos": [
     "+2 Remoto"
    ],
-   "idioma": "es",
+   "idioma": "en",
    "estado": ""
   },
   {
@@ -1551,26 +1547,6 @@
    "publicado": "2026-11-26",
    "descripcion": "5+ years of hands-on Asterisk / VoIP engineering (SIP, dialplan, trunks, NAT/RTP, call-quality debugging) Real VICIdial internals experience — not only clicking the admin UI. You have worked in dialplan, AGI, campaign routing, the hopper, and related MySQL tables Strong PHP and Linux (this codebase is PHP 7.4 on AlmaLinux 9) You have led a small engineering team (hiring, reviewing, or both) Weekday overlap with U.S. Eastern Time Strong English, written and spoken (design docs, code review, and incident calls) Own the reliability, call quality, and engineering roadmap of the hosted dialer Read and change VICIdial internals, Asterisk dialplan, AGI/AMI, and the PHP portal with care for upgrades Design the voicemail-detection path, pacing, number-health, and compliance features above Keep the RingVex layer cleanly separated from the current VICIdial core so a future engine swap is possible Hire, onboard, and lead 1–3 developers; review their work; manage the hiring budget with the owner's approval Write clear designs, tests, and rollback plans; keep work in git Communicate with the owner in English, with weekday Eastern Time overlap Protect customer data: no production secrets in git, no full phone numbers in logs or tickets, no access beyond staging unless the owner explicitly grants it FreeSWITCH Answering-machine detection or other audio / speech machine learning Familiarity with TCPA / DNC constraints as an engineer (we are not asking for legal advice) Experience with carrier SIP (elastic / BYOC-style trunks) MySQL performance work on large call-log tables Full-time remote role USD $5,000–$7,000 per month Latin America preferred, especially Colombia Weekday overlap with U.S. Eastern Time required How employment is structured (for example direct contract or an employer-of-record arrangement) and any benefits are confirmed in the written offer. This posting is not a contract and is not legal advice. Process Intro call — fit, English, and role expectations Technical interview — VICIdial, Asterisk, SIP, and how you would lead a small team Paid short trial on a staging server (sanitized data, limited access, NDA first) If both sides want to continue, a written offer We will not ask you to work on the live production dialer during the trial.",
    "tags": [],
-   "puntaje": 8,
-   "motivos": [
-    "+2 Remoto"
-   ],
-   "idioma": "en",
-   "estado": ""
-  },
-  {
-   "id": "remoteok:1138810",
-   "fuente": "RemoteOK",
-   "titulo": "AI Research Engineer (Multi-Modal Agents)",
-   "empresa": "Tether Operations Limited",
-   "url": "https://remoteOK.com/remote-jobs/remote-ai-research-engineer-multi-modal-agents-tether-operations-limited-1138810",
-   "ubicacion": "UK Only",
-   "salario": "",
-   "publicado": "2026-12-09",
-   "descripcion": "Join Tether and Shape the Future of Digital Finance At Tether, weâre not just building products, weâre pioneering a global financial revolution. Our cutting-edge solutions empower businessesâfrom exchanges and wallets to payment processors and ATMsâto seamlessly integrate reserve-backed tokens across blockchains. By harnessing the power of blockchain technology, Tether enables you to store, send, and receive digital tokens instantly, securely, and globally, all at a fraction of the cost. Transparency is the bedrock of everything we do, ensuring trust in every transaction. Innovate with Tether Tether Finance: Our innovative product suite features the worldâs most trusted stablecoin, USDT , relied upon by hundreds of millions worldwide, alongside pioneering digital asset tokenization services. But thatâs just the beginning: Tether Power: Driving sustainable growth, our energy solutions optimize excess power for Bitcoin mining using eco-friendly practices in state-of-the-art, geo-diverse facilities. Tether Data: Fueling breakthroughs in AI and peer-to-peer technology, we reduce infrastructure costs and enhance global communications with cutting-edge solutions like KEET , our flagship app that redefines secure and private data sharing. Tether Education : Democratizing access to top-tier digital learning, we empower individuals to thrive in the digital and gig economies, driving global growth and opportunity. Tether Evolution : At the intersection of technology and human potential, we are pushing the boundaries of what is possible, crafting a future where innovation and human capabilities merge in powerful, unprecedented ways. Why Join Us? Our team is a global talent powerhouse, working remotely from every corner of the world. If youâre passionate about making a mark in the fintech space, this is your opportunity to collaborate with some of the brightest minds, pushing boundaries and setting new standards. Weâve grown fast, stayed lean, and secured our place as a leader in the industry. If you have excellent English communication skills and are ready to contribute to the most innovative platform on the planet, Tether is the place for you. Are you ready to be part of the future? About the job As a member of the AI model team, you will drive innovation in training and optimizing multimodal agents with a focus on real-world, interactive deployment. Your work will span the full agent development lifecycle - from data curation, interactive sandbox environments, and training pipeline design to model evaluation and optimization - with the goal of building multimodal agentic models that are both highly capable and practical to deploy locally at scale. You will work across a wide spectrum of multimodal architectures integrating perception, reasoning, and tool execution across digital environments, applying state-of-the-art research to improve visual grounding, multi-step task completion, and adaptability to unseen interfaces. We expect you to bring a research-driven mindset combined with strong engineering discipline - someone who can identify the right technique for a given problem, implement it rigorously, and measure its impact clearly. You will work closely with a small, high-caliber team where your contributions will have direct and meaningful impact. If you are passionate about pushing the boundaries of what multimodal agentic AI can achieve in production environments, this is your opportunity. Responsibilities Conduct end-to-end research and engineering on multimodal agentic models capable of perceiving, reasoning, and acting across real-world digital environments - including desktop operating systems, web browsers, and mobile devices. Design and scale post-training and online reinforcement learning pipelines (SFT, multi-turn GRPO/PPO) across multi-node GPU infrastructure, covering asynchronous rollouts, reward design, deterministic/learned verifiers, and safeguards against reward hacking. Architect high-concurrency i",
-   "tags": [
-    "programming"
-   ],
    "puntaje": 8,
    "motivos": [
     "+2 Remoto"
