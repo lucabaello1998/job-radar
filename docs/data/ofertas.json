@@ -1,6 +1,6 @@
 {
- "corrida": "2026-12-16T04:58:09Z",
- "total": 72,
+ "corrida": "2026-12-16T20:11:34Z",
+ "total": 69,
  "ofertas": [
   {
    "id": "getonboard:lead-frontend-engineer-react-net-niuro-remote-0c55",
@@ -42,30 +42,6 @@
     "+3 Fullstack",
     "+1 SQL",
     "+1 Azure",
-    "+2 Remoto"
-   ],
-   "idioma": "es",
-   "estado": ""
-  },
-  {
-   "id": "getonboard:desarrollador-a-full-stack-typescript-nestjs-react-witi-remote",
-   "fuente": "GetOnBoard",
-   "titulo": "Desarrollador/a Full-Stack (TypeScript · NestJS · React)",
-   "empresa": "WiTi",
-   "url": "https://www.getonbrd.com/jobs/desarrollador-a-full-stack-typescript-nestjs-react-witi-remote",
-   "ubicacion": "Remote (remote_local)",
-   "salario": "",
-   "publicado": "2026-12-11",
-   "descripcion": "Mínimo 5 años en desarrollo de software y al menos 3 años con TypeScript en frontend y backend. Experiencia full-stack equilibrada (cercana a 50/50) en los mismos proyectos. NestJS avanzado: inyección de dependencias, guards, pipes, interceptors, exception filters y microservicios. React moderno: estado de servidor, caché e invalidación (TanStack Query o similar). PostgreSQL con ORM: modelado, migraciones y optimización de consultas. Colas, jobs y workers con Redis, BullMQ o equivalentes. IA generativa integrada en productos con usuarios reales (no basta su uso para programar, cursos ni pruebas de concepto). Pruebas automatizadas y arquitectura por capas, hexagonal o clean. Residir en Chile. Diseñar y desarrollar funcionalidades completas en frontend y backend. Construir API, lógica de negocio y procesos asíncronos con TypeScript y NestJS. Implementar interfaces con React, Vite, TanStack Query y Tailwind CSS. Modelar datos, crear migraciones y optimizar consultas en PostgreSQL con TypeORM. Implementar colas, jobs y workers con Redis y BullMQ. Integrar modelos de IA generativa en funcionalidades productivas, gestionando costos, errores y fallas. Escribir pruebas automatizadas y revisar código entre pares. Participar en decisiones de arquitectura y llevar cada funcionalidad hasta producción. Module Federation. Azure Entra ID o MSAL. Google Cloud o Vertex AI. OpenTelemetry. Experiencia en retail media o e-commerce. Nx, Docker y GitHub Actions. Inglés técnico A2 o superior. Plan de carrera personalizado. Certificaciones. Cursos de idiomas. Modalidad 100% remota desde Chile. Jornada completa, de lunes a viernes. Inicio en enero de 2027.",
-   "tags": [],
-   "puntaje": 52,
-   "motivos": [
-    "+3 React",
-    "+2 TypeScript",
-    "+3 Fullstack",
-    "+1 SQL",
-    "+1 Azure",
-    "+1 Contenedores",
     "+2 Remoto"
    ],
    "idioma": "es",
@@ -219,6 +195,28 @@
     "+1 Node",
     "+1 SQL",
     "-2 Híbrido"
+   ],
+   "idioma": "es",
+   "estado": ""
+  },
+  {
+   "id": "getonboard:desarrollador-a-full-stack-typescript-nestjs-react-witi-remote",
+   "fuente": "GetOnBoard",
+   "titulo": "Desarrollador/a Full-Stack Senior (NestJS · AWS · React)",
+   "empresa": "WiTi",
+   "url": "https://www.getonbrd.com/jobs/desarrollador-a-full-stack-typescript-nestjs-react-witi-remote",
+   "ubicacion": "Remote (remote_local)",
+   "salario": "",
+   "publicado": "2026-12-11",
+   "descripcion": "Mínimo 5 años en desarrollo de software, con foco en backend (perfil full-stack con más peso en backend). NestJS con arquitectura limpia o hexagonal, principios SOLID y patrones de diseño. AWS con arquitecturas orientadas a eventos: SQS, SNS, Lambda, API Gateway, EventBridge, Step Functions y RDS. Docker y Kubernetes para desplegar servicios. React y Next.js en frontend. Escalabilidad con colas, seguridad en autenticación (tokens, fuerza bruta, rate limiting) y buenas prácticas de mantenibilidad. Residir en Chile. Diseñar y desarrollar servicios backend en NestJS con arquitectura limpia o hexagonal. Construir soluciones orientadas a eventos en AWS (SQS, SNS, Lambda, API Gateway, EventBridge, Step Functions y RDS). Resolver la escalabilidad con colas y procesamiento asíncrono. Implementar autenticación segura: manejo de tokens, protección contra fuerza bruta y rate limiting. Desplegar servicios con Docker y Kubernetes. Desarrollar interfaces en React y Next.js integradas con los servicios backend. Escribir código mantenible, con pruebas automatizadas y revisión entre pares. IA generativa integrada en productos (OpenAI, Gemini u otros). TanStack Query. TypeORM. Redis y BullMQ. Terraform. Experiencia en retail o e-commerce. Inglés técnico A2 o superior. Plan de carrera personalizado. Certificaciones. Cursos de idiomas. Modalidad 100% remota desde cualquier ciudad de Chile. Jornada completa, de lunes a viernes. Ingreso el 4 de enero de 2027.",
+   "tags": [],
+   "puntaje": 48,
+   "motivos": [
+    "+3 Next.js",
+    "+3 React",
+    "+3 Fullstack",
+    "+1 Contenedores",
+    "+2 Remoto"
    ],
    "idioma": "es",
    "estado": ""
@@ -425,28 +423,6 @@
    "estado": ""
   },
   {
-   "id": "getonboard:desarrollador-a-full-stack-angular-nestjs-orbita-remote",
-   "fuente": "GetOnBoard",
-   "titulo": "Desarrollador/a Full-Stack (Angular + NestJS)",
-   "empresa": "Órbita",
-   "url": "https://www.getonbrd.com/jobs/desarrollador-a-full-stack-angular-nestjs-orbita-remote",
-   "ubicacion": "Remote (remote_local)",
-   "salario": "800 - 800",
-   "publicado": "2026-12-09",
-   "descripcion": "Para que esta posición funcione bien con nuestro ritmo de producto, necesitamos que seas alguien que ya haya construido cosas reales y sepa sostener calidad mientras itera rápido. Residencia en Venezuela o Perú: la posición es exclusiva para personas ubicadas en estos dos países. Disponibilidad inmediata y dedicación exclusiva de tiempo completo (no tener otro empleo actualmente). 1 a 3 años de experiencia trabajando con TypeScript , Angular y Node.js . SQL sólido , con experiencia práctica en PostgreSQL . Manejo de Git y GitLab (branching, pull requests y colaboración). Autonomía : capacidad de tomar una tarea, avanzar y cerrar entregables con criterio. Buena comunicación escrita en español : para coordinar y documentar de forma clara. Uso diario de herramientas de IA para programar: Claude y Claude Code o Kiro. Queremos ver cómo las usas en tu flujo de trabajo. Valoraremos especialmente la mentalidad de trabajo de equipo y la responsabilidad por el resultado: si algo falla, buscamos que lo detectes, lo comuniques y propongas mejoras. Como Desarrollador/a Full Stack, seremos responsables de que la plataforma avance con entregas frecuentes y calidad técnica. Tu rol cubrirá tanto la experiencia de usuario como la lógica del backend, en un flujo de trabajo colaborativo y con revisión de código del equipo. Desarrollar pantallas en Angular (TypeScript) para mejorar y extender funcionalidades del POS. Construir endpoints en NestJS para exponer capacidades de negocio de forma clara y mantenible. Trabajar con PostgreSQL para modelado, consultas y soporte a flujos transaccionales. Integrar y utilizar Redis y BullMQ para colas y tareas asíncronas. Consumir y/o integrar servicios de AWS cuando el producto lo requiera. Tomar tareas de punta a punta : desde análisis y implementación hasta pruebas básicas y entrega. Participar en la revisión de código del equipo (y recibirla) para mantener estándares consistentes. Participar en la planificación semanal y documentar lo que construyes para que el equipo pueda moverse rápido. Experiencia con NestJS , Redis/BullMQ o AWS . Haber trabajado en productos de pagos , POS o fintech . Contar con proyectos propios o GitLab o GitHub para mostrar (apps, APIs, repos con buenas prácticas y documentación). Estos puntos no son obligatorios, pero ayudan a que el ramp-up sea más rápido y que puedas proponer soluciones con contexto. 800 USD mensuales , pagados por Deel con contrato de contratista . 100% remoto , con horario cercano a México (UTC-6). Revisión de pago a los 6 meses según desempeño. Proceso de selección con llamada de 20 minutos , prueba técnica corta y pagada , y oferta. Si quieres crecer rápido en un equipo pequeño y aportar de punta a punta, te invitamos a postular a esta posición.",
-   "tags": [],
-   "puntaje": 36,
-   "motivos": [
-    "+2 TypeScript",
-    "+3 Fullstack",
-    "+1 Node",
-    "+1 SQL",
-    "+2 Remoto"
-   ],
-   "idioma": "es",
-   "estado": ""
-  },
-  {
    "id": "getonboard:full-stack-seniornode-js-typescript-y-react-con-ia-bc-tecnologia-santiago",
    "fuente": "GetOnBoard",
    "titulo": "Full-Stack SeniorNode.js, TypeScript y React. con IA",
@@ -493,27 +469,6 @@
    "estado": ""
   },
   {
-   "id": "getonboard:software-engineer-net-azure-improving-remote",
-   "fuente": "GetOnBoard",
-   "titulo": "Software Engineer (.NET & Azure)",
-   "empresa": "Improving",
-   "url": "https://www.getonbrd.com/jobs/software-engineer-net-azure-improving-remote",
-   "ubicacion": "Remote (remote_local)",
-   "salario": "",
-   "publicado": "2026-11-06",
-   "descripcion": "5+ years of professional software development experience, including at least 3 years in a senior role. Advanced proficiency in .NET and C# for building enterprise-grade applications. Deep expertise in API development, including REST/HTTP protocols, authentication mechanisms (e.g., OAuth/JWT), and API optimization techniques. Extensive experience with Azure cloud services, including Kubernetes for container orchestration and Azure API Management for API lifecycle management. Experience building and maintaining microservices on Azure Kubernetes. Strong command of version control systems (e.g., Git), Agile methodologies (e.g., Scrum), and DevOps practices (e.g., CI/CD pipelines). Exceptional problem-solving skills, with a focus on delivering scalable and maintainable solutions. Proven ability to collaborate effectively with technical and non-technical team members and stakeholders. Ability to develop business cases. To perform this job successfully, an individual must be able to satisfactorily perform the following responsibilities. Other duties may be assigned. Reasonable accommodations may be made to enable individuals with disabilities to perform the essential functions. Develop and maintain robust .NET-based applications, ensuring high performance, scalability, and adherence to development best practices. Lead the design and implementation of secure and efficient RESTful APIs for seamless integration with internal and external systems. Oversee the deployment and management of applications using Azure services, including Kubernetes for container orchestration and Azure API Management for secure API management. Drive code quality through rigorous code reviews, unit testing, and adherence to CI/CD practices. Identify and resolve complex technical issues in production environments while optimizing application performance and reliability. Collaborate with product managers, architects, and stakeholders to define technical requirements and roadmaps. Contribute to the adoption of new technologies, tools, and processes to improve development efficiency. Develop and execute software engineering quality strategies, practices, and tools. Experience building and maintaining ASP.NET Blazor web applications. Hands-on experience with Grafana for advanced monitoring and visualization of application metrics. In-depth knowledge of the Jack Henry SilverLake core banking system or similar financial platforms. Expertise in payment systems, including ACH and Fedwire, and international money transfer protocols such as SWIFT and SEPA. Proficiency in relational databases (e.g., SQL Server) and DevOps technologies such as Terraform and Docker. Relevant certifications in Azure, .NET, Kubernetes, or other cloud technologies. Contrato a largo plazo. 100% Remoto. Vacaciones y PTOs Posibilidad de recibir 2 bonos al año. 2 revisiones salariales al año. Clases de inglés. Equipamiento Apple. Plataforma de cursos en linea Budget para compra de libros. Budget para compra de materiales de trabajo mucho mas..",
-   "tags": [],
-   "puntaje": 32,
-   "motivos": [
-    "+4 .NET / C#",
-    "+1 Azure",
-    "+1 Contenedores",
-    "+2 Remoto"
-   ],
-   "idioma": "en",
-   "estado": ""
-  },
-  {
    "id": "getonboard:desarrollador-full-stack-junior-python-django-react-magnet-santiago",
    "fuente": "GetOnBoard",
    "titulo": "Desarrollador Full-Stack Junior (Python, Django, React)",
@@ -534,6 +489,40 @@
    "estado": ""
   },
   {
+   "id": "remotive:2069746",
+   "fuente": "Remotive",
+   "titulo": "Tech Lead Full-Stack Rails Engineer",
+   "empresa": "Mitre Media",
+   "url": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746",
+   "ubicacion": "USA, Canada, USA timezones",
+   "salario": "$170k - $200k",
+   "publicado": "2026-12-14",
+   "descripcion": "About Mitre Media Mitre Media is redefining FinTech with AI-driven tools that empower millions of investors. Our portfolio, including Dividend.com and MutualFunds.com, leverages LLMs to deliver novel data insights and visually rich user experiences. For over a decade, we’ve served individual investors, financial advisors, and top asset managers like BlackRock and Vanguard through our premium data, tools, and advertising solutions. Join our lean, entrepreneurial team to shape the future of AI-powered investing from your location ±3 hours from Eastern Time. Our users are deeply engaged, spending over 5 minutes per visit with a bounce rate below 10%, researching investments across hundreds of different categories. With 40 million brokerage accounts in the U.S., we take pride in building tools that make a real impact, fostering a culture of trust, innovation, and dynamism. If you’re passionate about financial technology and AI, we’d love to connect! About the Role As a Full-Stack Rails Tech Lead, you’ll architect and implement LLM-powered web applications within our microservices-based Rails 8 platform. Reporting directly to our CTO, you’ll collaborate with a small, high-impact team to deliver user experiences across Dividend.com, MutualFunds.com and other brands within our portfolio. This role combines expert Ruby on Rails skills with AI integration expertise, requiring you to leverage LLMs in your development workflow, state management and user interactions. You’ll work in a remote-first hybrid environment, which encourages in person collaboration, using ShapeUp to manage projects that trade-off on-time delivery for de-scoped outcomes. As a technical leader, you'll have a seat at the table shaping system architecture, implementing core features all while embracing an entrepreneurial mindset and a “get things done” mentality. Responsibilities Architect and maintain Rails applications (Rails 8) Integrate LLMs into our microservices architecture for state management and real-time user experiences. Enhance front-end experiences with Hotwire, StimulusJS, or React, ensuring seamless AI-driven interactions. Optimize LLM inference for low latency and cost, using caching and asynchronous processing. Required Technical Skills Back-End Ruby (5+ years, expert-level) Ruby on Rails (Rails 6-8 preferred) PostgreSQL (or MySQL) Elasticsearch Redis Docker Front-End StimulusJS or JavaScript ES6 Tailwind CSS HTML HTTP AI Integration Experience integrating AI/ML models (e.g., LLMs, NLP) with web applications Familiarity with LLM frameworks (e.g., LangChain, Hugging Face) or APIs (e.g., xAI, Anthropic) Nice-to-Have Technical Skills Kubernetes for microservices orchestration React for advanced front-end components Graph databases for complex financial data Contributions to open-source RoR or AI projects Required Soft Skills Entrepreneurial mindset with a passion for AI and FinTech Natural leader who mentors and inspires teammates Problem-solver with a “get things done” mentality Excellent communication, thriving in remote and cross-team collaboration Attention to detail, ensuring clean, maintainable code Team player comfortable as an individual contributor Why Join Us? Impactful Work : Build AI-powered tools that help millions of investors make informed decisions from data-driven insights. Cutting-Edge Tech : Work with Rails 8, LLMs, and modern tools like Hotwire, Databricks, and xAI’s API in a microservices architecture. Autonomy and Influence : Collaborate directly with our CEO and CTO to shape our AI-driven platform, with freedom to innovate. Competitive Compensation : $160,000–$200,000 CAD/USD (based on experience) and benefits. Remote Flexibility : Remote-first (±3 hours from ET) with hybrid in office collaboration in Toronto or NYC Growth Opportunities : Budget for AI and Rails conferences (e.g., NeurIPS, RailsConf), plus access to cutting-edge AI tools for experimentation. Dynamic Culture : Join a small, no-ego team passionate about trust, inno",
+   "tags": [
+    "api",
+    "CSS",
+    "docker",
+    "elasticsearch",
+    "fullstack",
+    "html",
+    "javascript",
+    "kubernetes",
+    "postgresql",
+    "react",
+    "ror",
+    "ruby/rails"
+   ],
+   "puntaje": 32,
+   "motivos": [
+    "+3 React",
+    "+3 Fullstack",
+    "+1 SQL",
+    "+1 Contenedores"
+   ],
+   "idioma": "en",
+   "estado": ""
+  },
+  {
    "id": "getonboard:desarrollador-a-frontend-senior-next-js-react-witi-montevideo-santiago",
    "fuente": "GetOnBoard",
    "titulo": "Desarrollador Front-end (Next.JS · React)",
@@ -551,28 +540,6 @@
     "+2 TypeScript",
     "+1 Node",
     "+1 Contenedores",
-    "-2 Híbrido"
-   ],
-   "idioma": "es",
-   "estado": ""
-  },
-  {
-   "id": "getonboard:desarrollador-java-y-react-agilistik-santiago",
-   "fuente": "GetOnBoard",
-   "titulo": "Desarrollador Java y React",
-   "empresa": "Agilistik",
-   "url": "https://www.getonbrd.com/jobs/desarrollador-java-y-react-agilistik-santiago",
-   "ubicacion": "Chile (hybrid)",
-   "salario": "",
-   "publicado": "2026-12-15",
-   "descripcion": "Buscamos un/a desarrollador/a que disfrute construir soluciones modernas y con estándares. Necesitamos a alguien con base sólida en Java 17 , experiencia desarrollando en React y Next.js , y conocimientos comprobables de PostgreSQL . Valoramos además la familiaridad con GCP , para contribuir en despliegues e integraciones en la nube. Requisitos técnicos (esperados): Experiencia trabajando con Java 17 en el desarrollo de servicios/APIs. Experiencia con React y Next.js para construir interfaces escalables y mantenibles. Conocimientos sólidos en PostgreSQL : modelado, consultas, joins y optimización básica. Capacidad para trabajar con el ciclo completo: desarrollo, pruebas, integración y despliegue (según aplique). Experiencia y competencias: Buena comunicación técnica para coordinar decisiones y resolver bloqueos. Responsabilidad sobre la calidad del resultado: pruebas, revisión de código y análisis de errores. Orientación a producto: entender el objetivo funcional y aterrizarlo en implementación. Trabajo en equipo en contextos ágiles, con mentalidad de mejora continua. Proactividad para aprender y proponer mejoras (arquitectura, performance, seguridad, experiencia de usuario). Si te motivan los desafíos, disfrutas iterar con el equipo y te interesa construir software que impacte a clientes reales de Chile y LATAM, este rol es para ti. Como parte de Agilistik, nos enfocamos en que el equipo entregue software de calidad de forma continua. En este rol serás responsable de diseñar, construir y mantener funcionalidades full-stack, asegurando que tanto el backend como el frontend se integren correctamente y respondan a las necesidades del negocio. Desarrollar APIs y servicios con Java 17 , aplicando buenas prácticas de diseño, seguridad y mantenibilidad. Construir interfaces con React y Next.js , cuidando performance, usabilidad y consistencia de la experiencia de usuario. Integrar y/o administrar datos con PostgreSQL , modelando y consultando información de manera eficiente. Participar en el despliegue e integración en GCP (deseable), apoyando la automatización y el ciclo de vida de los entornos. Colaborar con el equipo para estimar, planificar, ejecutar y revisar el trabajo dentro de un marco ágil. Realizar análisis técnico, revisión de código (code review) y soporte en resolución de incidentes y bugs. Contribuir a la mejora continua: estándares de calidad, pruebas, documentación y alineamiento con la arquitectura. Nos importa especialmente que tengas un enfoque colaborativo: trabajarás junto a analistas, arquitectos, QA y el equipo de producto para asegurar que lo construido sea correcto, usable y entregable. Experiencia o exposición en Google Cloud Platform (GCP) para despliegues, servicios administrados o integración con infraestructura. Conocimiento de buenas prácticas de seguridad en APIs (autenticación/autorización) y manejo de datos. Experiencia con testing automatizado (unit/integration) y/o pipelines de CI/CD. Participación en proyectos SAFe/ICAgile o adopción de prácticas de agilidad a escala. Experiencia trabajando con patrones de arquitectura y diseño de software orientado a mantenibilidad. En Agilistik, valoramos a nuestro equipo y ofrecemos una serie de beneficios atractivos: Seguro complementario de salud y seguro de vida para tu tranquilidad y la de tu familia. Bonos especiales por aguinaldos en septiembre y Navidad, cada uno por CLP $100.000, además de una bonificación adicional por tu cumpleaños de CLP $50.000. Oportunidades constantes de capacitación y certificaciones ágiles, fomentando un desarrollo profesional continuo y de alto impacto. Estamos comprometidos con crear un entorno de trabajo que priorice tanto tu bienestar como tu crecimiento profesional. Únete a nuestro equipo para ser parte de proyectos desafiantes y un ambiente colaborativo y dinámico.",
-   "tags": [],
-   "puntaje": 28,
-   "motivos": [
-    "+3 Next.js",
-    "+3 React",
-    "+1 SQL",
-    "+2 Región accesible",
     "-2 Híbrido"
    ],
    "idioma": "es",
@@ -919,7 +886,7 @@
    "url": "https://www.getonbrd.com/jobs/semi-senior-developer-backend-golang-bilingue-23people-remote",
    "ubicacion": "Remote (remote_local)",
    "salario": "2.300 - 2.500",
-   "publicado": "2026-12-15",
+   "publicado": "2026-12-16",
    "descripcion": "Al menos 1 año de experiencia desarrollando con Golang en ambientes productivos. Más de 2 años de experiencia construyendo APIs RESTful y/o gRPC, idealmente en arquitecturas de microservicios. Más de 1 año de experiencia trabajando con AWS, utilizando al menos uno o dos de los siguientes servicios: IAM, Lambda, EKS, Neptune, DynamoDB o RDS. Experiencia trabajando con Docker. Formación en Ingeniería en Informática o carrera afín. Nivel de inglés B2, para colaborar con equipos internacionales. Trabajarás como desarrollador backend en la implementación de modelos de detección de fraude en tiempo real, utilizando principalmente Golang para construir soluciones de alto rendimiento y baja latencia en entornos AWS. Te integrarás a una nueva iniciativa de Equifax LATAM, colaborando con un equipo internacional de Estados Unidos y contando con el acompañamiento técnico de profesionales senior. Participarás en un entorno dinámico y ágil, donde los modelos de detección de fraude evolucionan constantemente. Por eso, será importante tu capacidad de adaptación, autonomía y rapidez para resolver problemas. Buscamos una persona proactiva, colaborativa y con orientación al negocio, que disfrute trabajar en equipo, aportar soluciones y tenga interés en seguir desarrollándose profesionalmente. Desarrollo con Python. Manejo de bases de datos relacionales, grafos o NoSQL. Infraestructura como código y despliegues con Terraform y/o Helm. Métricas, monitoreo y herramientas de visualización, como DataDog. Desarrollo de pipelines de datos y procesos ETL. Despliegue de modelos de Machine Learning utilizando frameworks como Spark MLlib, TensorFlow o Scikit-learn. Certificaciones de AWS. Seguro complementario : Seguro de salud, vida y dental, para que estés protegido. Curso de inglés : En nuestro programa de formación en el idioma, ofrecemos dos modalidades para adaptarnos a tus necesidades y objetivos, con profesores nativos. Reembolso de certificaciones internacionales : Apoyamos el crecimiento profesional, por lo que te reembolsamos el costo de un examen de certificación internacional que quieras realizar. Bono de vacaciones : Recibe una compensación económica por cada semana de vacaciones que tomes. Aguinaldos en fiestas patrias y Navidad : Un bono en septiembre y en diciembre, para que la pases bien con tu familia. Día libre de cumpleaños : Puedes tomarlo el día previo, el mismo día, o el posterior a tu cumpleaños. Mejora tu espacio de trabajo: Te reembolsamos parte del costo de equipar tu home office para que trabajes cómodo y a gusto. Betterfly: App de bienestar que premia tus hábitos saludables con telemedicina, psicología y nutrición, sin costo.",
    "tags": [],
    "puntaje": 20,
@@ -973,25 +940,6 @@
     "-2 Híbrido"
    ],
    "idioma": "es",
-   "estado": ""
-  },
-  {
-   "id": "getonboard:web-app-full-stack-engineer-niuro-remote-03c6",
-   "fuente": "GetOnBoard",
-   "titulo": "Web App Full-Stack Engineer",
-   "empresa": "Niuro",
-   "url": "https://www.getonbrd.com/jobs/web-app-full-stack-engineer-niuro-remote-03c6",
-   "ubicacion": "Remote (remote_local)",
-   "salario": "",
-   "publicado": "2026-11-09",
-   "descripcion": "Requirements Senior-level engineer with 5+ years of professional software development experience. Proven experience developing and maintaining production web applications. Strong backend development experience. Hands-on experience developing AI features. Practical experience working with large language models (LLMs). Practical experience with computer vision. C1 English level or higher. Hands-on experience with production web application development, AI feature development, Web APIs, software architecture, testing, and deployment. We value sound technical judgment, independent execution, and the ability to solve complex engineering problems while delivering measurable product impact. We are seeking a Senior Web App Full Stack Engineer to build and improve production web applications with a strong focus on backend systems and AI-powered capabilities. You will work across the stack, taking ownership of features from design and implementation through deployment and iteration. Design, implement, test, and maintain full stack web application features for production use. Build backend services and APIs that support reliable, scalable application functionality. Develop and integrate AI features using LLMs and computer vision techniques. Own technical delivery from problem definition through implementation, deployment, monitoring, and iteration. Investigate production issues, identify root causes, and implement durable fixes. Review performance data and use findings to improve application quality and user experience. Desirable (not required) Experience with deploying and operating AI/ML-powered features in production (reliability, latency, and monitoring). Track record of improving system performance using production metrics and experiments. Experience collaborating with cross-functional stakeholders across design, implementation, and iteration. This is a full-time, 100% remote engagement. You will work directly with the client's small product team and founders on a live product, with real ownership of the application and the opportunity to make a measurable impact. Upon successful completion of the initial contract, there is potential for long-term collaboration and stable, full-time employment, reflecting our long-term commitment to our team members. Joining Niuro means becoming part of a global community dedicated to technological excellence and benefiting from strong administrative support infrastructure that enables you to focus on impactful work without distraction.",
-   "tags": [],
-   "puntaje": 20,
-   "motivos": [
-    "+3 Fullstack",
-    "+2 Remoto"
-   ],
-   "idioma": "en",
    "estado": ""
   },
   {
@@ -1099,6 +1047,27 @@
     "+2 Remoto"
    ],
    "idioma": "en",
+   "estado": ""
+  },
+  {
+   "id": "getonboard:automation-engineer-iconstruye-santiago",
+   "fuente": "GetOnBoard",
+   "titulo": "Automation Engineer",
+   "empresa": "ICONSTRUYE",
+   "url": "https://www.getonbrd.com/jobs/automation-engineer-iconstruye-santiago",
+   "ubicacion": "Chile (hybrid)",
+   "salario": "CLP 1.600 - 2.100",
+   "publicado": "2026-12-16",
+   "descripcion": "Formación: Profesional en Ingeniería Informática, Computación, Sistemas, Industrial o carreras afines (o experiencia equivalente demostrable) Experiencia: Mínimo de 2 a 3 años en roles de automatización de procesos, integración de sistemas o desarrollo de soluciones, idealmente en entornos de operaciones, desarrollo, customer service o soporte técnico. Conocimientos: n8n o similar, APIs REST, .NET / C#, Angular, SQL Server, MongoDB, Azure DevOps y OWASP Diseñar, desarrollar e implementar automatizaciones de procesos operativos para el área de Customer Service, integrando plataformas del stack tecnológico de la compañía. Tus principales responsabilidades: Construir workflows de automatización en n8n según las prioridades definidas por el Head of Service Operations, integrando plataformas del stack tecnológico de la compañía (Zendesk, Slack, Linear, HubSpot, Notion). Configurar y mantener conexiones entre plataformas mediante APIs REST, webhooks y autenticaciones, garantizando la correcta transmisión de datos entre sistemas y el manejo adecuado de errores, reintentos y casos borde en cada integración. Ejecutar pruebas funcionales en ambientes de prueba y producción, validando escenarios de happy path y casos extremos para asegurar la estabilidad y correctitud de cada automatización antes de su paso a operación definitiva. Revisar el comportamiento de los workflows productivos, identificar fallos, optimizar la lógica de manejo de errores y documentar cada cambio en la bitácora del proyecto, asegurando la continuidad operativa del área sin intervención manual. Levantar y documentar los procesos actuales (“As-Is”) y el diseño de la solución automatizada (“To-Be”), generando la documentación técnica de cada proyecto según los estándares del área y manteniendo el registro actualizado de versiones, accesos y configuraciones. Desarrollar y mantener módulos del BackOffice de soporte (Angular, .NET y MongoDB) y consultar y modelar datos en SQL Server y MongoDB, aplicando Clean Architecture y desarrollo seguro (OWASP Top 10, ISO 27001). Levantar con Soporte y otras áreas sus necesidades del día a día, detectar oportunidades y proponer proyectos que mejoren la calidad del servicio, midiendo su impacto con telemetría e indicadores (adopción, tiempos, tasa de fallo). 🌴 Más tiempo libre: Disfruta de 5 días extra de descanso al año para desconectarte y recargar energías. 🍔 Amipass: tu partner foodie: Con tu tarjeta Amipass, elige libremente: un delivery en tu serie favorita, una salida con amigos o la compra del mes en el súper. Tú decides cómo darte el gusto 👨‍⚕️ Siempre protegido: Te cuidamos a ti y a quienes quieres con seguro complementario de salud, dental y de vida. 🏠 Trabajo a tu estilo: Con nuestra modalidad híbrida, combina lo mejor del home office y la oficina. 👩‍👦 Viernes hasta las 14.00 hrs en vacaciones de verano y de invierno. 🎂 Tu día, tuyo de verdad: En tu cumpleaños, te damos la tarde libre para celebrarlo como se merece. 💸 Ajuste anual por IPC. 💰 Aguinaldo en Fiestas Patrias y de Navidad.",
+   "tags": [],
+   "puntaje": 16,
+   "motivos": [
+    "+4 .NET / C#",
+    "+1 SQL",
+    "+1 Azure",
+    "-2 Híbrido"
+   ],
+   "idioma": "es",
    "estado": ""
   },
   {
@@ -1225,26 +1194,6 @@
    "estado": ""
   },
   {
-   "id": "remoteok:1138958",
-   "fuente": "RemoteOK",
-   "titulo": "Full-Stack Engineer (Frontend Leaning) - ElevenAI",
-   "empresa": "ElevenLabs",
-   "url": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-frontend-leaning-elevenai-elevenlabs-1138958",
-   "ubicacion": "UK Only",
-   "salario": "",
-   "publicado": "2026-12-14",
-   "descripcion": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always. We have expanded from voice into three main platforms: ElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale. ElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages. ElevenAPI gives developers access to our leading AI audio foundational models. Everything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders. If you want to work hard and create lasting positive impact, we want to hear from you. How we work High-velocity: Rapid experimentation, lean autonomous teams, and minimal bureaucracy. Impact not job titles: We donât have job titles. Instead, itâs about the impact you have. No task is above or beneath you. AI first: We use AI to move faster with higher-quality results. We do this across the whole companyâfrom engineering to growth to operations. Excellence everywhere: Everything we do should match the quality of our AI models. Global team: We prioritize your talent, not your location. What we offer Innovative culture: Youâll be part of a generational opportunity to define the trajectory of AI, surrounded by a team pushing the boundaries of whatâs possible. Growth paths: Joining ElevenLabs means joining a dynamic team with countless opportunities to drive impact - beyond your immediate role and responsibilities. Learning & development : ElevenLabs proactively supports professional development through an annual discretionary stipend. Social travel : We also provide an annual discretionary stipend to meet up with colleagues each year, however you choose. Annual team offsite: Each year, we bring your entire team together in a new location - past offsites have included Croatia, Italy and CancÃºn Co-working : If youâre not located near one of our main hubs, we offer a monthly co-working stipend. About the role We are looking for a frontend-leaning full-stack engineer to build the product experience of ElevenAI, our new voice-first AI assistant for dictation, meetings and everyday work. ElevenAI started life as a dictation tool our own team uses every day, and it is now launching to the world. It is a small team with a live product, real users and a lot of open ground. The people who join now will decide how it feels, and what it does next. This is a product role as much as an engineering one. You will own the surfaces people touch every day, from the first-run experience to the moment text lands in the app they are working in. The best version of this work is fast, quiet and trustworthy, and it takes real craft to get there. Your responsibilities will include: Building and polishing the core ElevenAI experience across web, desktop and mobile, including dictation, meeting capture and notes. Designing interactions where latency, reliability and feel matter: live transcription, keyboard shortcuts, text insertion into other apps, and permissions people trust. Owning features end to end, from a short proposal and prototype through to launch and support in production, reaching into the backend when the feature needs it. Turning feedback from early users and colleagues into shipped improvements, quickly. You might be a product engineer who has shipped a complex inte",
-   "tags": [
-    "programming"
-   ],
-   "puntaje": 12,
-   "motivos": [
-    "+3 Fullstack"
-   ],
-   "idioma": "en",
-   "estado": ""
-  },
-  {
    "id": "getonboard:software-engineer-grupo-lagos-santiago-543b",
    "fuente": "GetOnBoard",
    "titulo": "Software Engineer (6 Meses)",
@@ -1266,27 +1215,22 @@
    "estado": ""
   },
   {
-   "id": "remoteok:1138819",
-   "fuente": "RemoteOK",
-   "titulo": "Senior Product Engineer",
-   "empresa": "Shortcut",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-product-engineer-shortcut-1138819",
-   "ubicacion": "US Only",
-   "salario": "USD 150.000 - 195.000/año",
-   "publicado": "2026-12-09",
-   "descripcion": "Senior Product Engineer RemoteÂ Â·Â Full-time About Shortcut Shortcut is the project management platform engineering teams actually like using. It's fast, opinionated, and free of the admin sprawl that slows other tools down. And with Korey , our AI agent, a rough idea becomes a dev-ready spec in seconds. Korey breaks the work into tasks, keeps an eye on project health, and coordinates work with coding agents like Cursor and Devin. In Shortcut, assigning a story to an agent works just like assigning it to a teammate. We're a lean, fully remote Series B team backed by Greylock and Battery Ventures. Everyone here ships, everyone learns from each other, and we use what we build every day. The Role As a Product Engineer, you'll own your projects from start to finish: understanding the user problem, building the solution alongside Product and Design, and measuring whether it worked. Most of that work will be on Korey. You've shipped LLM products before, so when Korey's answer falls short, you'll know whether the fix lives in the prompt, the retrieval, the tool calls or the agent harness, and how to prove it made things better. You won't just build Korey; you'll help decide what it becomes. What You'll Do Ship features on Korey end to end, full-stack in TypeScript on Node Shape Korey's architecture: retrieval, prompts, tool calls, agent lifecycles and state across contexts Build and improve eval pipelines that balance quality, latency, and cost, and tie changes to measurable outcomes for users Design APIs for both humans and agents Take turns as the on-call engineer Our stack: TypeScript and Node, Postgres, AWS, Zero (Rocicorp's sync engine), and large language models powering Korey. What We're Looking For 5+ years of software engineering experience, with a background building SaaS products Hands-on experience running full-stack TypeScript/JavaScript and server-side Node.js applications in production You've built and shipped a product with an LLM at its core, ideally on a TypeScript/JavaScript stack, including evals, observability, and safety guardrails Agent leverage: you use agentic coding tools daily, you know how to structure work so agents execute it well, and you rigorously verify what they produce Product taste and ownership: you dig into user problems and define clear outcomes, then cut through ambiguity and see open-ended work through Speed, in both senses: you'd rather ship and adjust course than wait for the perfect plan, and you keep pace with rapidly changing tools Compensation & Benefits 150K - 195K base salary, plus equity Flexible PTO, health/vision/dental, company holidays, and generous parental leave Annual learning stipend Remote (continental US) with a home-office stipend This role is remote within the United States, and the salary range listed reflects Shortcut's good-faith compensation expectations for this position. Final offers may vary based on experience, skills, and location. Candidates must be authorized to work in the United States. Shortcut does not currently sponsor employment visas for this role. Shortcut is proud to be an Equal Opportunity Employer. We value diverse backgrounds and perspectives and provide accommodations upon request. Please mention the word **CORRECT** and tag RMTcyLjIxMC42LjEwMg== when applying to show you read the job post completely (#RMTcyLjIxMC42LjEwMg==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
-   "tags": [
-    "programming"
-   ],
+   "id": "getonboard:azure-integration-platform-engineer-bilingue-imagemaker-remote",
+   "fuente": "GetOnBoard",
+   "titulo": "Azure Integration Platform Engineer Bilingüe",
+   "empresa": "Imagemaker",
+   "url": "https://www.getonbrd.com/jobs/azure-integration-platform-engineer-bilingue-imagemaker-remote",
+   "ubicacion": "Remote (fully_remote)",
+   "salario": "",
+   "publicado": "2026-12-16",
+   "descripcion": "Experiencia en frameworks de arquitectura empresarial como Togaf o BIAN o Lean IX o similar. Experiencia en traducir la estrategia y metas de la empresa en decisiones de TI, flujos de valor y soluciones concretas. Experiencia en ingeniería de plataformas cloud-native y en el diseño y mantenimiento de landing zones empresariales en el sector financiero. Experiencia diseñando y manteniendo gateways de integración con Azure API Management (APIM) , Azure API Center , Azure Service Bus y Azure Logic Apps . Experiencia implementando portales de APIs con APIM Developer Portal y Azure API Center , y plataformas internas de desarrollo (IDP) con plantillas de autoservicio. Experiencia desarrollando módulos reutilizables de infraestructura como código (IaC) con Terraform y gestionando cambios con Git . Experiencia diseñando plantillas y pipelines automatizados de integración y entrega continuas (CI/CD) en Azure DevOps , con controles de calidad y promoción entre ambientes. Experiencia aplicando políticas OAuth 2.0 y de validación de JSON Web Tokens (JWT) en gateways de APIs. Experiencia implementando observabilidad y monitoreo de aplicaciones en Azure mediante Azure Monitor ( Application Insights , Log Analytics , alertas) y gestión segura de secretos y credenciales con Azure Key Vault . Configurar y automatizar las landing zones empresariales y los gateways de integración en Azure, aplicando las políticas OAuth 2.0 y de validación de JWT en APIM. Implementar el portal de APIs con APIM Developer Portal y Azure API Center para habilitar el descubrimiento, la documentación, la gestión de suscripciones y accesos, y la visibilidad del ciclo de vida (SDLC). Habilitar la plataforma interna de desarrollo con módulos reutilizables de Terraform y plantillas de autoservicio para aprovisionar infraestructura y ambientes e incorporar nuevos proyectos de integración. Implementar plantillas reutilizables de CI/CD con controles automatizados de calidad y promoción entre ambientes para que los equipos puedan desplegar de forma segura y descentralizada. Validar que las herramientas, los pipelines y las plantillas funcionen en una integración real, en un entorno de IDB Invest, con los artefactos versionados en sus repositorios y la documentación correspondiente. Adoptar y personalizar el APIM Policy Agent para redactar y revisar políticas de Azure APIM. El agente cubre OAuth 2.0/JWT, límites de consumo, intercambio de recursos entre orígenes (CORS) y transformaciones, según los estándares de seguridad del cliente. Aceleración del Time to Market y definición de métricas (DORA u otras) para el monitoreo continuo de los aplicativos desplegados. Contractor",
+   "tags": [],
    "puntaje": 12,
    "motivos": [
-    "+2 TypeScript",
-    "+3 Fullstack",
-    "+1 Node",
-    "+2 Remoto",
-    "-5 Solo EE.UU."
+    "+1 Azure",
+    "+2 Remoto"
    ],
-   "idioma": "en",
+   "idioma": "es",
    "estado": ""
   },
   {
@@ -1447,7 +1391,7 @@
    "ubicacion": "Remoto",
    "salario": "USD 90.000 - 140.000/año",
    "publicado": "2026-12-14",
-   "descripcion": "About Kagi Kagi is your companion for a better web. We're building a friendly internet where you can explore, learn, and interact with confidence - free from ads, tracking, and distractions. Kagi builds advanced, user-centric technology to empower you, not replace you. Our products include Kagi Search, Kagi Assistant, Kagi Mail, Kagi News, Kagi Summarizer, and Kagi Translate. Every product reflects our commitment to a surveillance-free internet, designed around the user. About the Platform Services Team The Platform team is responsible for the foundational services that every Kagi product depends on, including identity, auth, billing, AI . We're building the internal substrate so the rest of Kagi can ship faster and with more confidence. The team is small and moves deliberately. We value correctness, good API contracts, and systems that hold up under pressure. The Role / What You'll Do This is a role for someone who thinks carefully about API contracts and service boundaries, can work with internal stakeholders to anticipate shared needs, and can execute independently through ambiguity. You will: Build and maintain identity services: OIDC, user migration pipelines, SSO, MFA enforcement Build and maintain billing services that support web and native applications correctly and at scale Build compliance and trust tooling: harm reporting, regulatory tooling required to operate in the EU, UK, Australia, and other markets Define internal platform APIs and service contracts that product teams can build reliably on top of Contribute to developer tooling and open source scaffolding to improve engineering velocity across the organization Build tooling that allow the business to understand user needs across the organization while respecting their privacy Must-Haves 5+ years of backend or platform engineering experience in production environments Experience designing and operating distributed services with well-defined boundaries - you know how to split a monolith safely High-level and forward thinking operating mode - you build systems that scale over time, as well as with load Strong understanding of auth and identity systems: OIDC, OAuth 2.0, SSO, token validation, and the failure modes that come with them Comfort with data migration at scale: you've moved users or records between systems without losing data or trust The discipline to write internal services that others can depend on - good API design, useful error messages, clear documentation Please mention the word **RIGHTLY** and tag RMTcyLjIxMC42LjEwMg== when applying to show you read the job post completely (#RMTcyLjIxMC42LjEwMg==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "descripcion": "About Kagi Kagi is your companion for a better web. We're building a friendly internet where you can explore, learn, and interact with confidence - free from ads, tracking, and distractions. Kagi builds advanced, user-centric technology to empower you, not replace you. Our products include Kagi Search, Kagi Assistant, Kagi Mail, Kagi News, Kagi Summarizer, and Kagi Translate. Every product reflects our commitment to a surveillance-free internet, designed around the user. About the Platform Services Team The Platform team is responsible for the foundational services that every Kagi product depends on, including identity, auth, billing, AI . We're building the internal substrate so the rest of Kagi can ship faster and with more confidence. The team is small and moves deliberately. We value correctness, good API contracts, and systems that hold up under pressure. The Role / What You'll Do This is a role for someone who thinks carefully about API contracts and service boundaries, can work with internal stakeholders to anticipate shared needs, and can execute independently through ambiguity. You will: Build and maintain identity services: OIDC, user migration pipelines, SSO, MFA enforcement Build and maintain billing services that support web and native applications correctly and at scale Build compliance and trust tooling: harm reporting, regulatory tooling required to operate in the EU, UK, Australia, and other markets Define internal platform APIs and service contracts that product teams can build reliably on top of Contribute to developer tooling and open source scaffolding to improve engineering velocity across the organization Build tooling that allow the business to understand user needs across the organization while respecting their privacy Must-Haves 5+ years of backend or platform engineering experience in production environments Experience designing and operating distributed services with well-defined boundaries - you know how to split a monolith safely High-level and forward thinking operating mode - you build systems that scale over time, as well as with load Strong understanding of auth and identity systems: OIDC, OAuth 2.0, SSO, token validation, and the failure modes that come with them Comfort with data migration at scale: you've moved users or records between systems without losing data or trust The discipline to write internal services that others can depend on - good API design, useful error messages, clear documentation Please mention the word **RIGHTLY** and tag RMjAuMTcxLjM5LjE1NQ== when applying to show you read the job post completely (#RMjAuMTcxLjM5LjE1NQ==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
    "tags": [
     "dev",
     "engineer",
@@ -1499,23 +1443,24 @@
    "estado": ""
   },
   {
-   "id": "remoteok:1138825",
-   "fuente": "RemoteOK",
-   "titulo": "Product Solutions Engineer",
-   "empresa": "Oscilar",
-   "url": "https://remoteOK.com/remote-jobs/remote-product-solutions-engineer-oscilar-1138825",
-   "ubicacion": "Latin America",
-   "salario": "USD 481.300 - 574.300/año",
-   "publicado": "2026-12-09",
-   "descripcion": "Shape the future of trust in the age of AI At Oscilar, we're building the most advanced AI Risk Decisioningâ¢ Platform. Banks, fintechs, and digitally native organizations rely on us to manage their fraud, credit, and compliance risk with the power of AI. If you're passionate about solving complex problems and making the internet safer for everyone, this is your place . Â Why join us: Mission-driven teams: Work alongside industry veterans from Meta, Uber, Citi, and Confluent, all united by a shared goal to make the digital world safer. Ownership and impact: We believe in extreme ownership. You'll be empowered to take responsibility, move fast, and make decisions that drive our mission forward. Innovate at the cutting edge: Your work will shape how modern finance detects fraud and manages risk. Â About the role Banks, fintechs, and payment companies run their fraud and AML programs on Oscilar. Product Solutions is the engineering team that owns the solutions they run, such as merchant monitoring, merchant payment fraud, AML transaction monitoring, and lending. Youâll build those solutions, put them in front of customers, and keep them working. This isnât platform engineering. Our platform team builds the decision engine, the data infrastructure, and the agents. You use them to stop fraud and money laundering for customers, and you own the outcome: fraud caught, suspicious activity surfaced, good customers let through, and how fast a new customer sees results. Fraud changes every week, and we ship platform features just as often, so a solution is never finished. Youâll start from a written definition by our fraud and AML SMEs, turn it into rules, monitoring scenarios, features, and strategies, test it on history, run it in shadow, and ship it as a template a new customer can install for a POV and go live on. After that you watch how it performs and keep tuning it. What you'll do Build fraud and AML solutions end to end from a written definition: fraud rules, transaction monitoring scenarios, features and aggregates, decision strategies, dashboards and reports risk and compliance teams use to run them. Backtest every rule and strategy on historical data and synthetic data, test performance & scale of OOB solutions. Tune standard TM thresholds, sanctions and PEP screening to cut false positives without missing true hits, and track alert quality over time. Work with customersâ compliance and BSA teams on regulator-ready documentation for every rule and scenario: what it does, why the thresholds sit where they do, and the testing behind it, so it holds up in model and rule validation. Package each solution as an out-of-the-box template with default thresholds, test data, and docs, so a POV starts from a working solution instead of a blank workspace. Operate what you ship. Watch performance after go-live, investigate when fraud patterns or laundering typologies shift or something breaks, and fix it. Keep solutions current as the platform ships new features, with regression tests on fixed datasets so a release never quietly breaks a customerâs controls. Work with SMEs and PMs, who own requirements, and with forward-deployed engineers, who own customer integrations, and bring what you learn in the field back into the solution. Tell platform engineering whatâs missing, with concrete cases from customers. What you'll bring Must-have 5+ years building production software, with real time on fraud, AML, payments, or another problem where someone is actively attacking you. Strong SQL and Python. You can build features and aggregates like velocity windows and merchant or counterparty rollups, and check theyâre right. Youâve written fraud rules, monitoring scenarios, or screening configurations, measured them, and changed them when the numbers told you to. You can document a rule or scenario so a compliance officer or a validator can follow it: purpose, logic, thresholds, and test results. Comfort with data thatâs noisy, del",
-   "tags": [
-    "programming"
-   ],
+   "id": "getonboard:desarrollador-a-de-software-outliers-capital-santiago",
+   "fuente": "GetOnBoard",
+   "titulo": "Desarrollador(a) de Software",
+   "empresa": "Outliers capital",
+   "url": "https://www.getonbrd.com/jobs/desarrollador-a-de-software-outliers-capital-santiago",
+   "ubicacion": "Chile (hybrid)",
+   "salario": "CLP 1.200 - 1.800",
+   "publicado": "2026-12-16",
+   "descripcion": "Cómo trabajamos: desarrollo AI-native Las herramientas de IA son el flujo de trabajo diario del equipo. Tenemos un toolkit interno de skills y agentes (arquitectura, implementación, revisión de código, testing) y la revisión automática de IA es un gate obligatorio antes de integrar cambios. Evaluamos qué tan bien diriges estas herramientas y qué tan riguroso eres verificando lo que producen. Todo cambio pasa por revisión adversaria y validaciones automáticas, sin importar quién lo escribió. Qué buscamos 1 a 4 años de experiencia desarrollando software, con exposición a productos financieros (mesa de dinero, corredora, banco o fintech de pagos o inversiones). TypeScript y Node.js (el equipo usa NestJS; se aprende, pero esperamos base sólida de Node). SQL y PostgreSQL: consultas, modelamiento y migraciones. Git con flujo de pull requests y participación real en revisión de código. Desarrollo AI-native: dirigir herramientas de IA y verificar con rigor lo que producen. Es requisito, no un plus. Español para trabajar directo con la mesa e inglés técnico de lectura. Robustecer las plataformas: verificación de firma de webhooks de pago, parametrización del acceso a datos, autenticación y autorización de servicios, validación de pertenencia en endpoints y de montos en órdenes y retiros. Desarrollar el blotter de órdenes y transacciones: ingreso manual de operaciones, máquina de estados de la orden, vistas de consulta para la mesa y alertas de órdenes no atendidas. Escribir y mantener pruebas automatizadas, corregir y mejorar el backoffice y las pantallas de operación, sumar reporte de errores y verificación de dependencias a la integración continua, y apoyar despliegues a ambientes de prueba. React y Next.js. Docker, integración continua y despliegue en contenedores. Spot de moneda extranjera, forwards o ciclo de vida de una orden hacia un sistema de ruteo. Modelos de permisos, JWT y proveedores de identidad. WebSockets y comunicación en tiempo real. Integración con APIs de terceros y consumo de webhooks. Contrato indefinido, jornada de 44 horas semanales. Equipo Mac de trabajo desde el día uno. Acceso al cluster de cómputo de la firma cuando tu trabajo lo requiera. Responsabilidad real desde temprano, con revisión adversaria y validaciones automáticas como red de seguridad. Cultura AI-first con toolkit interno de agentes. Equipo chico, sin burocracia. Modalidad híbrida en Vitacura, Santiago.",
+   "tags": [],
    "puntaje": 8,
    "motivos": [
-    "+2 Región accesible"
+    "+2 TypeScript",
+    "+1 Node",
+    "+1 SQL",
+    "-2 Híbrido"
    ],
-   "idioma": "en",
+   "idioma": "es",
    "estado": ""
   },
   {
