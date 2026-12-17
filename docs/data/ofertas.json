@@ -1,5 +1,5 @@
 {
- "corrida": "2026-12-16T20:11:34Z",
+ "corrida": "2026-12-17T17:07:49Z",
  "total": 69,
  "ofertas": [
   {
@@ -327,6 +327,27 @@
     "+2 Remoto"
    ],
    "idioma": "es",
+   "estado": ""
+  },
+  {
+   "id": "getonboard:senior-software-engineer-shipplug-remote",
+   "fuente": "GetOnBoard",
+   "titulo": "Senior Software Engineer",
+   "empresa": "ShipPlug",
+   "url": "https://www.getonbrd.com/jobs/senior-software-engineer-shipplug-remote",
+   "ubicacion": "Remote (remote_local)",
+   "salario": "5.000 - 7.000",
+   "publicado": "2026-12-16",
+   "descripcion": "5+ years of professional software engineering experience. Strong experience with Next.js (React, TypeScript) and MySQL. Hands on experience with AWS. Daily, practical use of AI coding tools (Claude Code, Cursor, Copilot or similar), and the judgment to know when the AI is wrong. Cost awareness: you get a lot done with AI without burning through usage. Comfort working independently in a small team, owning outcomes, not just tasks. Professional working English, written and spoken. Based in Colombia or Mexico. You will own Jira tickets from start to finish: read the problem, find it in the code, fix it with AI tools, test it, and ship it. A fix is done when it works in code and is correct for the business. You will work directly with our lead engineers and ops team, without needing someone to hold your hand. What you will do Take tickets with a clear problem statement and drive them all the way to production. Use Claude (or another LLM) as a core part of your daily workflow to investigate, write and review code. Test every fix for functional correctness and business correctness. Check results in QA and production. Spot what you don't know early, and ask engineering or the business the right questions before writing code. Write clear ticket updates so the team knows what changed, how it was tested and what to check. Work US Eastern business hours. Experience with logistics, shipping, billing or financial data. Experience building internal tools or CRMs. Experience with Slack and Jira based workflows. $5,000 to $7,000 USD/month, paid in USD, full time, long term independent contractor role. Fully remote. AI tool subscriptions paid by ShipPlug. Real ownership and direct access to founders and senior engineers.",
+   "tags": [],
+   "puntaje": 40,
+   "motivos": [
+    "+3 Next.js",
+    "+3 React",
+    "+2 TypeScript",
+    "+2 Remoto"
+   ],
+   "idioma": "en",
    "estado": ""
   },
   {
@@ -670,26 +691,6 @@
    "estado": ""
   },
   {
-   "id": "getonboard:senior-net-backend-engineer-modern-platform-niuro-remote",
-   "fuente": "GetOnBoard",
-   "titulo": "Lead .NET Back-end Engineer (Legacy & Modern Platform)",
-   "empresa": "Niuro",
-   "url": "https://www.getonbrd.com/jobs/senior-net-backend-engineer-modern-platform-niuro-remote",
-   "ubicacion": "Remote (remote_local)",
-   "salario": "",
-   "publicado": "2026-11-09",
-   "descripcion": "8+ years of software engineering experience, with 4+ recent years of senior-level C#/.NET, including hands-on .NET Framework and modern .NET (.NET 10). Proven experience as a Tech Lead or Lead Engineer: mentoring engineers and owning technical decisions. C1 English or higher, able to explain technical decisions clearly to US stakeholders. Deep .NET fundamentals (async/await, DI lifetimes, IDisposable, EF Core change tracking) and strong experience with ASP.NET Core, Entity Framework / EF Core and Dapper. Strong SQL and PostgreSQL performance tuning (execution plans, indexing), plus hands-on Redis and CQRS. AWS asynchronous pipelines (SQS, retries, dead-letter queues, IAM, CloudWatch) and production Terraform. Distributed systems experience: event-driven and clean architecture, idempotency, concurrency and background workers. Track record of safely maintaining large legacy codebases and troubleshooting production issues. Hands-on use of Claude Code in software engineering workflows. Skills C# .NET Framework .NET 10 ASP.NET Core Entity Framework Core Dapper SQL PostgreSQL Redis CQRS AWS Amazon SQS Terraform Event-Driven Architecture Distributed Systems Production Troubleshooting Technical Leadership Claude Code Lead and mentor backend engineers, set engineering standards and own technical decisions from design to delivery. Clarify business requirements, tax rules and acceptance criteria with Product and technical stakeholders. Maintain and safely evolve the legacy .NET Framework platform, using it as the reference for incremental migration. Design and build modern services and asynchronous workflows that handle retries, duplicates and concurrency with exactly-once effects on financial data. Lead production incident response and SQL/data-access performance work on both platforms, especially during tax season. Drive AI-assisted development with Claude Code and make sure generated output is validated before production. Clean Architecture Outbox Pattern Transactional Messaging .NET Framework Migration JSON Schema Tax Software Fintech Regulated Domains React MCP We provide the opportunity to participate in impactful and technically rigorous industrial data projects that drive innovation and professional growth. Our work environment emphasizes technical excellence, collaboration, and continuous innovation. Niuro supports a 100% remote work model, allowing flexibility in work location globally. We invest in career development through ongoing training programs and leadership opportunities, ensuring continuous growth and success. Upon successful completion of the initial contract, there is potential for long-term collaboration and stable, full-time employment, reflecting our long-term commitment to our team members. Joining Niuro means becoming part of a global community dedicated to technological excellence and benefiting from a strong administrative support infrastructure that enables you to focus on impactful work without distraction.",
-   "tags": [],
-   "puntaje": 28,
-   "motivos": [
-    "+4 .NET / C#",
-    "+1 SQL",
-    "+2 Remoto"
-   ],
-   "idioma": "en",
-   "estado": ""
-  },
-  {
    "id": "getonboard:fullstack-developer-gcp-ingles-avanzado-tcit-remote",
    "fuente": "GetOnBoard",
    "titulo": "Full-Stack Developer GCP (Inglés Avanzado)",
@@ -886,7 +887,7 @@
    "url": "https://www.getonbrd.com/jobs/semi-senior-developer-backend-golang-bilingue-23people-remote",
    "ubicacion": "Remote (remote_local)",
    "salario": "2.300 - 2.500",
-   "publicado": "2026-12-16",
+   "publicado": "2026-12-17",
    "descripcion": "Al menos 1 año de experiencia desarrollando con Golang en ambientes productivos. Más de 2 años de experiencia construyendo APIs RESTful y/o gRPC, idealmente en arquitecturas de microservicios. Más de 1 año de experiencia trabajando con AWS, utilizando al menos uno o dos de los siguientes servicios: IAM, Lambda, EKS, Neptune, DynamoDB o RDS. Experiencia trabajando con Docker. Formación en Ingeniería en Informática o carrera afín. Nivel de inglés B2, para colaborar con equipos internacionales. Trabajarás como desarrollador backend en la implementación de modelos de detección de fraude en tiempo real, utilizando principalmente Golang para construir soluciones de alto rendimiento y baja latencia en entornos AWS. Te integrarás a una nueva iniciativa de Equifax LATAM, colaborando con un equipo internacional de Estados Unidos y contando con el acompañamiento técnico de profesionales senior. Participarás en un entorno dinámico y ágil, donde los modelos de detección de fraude evolucionan constantemente. Por eso, será importante tu capacidad de adaptación, autonomía y rapidez para resolver problemas. Buscamos una persona proactiva, colaborativa y con orientación al negocio, que disfrute trabajar en equipo, aportar soluciones y tenga interés en seguir desarrollándose profesionalmente. Desarrollo con Python. Manejo de bases de datos relacionales, grafos o NoSQL. Infraestructura como código y despliegues con Terraform y/o Helm. Métricas, monitoreo y herramientas de visualización, como DataDog. Desarrollo de pipelines de datos y procesos ETL. Despliegue de modelos de Machine Learning utilizando frameworks como Spark MLlib, TensorFlow o Scikit-learn. Certificaciones de AWS. Seguro complementario : Seguro de salud, vida y dental, para que estés protegido. Curso de inglés : En nuestro programa de formación en el idioma, ofrecemos dos modalidades para adaptarnos a tus necesidades y objetivos, con profesores nativos. Reembolso de certificaciones internacionales : Apoyamos el crecimiento profesional, por lo que te reembolsamos el costo de un examen de certificación internacional que quieras realizar. Bono de vacaciones : Recibe una compensación económica por cada semana de vacaciones que tomes. Aguinaldos en fiestas patrias y Navidad : Un bono en septiembre y en diciembre, para que la pases bien con tu familia. Día libre de cumpleaños : Puedes tomarlo el día previo, el mismo día, o el posterior a tu cumpleaños. Mejora tu espacio de trabajo: Te reembolsamos parte del costo de equipar tu home office para que trabajes cómodo y a gusto. Betterfly: App de bienestar que premia tus hábitos saludables con telemedicina, psicología y nutrición, sin costo.",
    "tags": [],
    "puntaje": 20,
@@ -938,6 +939,25 @@
     "+1 SQL",
     "+1 Contenedores",
     "-2 Híbrido"
+   ],
+   "idioma": "es",
+   "estado": ""
+  },
+  {
+   "id": "getonboard:ingeniero-a-de-desarrollo-de-software-net-ps-grupo-hunting-santiago-4a66",
+   "fuente": "GetOnBoard",
+   "titulo": "Ingeniero/a de Desarrollo de Software .NET",
+   "empresa": "PS GRUPO HUNTING",
+   "url": "https://www.getonbrd.com/jobs/ingeniero-a-de-desarrollo-de-software-net-ps-grupo-hunting-santiago-4a66",
+   "ubicacion": "Chile (no_remote)",
+   "salario": "CLP 200 - 200",
+   "publicado": "2026-12-14",
+   "descripcion": "Título profesional universitario en Ingeniería Informática, Ingeniería en Computación o carrera afín. Para esta posición se requiere formación universitaria; no se consideran títulos de nivel técnico. En caso de títulos extranjeros, contar con apostilla y validación institucional. Al menos 5 años de experiencia en desarrollo de software. Experiencia comprobable con C#, .NET Framework 4.8, .NET Core 3.1 y .NET 5 o superior. Conocimientos de JavaScript, HTML y CSS. Dominio de SQL Server y modelamiento de bases de datos. Experiencia en integraciones mediante servicios SOAP y REST. Disponibilidad para asistir presencialmente tres días a la semana a Providencia. Capacidad de análisis, autonomía, comunicación efectiva y trabajo en equipo, con orientación al cliente y al cumplimiento de plazos. Diseñar, desarrollar y mantener aplicaciones en C# y tecnologías .NET. Implementar funcionalidades y optimizar soluciones existentes. Desarrollar integraciones entre aplicaciones mediante servicios SOAP y REST. Elaborar consultas y trabajar en el modelamiento de bases de datos SQL Server. Analizar y resolver incidencias, adaptando las soluciones a los requerimientos del negocio. Colaborar en la planificación y estimación de desarrollos, comunicando oportunamente posibles desviaciones. Participar en reuniones de coordinación y seguimiento del equipo. Experiencia en servicios tecnológicos o consultoría, participando en distintos proyectos y con diversos clientes. Patrones de diseño, buenas prácticas de desarrollo, revisiones de código y pruebas unitarias. Metodologías ágiles, idealmente Scrum. Plataformas BPM o ECM. Desarrollo móvil con Xamarin o tecnologías similares. Renta líquida referencial: entre $1.800.000 y $2.000.000 mensuales. Contrato: preferentemente indefinido, con posibilidad de evaluar un contrato inicial a plazo fijo de 3 o 6 meses. Modalidad: híbrida Ubicación: Providencia, en un sector cercano al metro.",
+   "tags": [],
+   "puntaje": 20,
+   "motivos": [
+    "+4 .NET / C#",
+    "+1 SQL"
    ],
    "idioma": "es",
    "estado": ""
@@ -1147,27 +1167,6 @@
     "+3 Fullstack",
     "+1 SQL",
     "+1 Contenedores",
-    "-2 Híbrido"
-   ],
-   "idioma": "es",
-   "estado": ""
-  },
-  {
-   "id": "getonboard:desarrollador-a-full-stack-java-angular-bc-tecnologia-santiago-ac9f",
-   "fuente": "GetOnBoard",
-   "titulo": "Desarrollador/a Full-Stack Java/angular",
-   "empresa": "BC Tecnología",
-   "url": "https://www.getonbrd.com/jobs/desarrollador-a-full-stack-java-angular-bc-tecnologia-santiago-ac9f",
-   "ubicacion": "Chile (hybrid)",
-   "salario": "",
-   "publicado": "2026-11-10",
-   "descripcion": "Buscamos un/a profesional con formación en Ingeniería Informática, Computación o carrera afín, con al menos 3 años de experiencia comprobable en desarrollo de software. Deberá contar con experiencia en desarrollo Full Stack, integraciones de sistemas mediante APIs RESTful y manejo de tecnologías modernas. Tecnologías requeridas: Backend: Java 17 y Spring Boot 3.3.2. Frontend: Angular 18 o superior. Backend for Frontend: Node.js 16+. Base de datos: SQL Server 2016/2019 y Transact-SQL. API Gateway: NGINX y WSO2. APIs: experiencia desarrollando e integrando APIs RESTful. Metodologías y prácticas: conocimientos en metodologías ágiles y DevSecOps. Actitudes y forma de trabajo: será clave la colaboración dentro de equipos ágiles (Scrum), la orientación a la calidad y la mejora continua, y la responsabilidad en el ciclo de integración y despliegue (CI/CD). Valoraremos el compromiso con el aprendizaje continuo y el trabajo coordinado para asegurar integraciones estables entre plataformas internas y ERPs. Como parte del equipo, seremos responsables de: Desarrollar e implementar integraciones entre plataformas internas y sistemas ERP (Rex+). Diseñar, desarrollar y mantener APIs RESTful. Desarrollar aplicaciones web y portales transaccionales. Implementar soluciones backend con Java y Spring Boot. Desarrollar interfaces frontend utilizando Angular. Trabajar con bases de datos SQL Server y consultas Transact-SQL. Participar en equipos ágiles bajo metodologías Scrum y prácticas DevSecOps. Colaborar en procesos de integración y despliegue continuo (CI/CD). Experiencia integrando sistemas ERP, especialmente Rex+. Experiencia en aplicaciones web transaccionales. Conocimientos en arquitectura de microservicios. En BC Tecnología promovemos un ambiente de trabajo colaborativo que valora el compromiso y el aprendizaje constante. Nuestra cultura se orienta al crecimiento profesional a través de la integración y el intercambio de conocimientos entre equipos. La modalidad híbrida que ofrecemos, ubicada en Las Condes, permite combinar la flexibilidad del trabajo remoto con la colaboración presencial, facilitando un mejor equilibrio y dinamismo laboral. Participarás en proyectos innovadores con clientes de alto nivel y sectores diversos, en un entorno que fomenta la inclusión, el respeto y el desarrollo técnico y profesional.",
-   "tags": [],
-   "puntaje": 12,
-   "motivos": [
-    "+3 Fullstack",
-    "+1 Node",
-    "+1 SQL",
     "-2 Híbrido"
    ],
    "idioma": "es",
@@ -1391,7 +1390,7 @@
    "ubicacion": "Remoto",
    "salario": "USD 90.000 - 140.000/año",
    "publicado": "2026-12-14",
-   "descripcion": "About Kagi Kagi is your companion for a better web. We're building a friendly internet where you can explore, learn, and interact with confidence - free from ads, tracking, and distractions. Kagi builds advanced, user-centric technology to empower you, not replace you. Our products include Kagi Search, Kagi Assistant, Kagi Mail, Kagi News, Kagi Summarizer, and Kagi Translate. Every product reflects our commitment to a surveillance-free internet, designed around the user. About the Platform Services Team The Platform team is responsible for the foundational services that every Kagi product depends on, including identity, auth, billing, AI . We're building the internal substrate so the rest of Kagi can ship faster and with more confidence. The team is small and moves deliberately. We value correctness, good API contracts, and systems that hold up under pressure. The Role / What You'll Do This is a role for someone who thinks carefully about API contracts and service boundaries, can work with internal stakeholders to anticipate shared needs, and can execute independently through ambiguity. You will: Build and maintain identity services: OIDC, user migration pipelines, SSO, MFA enforcement Build and maintain billing services that support web and native applications correctly and at scale Build compliance and trust tooling: harm reporting, regulatory tooling required to operate in the EU, UK, Australia, and other markets Define internal platform APIs and service contracts that product teams can build reliably on top of Contribute to developer tooling and open source scaffolding to improve engineering velocity across the organization Build tooling that allow the business to understand user needs across the organization while respecting their privacy Must-Haves 5+ years of backend or platform engineering experience in production environments Experience designing and operating distributed services with well-defined boundaries - you know how to split a monolith safely High-level and forward thinking operating mode - you build systems that scale over time, as well as with load Strong understanding of auth and identity systems: OIDC, OAuth 2.0, SSO, token validation, and the failure modes that come with them Comfort with data migration at scale: you've moved users or records between systems without losing data or trust The discipline to write internal services that others can depend on - good API design, useful error messages, clear documentation Please mention the word **RIGHTLY** and tag RMjAuMTcxLjM5LjE1NQ== when applying to show you read the job post completely (#RMjAuMTcxLjM5LjE1NQ==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "descripcion": "About Kagi Kagi is your companion for a better web. We're building a friendly internet where you can explore, learn, and interact with confidence - free from ads, tracking, and distractions. Kagi builds advanced, user-centric technology to empower you, not replace you. Our products include Kagi Search, Kagi Assistant, Kagi Mail, Kagi News, Kagi Summarizer, and Kagi Translate. Every product reflects our commitment to a surveillance-free internet, designed around the user. About the Platform Services Team The Platform team is responsible for the foundational services that every Kagi product depends on, including identity, auth, billing, AI . We're building the internal substrate so the rest of Kagi can ship faster and with more confidence. The team is small and moves deliberately. We value correctness, good API contracts, and systems that hold up under pressure. The Role / What You'll Do This is a role for someone who thinks carefully about API contracts and service boundaries, can work with internal stakeholders to anticipate shared needs, and can execute independently through ambiguity. You will: Build and maintain identity services: OIDC, user migration pipelines, SSO, MFA enforcement Build and maintain billing services that support web and native applications correctly and at scale Build compliance and trust tooling: harm reporting, regulatory tooling required to operate in the EU, UK, Australia, and other markets Define internal platform APIs and service contracts that product teams can build reliably on top of Contribute to developer tooling and open source scaffolding to improve engineering velocity across the organization Build tooling that allow the business to understand user needs across the organization while respecting their privacy Must-Haves 5+ years of backend or platform engineering experience in production environments Experience designing and operating distributed services with well-defined boundaries - you know how to split a monolith safely High-level and forward thinking operating mode - you build systems that scale over time, as well as with load Strong understanding of auth and identity systems: OIDC, OAuth 2.0, SSO, token validation, and the failure modes that come with them Comfort with data migration at scale: you've moved users or records between systems without losing data or trust The discipline to write internal services that others can depend on - good API design, useful error messages, clear documentation Please mention the word **RIGHTLY** and tag RMTcyLjIxMC4xNTEuODc= when applying to show you read the job post completely (#RMTcyLjIxMC4xNTEuODc=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
    "tags": [
     "dev",
     "engineer",
