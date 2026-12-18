@@ -1,6 +1,6 @@
 {
- "corrida": "2026-12-17T17:07:49Z",
- "total": 69,
+ "corrida": "2026-12-18T16:39:18Z",
+ "total": 68,
  "ofertas": [
   {
    "id": "getonboard:lead-frontend-engineer-react-net-niuro-remote-0c55",
@@ -42,30 +42,6 @@
     "+3 Fullstack",
     "+1 SQL",
     "+1 Azure",
-    "+2 Remoto"
-   ],
-   "idioma": "es",
-   "estado": ""
-  },
-  {
-   "id": "getonboard:desarrollador-a-full-stack-nestjs-angular-react-witi-remote",
-   "fuente": "GetOnBoard",
-   "titulo": "Desarrollador/a Full-Stack (NestJS + Angular/React)",
-   "empresa": "WiTi",
-   "url": "https://www.getonbrd.com/jobs/desarrollador-a-full-stack-nestjs-angular-react-witi-remote",
-   "ubicacion": "Remote (remote_local)",
-   "salario": "",
-   "publicado": "2026-11-23",
-   "descripcion": "TypeScript en ambos lados: NestJS/Node en backend y Angular o React en frontend, con nivel sólido en los dos. Diseño y consumo de APIs REST, con manejo de estado y de errores. AWS, GitHub y pipelines de CI/CD. Tests, Docker y buenas prácticas de código. Bases de datos SQL y/o NoSQL. Residir en Chile, con disponibilidad para reuniones presenciales en Santiago. Desarrollar funcionalidades completas: interfaz, API y datos. Integrar con servicios internos y de terceros (pagos, facturación, analítica). Construir flujos de gestión con formularios complejos y dashboards. Colaborar con UX y producto para llevar ideas a producción. Mantener y mejorar lo que despliegas. Componentes reutilizables o design systems. Visualización de datos y dashboards. Integraciones de pagos o facturación. Experiencia en e-commerce, marketplace o retail media. Revisión de código y mentoría. Plan de carrera personalizado. Certificaciones. Cursos de idiomas. Trabajo remoto desde Chile, con disponibilidad para reuniones presenciales en Santiago cuando se requiera.",
-   "tags": [],
-   "puntaje": 52,
-   "motivos": [
-    "+3 React",
-    "+2 TypeScript",
-    "+3 Fullstack",
-    "+1 Node",
-    "+1 SQL",
-    "+1 Contenedores",
     "+2 Remoto"
    ],
    "idioma": "es",
@@ -266,28 +242,6 @@
    "estado": ""
   },
   {
-   "id": "getonboard:full-stack-developer-zipisa-remote",
-   "fuente": "GetOnBoard",
-   "titulo": "Full-Stack Developer",
-   "empresa": "ZipISA",
-   "url": "https://www.getonbrd.com/jobs/full-stack-developer-zipisa-remote",
-   "ubicacion": "Remote (fully_remote)",
-   "salario": "2.200 - 3.500",
-   "publicado": "2026-11-12",
-   "descripcion": "4+ years building and running production web applications, across both back end and front end. Strong Python: FastAPI or a similar framework, Pydantic, async code, and pytest. Hands-on MongoDB: schema design, indexes, aggregation, and idempotent writes under retries and concurrency. Strong React and TypeScript: routing, data fetching and caching, forms, and Tailwind or a component library. Experience with third-party APIs and webhooks: OAuth, signature checks, retries, rate limits, and partial failures. Stripe experience: subscriptions, Checkout, webhooks, and ideally usage-based billing. Comfort deploying and debugging containers in the cloud (Cloud Run, Docker, Vercel), and reading traces and logs to find a root cause. Good judgment with personal data and email: privacy rules, consent, and why one wrong send matters. Clear written communication: plans on issues, PRs that explain what changed and why, and honest status. Your first 90 days By day 90 you own one area of each product and can ship to either without help. 1. Days 1–30: Run Zipisa and WebHawk locally with their full test suites passing. Ship 3–5 small fixes to production in both. Learn the send guardrails, the task drains and the billing flows. 2. Days 31–60: Own a mid-sized feature end to end, such as a new CRM integration or a dashboard screen, from Linear plan to production. Help debug and fix production issues as they come up. 3. Days 61–90: Lead a cross-product piece of work, such as WebHawk visitor data inside Zipisa or metered billing. Leave a runbook or regression test behind for each incident you handle. Build features end to end. Take a Linear issue from plan to production: FastAPI routes, Mongo models and indexes, React screens, tests, and a clear PR. Keep the email pipelines safe and deliverable. Work on Zipisa's mail queue and WebHawk's KumoMTA sending: idempotent jobs, send guardrails, warm-up ramps, unsubscribe handling, bounce and reply processing. Ship and maintain integrations. Build and fix CRM and calendar connections (Follow Up Boss, kvCORE, HubSpot, Pipedrive, Salesforce, Calendly, Zapier, webhooks) and the data providers behind lead sourcing and validation. Own billing flows. Implement Stripe subscriptions for Zipisa and metered, pay-per-use charging for WebHawk, with a usage ledger that is correct under retries. Build the dashboards. Visitors, inbox, campaigns, domains, integrations and settings screens in React and TypeScript, wired to the API with loading, empty and error states handled. Work on the AI layer. Wire LLM features (reply drafting, lead decisions, the in-app assistant) into the product, with evals that catch regressions before customers do. Run what you ship. Deploy to Cloud Run and Vercel, watch Logfire traces, run scheduled task drains, debug production issues, and leave behind a regression test or runbook for every incident. Protect personal data. Handle PII, consent signals and do-not-contact rules carefully, and keep secrets and raw payloads out of logs. Email deliverability: SPF, DKIM, DMARC, mailbox warm-up, MTAs such as KumoMTA or Postfix, and reading bounce and complaint signals. LLM product work: prompt design, tool-using agents, evals, and controlling cost per conversation. Real estate tech: Follow Up Boss, kvCORE/BoldTrail, MLS data, or how agents and brokerages work leads. Ad-tech or identity resolution: pixels, first-party data, consent signals such as GPC, and match rates. TanStack Start or Next.js, server-side rendering, and technical or programmatic SEO. Infrastructure: Cloudflare (Workers, R2, cron), Redis, queues, Terraform, or running a Linux box. Experience as an early engineer at a startup, owning a product with little hand-holding. Daily use of AI coding agents such as Claude Code, with the habit of reviewing their work skeptically.",
-   "tags": [],
-   "puntaje": 44,
-   "motivos": [
-    "+3 React",
-    "+2 TypeScript",
-    "+3 Fullstack",
-    "+1 Contenedores",
-    "+2 Remoto"
-   ],
-   "idioma": "en",
-   "estado": ""
-  },
-  {
    "id": "getonboard:lider-tecnico-full-stack-senior-bc-tecnologia-santiago",
    "fuente": "GetOnBoard",
    "titulo": "Líder Técnico Full-Stack Senior",
@@ -374,30 +328,6 @@
    "estado": ""
   },
   {
-   "id": "getonboard:desarrollador-full-stack-bc-tecnologia-santiago-b211",
-   "fuente": "GetOnBoard",
-   "titulo": "Full-Stack Semi Senior – Node.js / TypeScript / React / IA",
-   "empresa": "BC Tecnología",
-   "url": "https://www.getonbrd.com/jobs/desarrollador-full-stack-bc-tecnologia-santiago-b211",
-   "ubicacion": "Chile (hybrid)",
-   "salario": "CLP 2.000 - 2.000",
-   "publicado": "2026-11-13",
-   "descripcion": "Formación técnica o profesional en Informática, Ingeniería de Software o carrera afín. Experiencia mínima de 2 años en desarrollo de software . Conocimientos sólidos en Node.js, TypeScript, React y bases de datos SQL . Experiencia desarrollando APIs REST e integraciones con servicios externos. Conocimientos en Inteligencia Artificial aplicada al desarrollo de software , incluyendo herramientas de IA generativa y asistentes de programación. Experiencia con pruebas unitarias, principios SOLID, Clean Code y análisis estático. Conocimientos de autenticación y seguridad mediante OAuth2, JWT y API Keys. Experiencia utilizando servicios Cloud, CI/CD y buenas prácticas OWASP. Experiencia trabajando con metodologías ágiles. Desarrollar nuevas funcionalidades y servicios tanto en frontend como backend. Participar en decisiones técnicas, diseño de soluciones y propuestas de mejora. Realizar revisión de código, pruebas unitarias y análisis estático. Resolver incidencias, bugs, deuda técnica y realizar refactorizaciones. Desarrollar soluciones utilizando Node.js, TypeScript, React y bases de datos SQL. Implementar integraciones mediante APIs REST, SDKs y Webhooks. Aplicar herramientas de Inteligencia Artificial para apoyar el desarrollo, automatización y optimización de procesos. Colaborar con el equipo bajo metodologías ágiles. Promover buenas prácticas de desarrollo, seguridad y documentación. NestJS. Arquitectura hexagonal, BFF y microservicios. Kubernetes y API Gateway. Arquitecturas basadas en eventos y automatizaciones. Azure Service Bus, Key Vault y App Services. Integraciones complejas con proveedores externos. Contrato Indefinido",
-   "tags": [],
-   "puntaje": 36,
-   "motivos": [
-    "+3 React",
-    "+2 TypeScript",
-    "+3 Fullstack",
-    "+1 Node",
-    "+1 SQL",
-    "+1 Contenedores",
-    "-2 Híbrido"
-   ],
-   "idioma": "es",
-   "estado": ""
-  },
-  {
    "id": "getonboard:desarrollador-a-full-stack-boosmap-ciudad-de-mexico",
    "fuente": "GetOnBoard",
    "titulo": "Desarrollador/a Full-Stack",
@@ -439,6 +369,28 @@
     "+3 Fullstack",
     "+1 SQL",
     "-2 Híbrido"
+   ],
+   "idioma": "es",
+   "estado": ""
+  },
+  {
+   "id": "getonboard:desarrollador-a-backend-integraciones-apis-y-eventos-witi-remote",
+   "fuente": "GetOnBoard",
+   "titulo": "Desarrollador/a Back-end – Integraciones (APIs y Eventos)",
+   "empresa": "WiTi",
+   "url": "https://www.getonbrd.com/jobs/desarrollador-a-backend-integraciones-apis-y-eventos-witi-remote",
+   "ubicacion": "Remote (remote_local)",
+   "salario": "",
+   "publicado": "2026-12-18",
+   "descripcion": "3+ años de desarrollo backend profesional; tu rol actual o más reciente es mayoritariamente backend. Node.js + TypeScript en servicios productivos que escribes y mantienes. Diseño de APIs REST: validaciones, errores, versionado, autenticación entre servicios e idempotencia. Colas o mensajería en producción (Kafka, RabbitMQ, SQS o BullMQ) y manejo de fallas. Integración con sistemas de otros equipos o de terceros, con contrato acordado. SQL relacional: modelado, transacciones y migraciones propias (de preferencia PostgreSQL). Pruebas automatizadas unitarias y de integración. Cambios en React en un proyecto real. Diseñar contratos de integración entre sistemas. Construir y operar el middleware de integración (validar, transformar y registrar). Exponer el dominio de campañas como servicios. Resolver reintentos, duplicados y reconciliación. Asegurar que los datos calcen entre sistemas. Hacer cambios menores en React. Encargarse de pruebas, observabilidad y documentación. NestJS. Monorepos (Nx o Turborepo). AWS. Patrones outbox, sagas y reconciliación. Orquestación de flujos o máquinas de estado. Experiencia en pagos, marketplace, e-commerce o publicidad digital. OpenTelemetry u observabilidad. Inglés B1 para lectura técnica. Plan de carrera personalizado. Certificaciones. Cursos de idiomas. Modalidad 100% remota desde Latinoamérica, con horario coordinado con Chile. Contrato de largo plazo, con inicio estimado en febrero de 2027.",
+   "tags": [],
+   "puntaje": 36,
+   "motivos": [
+    "+3 React",
+    "+2 TypeScript",
+    "+1 Node",
+    "+1 SQL",
+    "+2 Remoto"
    ],
    "idioma": "es",
    "estado": ""
@@ -490,15 +442,15 @@
    "estado": ""
   },
   {
-   "id": "getonboard:desarrollador-full-stack-junior-python-django-react-magnet-santiago",
+   "id": "getonboard:desarrollador-full-stack-junior-react-python-django-magnet-santiago",
    "fuente": "GetOnBoard",
-   "titulo": "Desarrollador Full-Stack Junior (Python, Django, React)",
+   "titulo": "Desarrollador Full-Stack (React, Python, Django)",
    "empresa": "Magnet",
-   "url": "https://www.getonbrd.com/jobs/desarrollador-full-stack-junior-python-django-react-magnet-santiago",
+   "url": "https://www.getonbrd.com/jobs/desarrollador-full-stack-junior-react-python-django-magnet-santiago",
    "ubicacion": "Chile (no_remote)",
-   "salario": "CLP 1.600 - 1.900",
-   "publicado": "2026-11-23",
-   "descripcion": "Entre 0 y 2 años de experiencia en desarrollo web. También consideramos recién egresados/as con proyectos propios, portafolio sólido o prácticas profesionales relevantes. Formación en Ingeniería Civil Informática, Ingeniería en Ejecución Informática, Analista Programador o carreras afines. Conocimientos de HTML, CSS y JavaScript/TypeScript. Conocimientos de lógica de programación y fundamentos de desarrollo web. Manejo de Git para control de versiones. Experiencia o conocimientos en algún framework de desarrollo web, como Django o NestJS. ¡Estamos en búsqueda de un/a Desarrollador/a Web Fullstack Junior para sumarse al equipo de Innovación y Desarrollo de un proyecto del sector bancario! Buscamos a alguien con ganas de aprender, experimentar y participar en la construcción de soluciones tecnológicas desde cero. Serás parte de un equipo enfocado en desarrollar aplicaciones web que respondan a necesidades del negocio, trabajando tanto en el frontend como en el backend. Tu rol será desarrollar, probar y mantener aplicaciones web de extremo a extremo, integrando APIs y servicios en la nube, y contribuyendo a la mejora continua de los procesos de desarrollo, siempre con foco en entregar soluciones de valor. Si bien esperamos que siempre tengas una opinión sobre cómo debe ser la solución que implementas, siempre podrás apoyarte en nuestro equipo (y particularmente en devs con más experiencia y seniority) para intercambiar ideas, obtener guía en el aprendizaje y apoyo en el diseño de la arquitectura de la solución. Responsabilidades y habilidades Desarrollar, probar y mantener aplicaciones web, tanto en el frontend como en el backend. Construir e integrar APIs y servicios externos. Colaborar con distintas áreas del negocio para comprender sus necesidades y desarrollar soluciones que aporten valor. Participar en la mejora continua de los procesos de desarrollo, con foco en la calidad y el delivery. Contribuir a la construcción de soluciones tecnológicas desde cero. Front-end: Manejo de React (no sólo conocimientos al postular). Back-end: Manejo de Python y manejo de Django o Django REST Framework (ambos, no sólo conocimientos al postular). Cloud / Infraestructura: Nociones de Google Cloud Platform (GCP) o experiencia realizando despliegues en la nube. Bases de Datos: Manejo de bases de datos SQL (PostgreSQL, MySQL) o NoSQL. Nos esforzamos en crear un ambiente de trabajo y una cultura que potencie a nuestro equipo. Tenemos una organización horizontal en la que hay espacio para el aporte de todos al tomar decisiones. Fomentamos una cultura abierta para tener feedback constante por parte del equipo y así mejorar cuando nos equivocamos. Celebramos los cumpleaños y planificamos actividades de encuentro de equipo durante el año. También el equipo ha creado varios \"clubes secretos\" que organizan actividades por su cuenta (after office, salidas al cine, etc). Además: Seguro complementario de salud, vida, dental y catastrófico. Descuentos en farmacias, clínicas dentales y convenios con instituciones. Espacios de capacitación, con acceso a cursos y material. Inducciones para asumir tus responsabilidades. Soporte práctico y teórico, al cual podrás acudir en cualquier momento. Actividades anuales, como el aniversario, fiestas patrias y el paseíto de fin de año.",
+   "salario": "CLP 1.800 - 2.100",
+   "publicado": "2026-12-17",
+   "descripcion": "Entre 0 y 3 años de experiencia en desarrollo web. También consideramos recién egresados/as con proyectos propios, portafolio sólido o prácticas profesionales relevantes. Formación en Ingeniería Civil Informática, Ingeniería en Ejecución Informática, Analista Programador o carreras afines. Experiencia en desarrollo Frontend: Manejo de HTML, CSS y JavaScript/TypeScript. Experiencia en desarrollo Backend , creación de APIs y manejo de frameworks de desarrollo web, como Django o NestJS. Conocimientos de lógica de programación, arquitectura y fundamentos de desarrollo web. Manejo de Git para control de versiones. ¡Estamos en búsqueda de un/a Desarrollador/a Web Fullstack Junior para trabajar en Magnet y sumarse al equipo de Innovación y Desarrollo en un proyecto que tenemos con el sector bancario! Buscamos a alguien con ganas de aprender, experimentar y participar en la construcción de soluciones tecnológicas desde cero. Serás parte de un equipo enfocado en desarrollar aplicaciones web que respondan a necesidades del negocio, trabajando tanto en el frontend como en el backend. Tu rol será desarrollar, probar y mantener aplicaciones web de extremo a extremo, integrando APIs y servicios en la nube, y contribuyendo a la mejora continua de los procesos de desarrollo, siempre con foco en entregar soluciones de valor. Si bien esperamos que siempre tengas una opinión sobre cómo debe ser la solución que implementas, siempre podrás apoyarte en nuestro equipo (y particularmente en devs con más experiencia y seniority) para intercambiar ideas, obtener guía en el aprendizaje y apoyo en el diseño de la arquitectura de la solución. Responsabilidades y habilidades Desarrollar, probar y mantener aplicaciones web, tanto en el frontend como en el backend. Construir e integrar APIs y servicios externos. Colaborar con distintas áreas del negocio para comprender sus necesidades y desarrollar soluciones que aporten valor. Participar en la mejora continua de los procesos de desarrollo, con foco en la calidad y el delivery. Contribuir a la construcción de soluciones tecnológicas desde cero. Front-end: Manejo de React (excluyente, no sólo conocimientos al postular). Back-end: Manejo de Python y experiencia desarrollando back-end (excluyente, no sólo conocimientos al postular). Back-end: manejo de Django o Django REST Framework (no sólo conocimientos al postular). Cloud / Infraestructura: Nociones de Google Cloud Platform (GCP) o experiencia realizando despliegues en la nube. Bases de Datos: Manejo de bases de datos SQL (PostgreSQL, MySQL) o NoSQL. Seguro complementario de vida, salud, dental y catastrófico. Descuentos en farmacias y convenios con instituciones. Espacios de capacitación, con acceso a cursos y material. Inducciones para asumir tus responsabilidades. Soporte práctico y teórico, al cual podrás acudir en cualquier momento. Actividades anuales, como el aniversario y el paseíto de fin de año.",
    "tags": [],
    "puntaje": 32,
    "motivos": [
@@ -567,6 +519,46 @@
    "estado": ""
   },
   {
+   "id": "getonboard:tech-lead-desarrollo-de-software-ia-bc-tecnologia-remote",
+   "fuente": "GetOnBoard",
+   "titulo": "Tech Lead – Desarrollo de Software + IA",
+   "empresa": "BC Tecnología",
+   "url": "https://www.getonbrd.com/jobs/tech-lead-desarrollo-de-software-ia-bc-tecnologia-remote",
+   "ubicacion": "Remote (fully_remote)",
+   "salario": "3.000 - 3.600",
+   "publicado": "2026-12-17",
+   "descripcion": "Buscamos un perfil con sólidos fundamentos de desarrollo de software, experiencia liderando equipos y que se mantenga muy hands-on, participando activamente en diseño, desarrollo, mantención y evolución de sistemas productivos. Experiencia esperada: Desarrollo de software Senior y liderazgo técnico. Desarrollo Full Stack. Sistemas productivos, APIs y servicios web. Buenas prácticas, calidad de código y testing. Uso práctico de IA y agentes aplicados al desarrollo de software. Integración con LLMs, Function Calling y workflows agénticos. Stack de referencia: Lenguajes: Java, Kotlin, Python, Groovy, TypeScript, Swift y Go. Frameworks: Spring, Micronaut y Grails. Nota: No será necesario dominar todo el stack. Se valorarán especialmente los buenos fundamentos técnicos y la capacidad de aprender rápidamente nuevas tecnologías. Valoraremos además habilidades de trabajo colaborativo, comunicación clara para alinear decisiones técnicas con el equipo, pensamiento orientado a la calidad (testing y buenas prácticas), y una mentalidad de mejora continua para evolucionar sistemas en producción y resolver incidentes con foco en impacto. Como Tech Lead en BC Tecnología, seremos responsables de liderar técnicamente al equipo y acompañar a otros desarrolladores, manteniendo un rol activo y muy hands-on. Liderar técnicamente al equipo y acompañar a otros desarrolladores. Diseñar, desarrollar y mantener soluciones Front-end y Back-end. Comprender y evolucionar sistemas existentes en producción. Investigar y resolver errores e incidentes productivos. Desarrollar nuevas funcionalidades, refactorizaciones y pruebas. Utilizar agentes de IA para análisis de código, debugging, desarrollo, testing y documentación. Diseñar soluciones basadas en IA o agentes cuando corresponda. MCP · RAG · Embeddings. Sistemas multiagente. Kubernetes. Microservicios. AWS · GCP · OCI. Machine Learning. Alta transaccionalidad. La modalidad híbrida que ofrecemos, ubicada en Las Condes, permite combinar la flexibilidad del trabajo remoto con la colaboración presencial, facilitando un mejor equilibrio y dinamismo laboral. Trabajarás en un entorno que fomenta la inclusión, el respeto y el desarrollo técnico y profesional, participando en proyectos innovadores con clientes de alto nivel y sectores diversos. 100% teletrabajo. 40 horas semanales con horario flexible. Una semana de guardia aproximadamente cada dos meses. Seguro complementario de salud. Beneficio de salud mental. Cultura de innovación y aprendizaje. Si te interesa liderar con foco en calidad, sistemas productivos y el uso práctico de IA, en BC Tecnología queremos conocerte.",
+   "tags": [],
+   "puntaje": 28,
+   "motivos": [
+    "+2 TypeScript",
+    "+3 Fullstack",
+    "+2 Remoto"
+   ],
+   "idioma": "es",
+   "estado": ""
+  },
+  {
+   "id": "getonboard:tech-lead-full-stack-ia-agentica-bc-tecnologia-remote",
+   "fuente": "GetOnBoard",
+   "titulo": "Tech Lead (Full-Stack)+IA Agéntica",
+   "empresa": "BC Tecnología",
+   "url": "https://www.getonbrd.com/jobs/tech-lead-full-stack-ia-agentica-bc-tecnologia-remote",
+   "ubicacion": "Remote (remote_local)",
+   "salario": "3.000 - 3.600",
+   "publicado": "2026-12-17",
+   "descripcion": "Buscamos un perfil con sólidos fundamentos de desarrollo de software , experiencia liderando equipos y capacidad de mantenerse muy hands-on . Esperamos que participe activamente en diseño, desarrollo, mantención y evolución de sistemas productivos. Desarrollo de software Senior y liderazgo técnico . Desarrollo Full Stack . Sistemas productivos , APIs y servicios web. Buenas prácticas , calidad de código y testing. Uso práctico de IA y agentes aplicados al desarrollo de software. Integración con LLMs , Function Calling y workflows agénticos . Stack de referencia : Lenguajes: Java, Kotlin, Python, Groovy, TypeScript, Swift y Go. Frameworks: Spring, Micronaut y Grails. No es necesario dominar todo el stack. Se valoran especialmente los buenos fundamentos técnicos y la capacidad de aprender rápidamente nuevas tecnologías. Rasgos y forma de trabajo : buscamos una persona colaborativa, orientada al cliente, con mentalidad de mejora continua, disciplina técnica y foco en la calidad. Debe saber comunicar decisiones técnicas, coordinar con el equipo y responder con criterio ante incidentes productivos, manteniendo seguridad y trazabilidad en el ciclo de vida del software. En BC Tecnología buscamos un/a Tech Lead para incorporarse a un desafío tecnológico. El/la responsable deberá liderar técnicamente al equipo y acompañar a otros desarrolladores, manteniendo un rol muy hands-on en todas las etapas. Liderar técnicamente al equipo y acompañar a otros desarrolladores. Diseñar, desarrollar y mantener soluciones Front-end y Back-end . Comprender y evolucionar sistemas existentes en producción. Investigar y resolver errores e incidentes productivos. Desarrollar nuevas funcionalidades, refactorizaciones y pruebas. Utilizar agentes de IA para análisis de código, debugging, desarrollo, testing y documentación. Diseñar soluciones basadas en IA o agentes cuando corresponda. Además, deberá contribuir a buenas prácticas, calidad de código y sostenibilidad del producto, cuidando el desempeño y la estabilidad en entornos productivos. MCP · RAG · Embeddings · Sistemas multiagente. Kubernetes · Microservicios. AWS · GCP · OCI. Machine Learning. Alta transaccionalidad. Se considerará como valor agregado contar con experiencia específica en estos ámbitos, especialmente cuando se requiera diseñar y operar soluciones basadas en IA o alta disponibilidad. 100% teletrabajo . Una semana de guardia aproximadamente cada dos meses. Seguro complementario de salud. Cultura de innovación y aprendizaje.",
+   "tags": [],
+   "puntaje": 28,
+   "motivos": [
+    "+2 TypeScript",
+    "+3 Fullstack",
+    "+2 Remoto"
+   ],
+   "idioma": "es",
+   "estado": ""
+  },
+  {
    "id": "getonboard:desarrollador-full-stack-bc-tecnologia-remote-58ae",
    "fuente": "GetOnBoard",
    "titulo": "Desarrollador Full-Stack",
@@ -583,25 +575,6 @@
     "+1 Node",
     "+1 SQL",
     "+2 Remoto"
-   ],
-   "idioma": "es",
-   "estado": ""
-  },
-  {
-   "id": "getonboard:ingeniero-de-software-senior-backend-checkr-santiago",
-   "fuente": "GetOnBoard",
-   "titulo": "Ingeniero de Software Senior // Back-end",
-   "empresa": "Checkr",
-   "url": "https://www.getonbrd.com/jobs/ingeniero-de-software-senior-backend-checkr-santiago",
-   "ubicacion": "Chile (no_remote)",
-   "salario": "CLP 3.200 - 4.300",
-   "publicado": "2026-11-12",
-   "descripcion": "Dominio avanzado de inglés (requisito excluyente). Para postular, por favor adjunta tú CV en inglés. +5 años de experiencia en desarrollo de software backend con un alto dominio de Ruby , Golang ,Python , Java o C# Sólidos conocimientos de los fundamentos de la informática, como bases de datos relacionales y no relacionales, estructuras de datos, algoritmos y API REST. Dominio de React. Experiencia en modelado de dominios, diseño de objetos y arquitectura de sistemas. Experiencia demostrada en la redacción de código claro, probado y conciso. Competencia para establecer expectativas y tomar decisiones informadas a través de estimaciones de proyectos basadas en la información disponible. Capacidad para redactar y revisar propuestas técnicas, proporcionando comentarios constructivos y articulando compensaciones. Fuerte sentido de la responsabilidad en todos los aspectos del ciclo de vida del desarrollo, incluida la respuesta a incidentes y la responsabilidad por la solidez del producto. Deseo de colaborar y compartir conocimientos con los compañeros, tanto dentro del equipo como en toda la organización. Entusiasmo por aprender, mejorar e innovar en un entorno dinámico y colaborativo. Disponibilidad para trabajar en modalidad híbrida en nuestra oficina en Santiago . 3 días en oficina y 2 días trabajamos desde casa. Una mentalidad de jugador a con un fuerte sesgo hacia la acción: elevas el estándar, te mueves con urgencia, te mantienes resiliente ante la ambigüedad y asumes la responsabilidad para lograr resultados significativos Desarrollar nuevas capacidades de la plataforma y ofertas de productos, desde el diseño hasta el lanzamiento. Encontrar el equilibrio entre la rapidez de comercialización y el crecimiento a largo plazo, diseñando con visión de futuro y construyendo para el presente. Colaborar con el departamento de Productos para definir iniciativas del tamaño adecuado y elaborar una hoja de ruta que satisfaga las necesidades empresariales trimestre tras trimestre. Preservar la buena voluntad de los clientes garantizando la disponibilidad del sistema, participando en turnos de guardia, atendiendo las solicitudes de asistencia y tomando medidas preventivas para mejorar la fiabilidad. Ofrecer orientación a los ingenieros junior del equipo y de toda la organización. Desempeñar un papel activo en la mejora continua de la organización de ingeniería mediante debates durante el almuerzo, presentaciones del equipo y revisiones con la alta dirección. Un entorno de colaboración y rápido movimiento Formar parte de una empresa internacional con sede en Estados Unidos Asignación de reembolso por aprendizaje y desarrollo - $3.000 USD al año Remuneración competitiva y oportunidades de promoción profesional y personal Cobertura médica, dental y oftalmológica del 100% para empleados y dependientes Vacaciones adicionales de 5 días y flexibilidad para tomarse tiempo libre En Checkr, creemos que un entorno de trabajo híbrido fortalece la colaboración, impulsa la innovación y fomenta la conexión. Nuestras sedes principales son Denver, CO, San Francisco, CA, y Santiago, Chile. Igualdad de oportunidades laborales en Checkr Checkr se compromete a contratar a personas cualificadas y con talento de diversos orígenes para todos sus puestos tecnológicos, no tecnológicos y de liderazgo. Checkr cree que la reunión y celebración de orígenes, cualidades y culturas únicas enriquece el lugar de trabajo.",
-   "tags": [],
-   "puntaje": 28,
-   "motivos": [
-    "+3 React",
-    "+4 .NET / C#"
    ],
    "idioma": "es",
    "estado": ""
@@ -626,6 +599,28 @@
     "-2 Híbrido"
    ],
    "idioma": "es",
+   "estado": ""
+  },
+  {
+   "id": "remoteok:1139081",
+   "fuente": "RemoteOK",
+   "titulo": "Senior Frontend Engineer (React",
+   "empresa": "FinStrat Management",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-frontend-engineer-react-finstrat-management-1139081",
+   "ubicacion": "Latin America",
+   "salario": "",
+   "publicado": "2026-12-17",
+   "descripcion": "About FinStrat Management FinStrat Management provides outsourced accounting, finance, and strategic advisory services to startups, venture-backed companies, and investment funds. We are developing FinStrat OS , our proprietary accounting and financial agentic platform designed to provide clients with real-time visibility into their accounting operations, financial performance, and business insights. The Role We are seeking a highly experienced Senior Frontend Engineer with strong React expertise, UI/UX design skills, and experience leveraging AI to build enterprise frontend solutions. The ideal candidate combines strong technical expertise with exceptional design sensibility and has hands-on experience creating dashboard- and chart-heavy user interfaces. You will take ownership of transforming complex financial data and accounting workflows into intuitive, scalable, and visually compelling user experiences. Responsibilities Design, develop, and maintain scalable frontend applications using React and TypeScript. Create intuitive and visually compelling UI/UX for enterprise accounting and financial applications. Build interactive dashboards, chart-heavy interfaces, and financial data visualizations. Leverage AI-powered tools to accelerate design, development, prototyping, and product delivery. Translate complex business requirements into intuitive and functional user experiences. Develop reusable UI components and maintain scalable design systems. Collaborate with backend engineers, data engineers, and finance professionals to integrate financial data and APIs. Optimize frontend performance, accessibility, responsiveness, and usability. Take ownership of frontend development from initial design through production deployment. Job Requirements Technical Qualifications 8+ years of professional experience in frontend engineering or UI/UX-focused software development. Strong hands-on expertise in React, TypeScript, JavaScript, HTML, and CSS. Strong UI/UX design skills with proficiency in Figma or similar design tools. Proven experience building enterprise-grade, dashboard- and chart-heavy applications. Experience with data visualization libraries such as Recharts, D3.js, Chart.js, Highcharts, or similar technologies. Demonstrated experience leveraging AI-assisted tools to build enterprise frontend solutions. Experience with API integration, frontend architecture, state management, and reusable design systems. Strong portfolio demonstrating UI/UX design and frontend development capabilities. Preferred Qualifications Experience developing accounting software, FinTech, ERP, or enterprise SaaS applications. Familiarity with financial reporting, accounting workflows, and financial analytics. Experience with Next.js, Tailwind CSS, and AWS. Experience building interfaces for AI-powered applications and Agentic AI solutions. Experience working in startups or fast-paced product development environments. Soft Skills Strong sense of ownership and accountability. Exceptional attention to detail and visual design sensibility. Excellent analytical, creative, and problem-solving skills. Strong communication and collaboration skills. Self-starter with the ability to work independently. Adaptable to emerging technologies and evolving business requirements. What We Offer Fully remote working environment. Competitive compensation. Opportunity to shape an innovative proprietary accounting platform. Exposure to AI-driven financial technology. Professional growth and continuous learning opportunities. Please mention the word **AMUSING** and tag RMy40Mi4xNTcuMTE5 when applying to show you read the job post completely (#RMy40Mi4xNTcuMTE5). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "tags": [
+    "programming"
+   ],
+   "puntaje": 28,
+   "motivos": [
+    "+3 React",
+    "+2 TypeScript",
+    "+2 Región accesible"
+   ],
+   "idioma": "en",
    "estado": ""
   },
   {
@@ -887,7 +882,7 @@
    "url": "https://www.getonbrd.com/jobs/semi-senior-developer-backend-golang-bilingue-23people-remote",
    "ubicacion": "Remote (remote_local)",
    "salario": "2.300 - 2.500",
-   "publicado": "2026-12-17",
+   "publicado": "2026-12-18",
    "descripcion": "Al menos 1 año de experiencia desarrollando con Golang en ambientes productivos. Más de 2 años de experiencia construyendo APIs RESTful y/o gRPC, idealmente en arquitecturas de microservicios. Más de 1 año de experiencia trabajando con AWS, utilizando al menos uno o dos de los siguientes servicios: IAM, Lambda, EKS, Neptune, DynamoDB o RDS. Experiencia trabajando con Docker. Formación en Ingeniería en Informática o carrera afín. Nivel de inglés B2, para colaborar con equipos internacionales. Trabajarás como desarrollador backend en la implementación de modelos de detección de fraude en tiempo real, utilizando principalmente Golang para construir soluciones de alto rendimiento y baja latencia en entornos AWS. Te integrarás a una nueva iniciativa de Equifax LATAM, colaborando con un equipo internacional de Estados Unidos y contando con el acompañamiento técnico de profesionales senior. Participarás en un entorno dinámico y ágil, donde los modelos de detección de fraude evolucionan constantemente. Por eso, será importante tu capacidad de adaptación, autonomía y rapidez para resolver problemas. Buscamos una persona proactiva, colaborativa y con orientación al negocio, que disfrute trabajar en equipo, aportar soluciones y tenga interés en seguir desarrollándose profesionalmente. Desarrollo con Python. Manejo de bases de datos relacionales, grafos o NoSQL. Infraestructura como código y despliegues con Terraform y/o Helm. Métricas, monitoreo y herramientas de visualización, como DataDog. Desarrollo de pipelines de datos y procesos ETL. Despliegue de modelos de Machine Learning utilizando frameworks como Spark MLlib, TensorFlow o Scikit-learn. Certificaciones de AWS. Seguro complementario : Seguro de salud, vida y dental, para que estés protegido. Curso de inglés : En nuestro programa de formación en el idioma, ofrecemos dos modalidades para adaptarnos a tus necesidades y objetivos, con profesores nativos. Reembolso de certificaciones internacionales : Apoyamos el crecimiento profesional, por lo que te reembolsamos el costo de un examen de certificación internacional que quieras realizar. Bono de vacaciones : Recibe una compensación económica por cada semana de vacaciones que tomes. Aguinaldos en fiestas patrias y Navidad : Un bono en septiembre y en diciembre, para que la pases bien con tu familia. Día libre de cumpleaños : Puedes tomarlo el día previo, el mismo día, o el posterior a tu cumpleaños. Mejora tu espacio de trabajo: Te reembolsamos parte del costo de equipar tu home office para que trabajes cómodo y a gusto. Betterfly: App de bienestar que premia tus hábitos saludables con telemedicina, psicología y nutrición, sin costo.",
    "tags": [],
    "puntaje": 20,
@@ -939,25 +934,6 @@
     "+1 SQL",
     "+1 Contenedores",
     "-2 Híbrido"
-   ],
-   "idioma": "es",
-   "estado": ""
-  },
-  {
-   "id": "getonboard:ingeniero-a-de-desarrollo-de-software-net-ps-grupo-hunting-santiago-4a66",
-   "fuente": "GetOnBoard",
-   "titulo": "Ingeniero/a de Desarrollo de Software .NET",
-   "empresa": "PS GRUPO HUNTING",
-   "url": "https://www.getonbrd.com/jobs/ingeniero-a-de-desarrollo-de-software-net-ps-grupo-hunting-santiago-4a66",
-   "ubicacion": "Chile (no_remote)",
-   "salario": "CLP 200 - 200",
-   "publicado": "2026-12-14",
-   "descripcion": "Título profesional universitario en Ingeniería Informática, Ingeniería en Computación o carrera afín. Para esta posición se requiere formación universitaria; no se consideran títulos de nivel técnico. En caso de títulos extranjeros, contar con apostilla y validación institucional. Al menos 5 años de experiencia en desarrollo de software. Experiencia comprobable con C#, .NET Framework 4.8, .NET Core 3.1 y .NET 5 o superior. Conocimientos de JavaScript, HTML y CSS. Dominio de SQL Server y modelamiento de bases de datos. Experiencia en integraciones mediante servicios SOAP y REST. Disponibilidad para asistir presencialmente tres días a la semana a Providencia. Capacidad de análisis, autonomía, comunicación efectiva y trabajo en equipo, con orientación al cliente y al cumplimiento de plazos. Diseñar, desarrollar y mantener aplicaciones en C# y tecnologías .NET. Implementar funcionalidades y optimizar soluciones existentes. Desarrollar integraciones entre aplicaciones mediante servicios SOAP y REST. Elaborar consultas y trabajar en el modelamiento de bases de datos SQL Server. Analizar y resolver incidencias, adaptando las soluciones a los requerimientos del negocio. Colaborar en la planificación y estimación de desarrollos, comunicando oportunamente posibles desviaciones. Participar en reuniones de coordinación y seguimiento del equipo. Experiencia en servicios tecnológicos o consultoría, participando en distintos proyectos y con diversos clientes. Patrones de diseño, buenas prácticas de desarrollo, revisiones de código y pruebas unitarias. Metodologías ágiles, idealmente Scrum. Plataformas BPM o ECM. Desarrollo móvil con Xamarin o tecnologías similares. Renta líquida referencial: entre $1.800.000 y $2.000.000 mensuales. Contrato: preferentemente indefinido, con posibilidad de evaluar un contrato inicial a plazo fijo de 3 o 6 meses. Modalidad: híbrida Ubicación: Providencia, en un sector cercano al metro.",
-   "tags": [],
-   "puntaje": 20,
-   "motivos": [
-    "+4 .NET / C#",
-    "+1 SQL"
    ],
    "idioma": "es",
    "estado": ""
@@ -1173,6 +1149,28 @@
    "estado": ""
   },
   {
+   "id": "getonboard:senior-back-end-engineer-checkr-santiago",
+   "fuente": "GetOnBoard",
+   "titulo": "Ingeniero de Software Senior // Back-end",
+   "empresa": "Checkr",
+   "url": "https://www.getonbrd.com/jobs/senior-back-end-engineer-checkr-santiago",
+   "ubicacion": "Chile (hybrid)",
+   "salario": "CLP 3.500 - 4.400",
+   "publicado": "2026-12-02",
+   "descripcion": "Experiencia backend de al menos 5 o más años desarrollando . Ruby es el lenguaje preferido pero también consideramos Python, Java Go o JavaScript/TypeScript. Fundamentos de Computer Science: bases de datos, estructuras de datos y diseño de APIs REST. Modelado y arquitectura: domain modeling, diseño de objetos y arquitectura de sistemas. Es un nivel P3 que redacta y revisa ADRs/RFCs. Calidad de código: escribe código claro, probado y conciso, con foco en mantenibilidad. React: conocimiento o dominio de React para trabajar también en la capa de interfaz. Planificación y propuestas técnicas: estima trabajo, define expectativas de proyecto y presenta propuestas técnicas con sus trade-offs. Idealmente eperiencia previa en colaboración y mentoría Inglés avanzado: figura como no negociable. Modalidad híbrida en Santiago: 12 días al mes de forma presencial. Mentalidad AI-First: Adoptar una cultura de ingeniería donde las herramientas de IA no son un beneficio adicional, sino una práctica estándar. Trabajar en la vanguardia del desarrollo moderno aprovechando las últimas herramientas, modelos y asistentes con soporte de IA, junto con hardware de última generación para amplificar tu impacto. Velar por desarrollo de producto de funcionalidades full-stack desde el diseño, la implementación hasta el lanzamiento Colaborar con producto, diseño y otros interesados no técnicos en el diseño de nuevas funcionalidades Trabajar junto a otros ingenieros dentro del equipo y en toda la organización de Growth en la arquitectura e implementación de nuevas funcionalidades Diseñar, desarrollar, probar, desplegar, mantener y mejorar nuestros productos Entregar código eficiente, confiable, escalable y seguro Monitorear, investigar, clasificar y resolver problemas en producción a medida que surjan en los servicios del equipo Favor de considerar adjuntar tu cv en Ingles al momento de postular Un entorno de colaboración y rápido movimiento Formar parte de una empresa internacional con sede en Estados Unidos Asignación de reembolso por aprendizaje y desarrollo $3.000 USD Remuneración competitiva y oportunidades de promoción profesional y personal Paquete de stock options Vacaciones adicionales de 5 días y flexibilidad para tomarse tiempo libre En Checkr, creemos que un entorno de trabajo híbrido fortalece la colaboración, impulsa la innovación y fomenta la conexión. Nuestras sedes principales son Denver, CO, San Francisco, CA, y Santiago, Chile. Igualdad de oportunidades laborales en Checkr Checkr se compromete a contratar a personas cualificadas y con talento de diversos orígenes para todos sus puestos tecnológicos, no tecnológicos y de liderazgo. Checkr cree que la reunión y celebración de orígenes, cualidades y culturas únicas enriquece el lugar de trabajo.",
+   "tags": [],
+   "puntaje": 12,
+   "motivos": [
+    "+3 React",
+    "+2 TypeScript",
+    "+3 Fullstack",
+    "-3 Presencial",
+    "-2 Híbrido"
+   ],
+   "idioma": "es",
+   "estado": ""
+  },
+  {
    "id": "getonboard:frontend-engineer-react-typescript-checkr-santiago",
    "fuente": "GetOnBoard",
    "titulo": "Front-end Engineer (React + TypeScript)",
@@ -1230,6 +1228,24 @@
     "+2 Remoto"
    ],
    "idioma": "es",
+   "estado": ""
+  },
+  {
+   "id": "getonboard:founding-engineer-niuro-london",
+   "fuente": "GetOnBoard",
+   "titulo": "Founding Engineer",
+   "empresa": "Niuro",
+   "url": "https://www.getonbrd.com/jobs/founding-engineer-niuro-london",
+   "ubicacion": "United Kingdom (no_remote)",
+   "salario": "",
+   "publicado": "2026-12-17",
+   "descripcion": "Senior-level engineer with 3+ years of professional experience, including experience as an early engineer or founder shipping products Proven track record of shipping polished consumer products end to end Strong full-stack engineering skills across frontend and backend development Visible product taste with attention to UX detail and polish Hands-on experience building on LLMs in a product used daily by real users Based in San Francisco, New York, or London, or willing to relocate to one of these cities Hands-on experience with Full-stack Development, Frontend Development, LLM Applications, Web Applications, Messaging Platforms, Payments and Billing Integration, Subscription Systems. Skills Full-stack Development Frontend Development Backend Development LLM Applications Web Applications Messaging Platforms Payments and Billing Integration Subscription Systems Own user-facing features from idea through production, release, and iteration across messaging and the web Design approvals, receipts, confirmations, and error recovery flows for tasks that go wrong Build onboarding, subscription, and billing flows as the product moves from waitlist to paid Partner with agent and infrastructure engineers to turn new AI capabilities into shipped product experiences Review live conversations and user feedback, and translate findings into weekly product changes Set and maintain a high bar for polish, reliability, and product quality across the stack Conversational AI Product Analytics User Onboarding Flows Agent Frameworks We provide the opportunity to participate in impactful and technically rigorous industrial data projects that drive innovation and professional growth. Our work environment emphasizes technical excellence, collaboration, and continuous innovation. Niuro supports a 100% remote work model, allowing flexibility in work location globally. We invest in career development through ongoing training programs and leadership opportunities, ensuring continuous growth and success. Upon successful completion of the initial contract, there is potential for long-term collaboration and stable, full-time employment, reflecting our long-term commitment to our team members. Joining Niuro means becoming part of a global community dedicated to technological excellence and benefiting from a strong administrative support infrastructure that enables you to focus on impactful work without distraction.",
+   "tags": [],
+   "puntaje": 12,
+   "motivos": [
+    "+3 Fullstack"
+   ],
+   "idioma": "en",
    "estado": ""
   },
   {
@@ -1304,63 +1320,22 @@
    "estado": ""
   },
   {
-   "id": "getonboard:senior-software-engineer-solution-architect-arqon-remote",
+   "id": "getonboard:desarrollador-senior-node-js-bc-tecnologia-santiago",
    "fuente": "GetOnBoard",
-   "titulo": "Senior Software Engineer / Solution Architect",
-   "empresa": "ARQON",
-   "url": "https://www.getonbrd.com/jobs/senior-software-engineer-solution-architect-arqon-remote",
-   "ubicacion": "Remote (fully_remote)",
-   "salario": "",
-   "publicado": "2026-12-10",
-   "descripcion": "Minimum 10 years of professional software engineering experience. English proficiency at CEFR C1 or higher, with excellent verbal and written communication skills. Advanced system design and software architecture capabilities. Excellent hands-on coding and live problem-solving skills. Broad technical expertise across frontend, backend, AI, cloud infrastructure, DevOps, and distributed systems. Ability to communicate complex technical concepts clearly and confidently. Strong technical judgment, independent thinking, and a genuine ownership mindset. Candidates must be comfortable participating in live system design, live coding, and technical discussions conducted entirely in English. Candidates with fewer than 10 years of professional software engineering experience or English proficiency below CEFR C1 will not be considered. These requirements are strictly non-negotiable. We are looking for a hands-on Technical Lead / Solutions Architect who can take ownership of complex engineering initiatives from concept to production. Translate business requirements into practical technical solutions. Design scalable, secure, and maintainable system architectures. Lead technical discussions and architectural decision-making. Communicate directly with clients and stakeholders. Contribute to hands-on development, code reviews, and complex problem-solving. Evaluate and integrate AI technologies, cloud infrastructure, and modern engineering practices. Take responsibility for technical quality, delivery, and engineering outcomes. Previous experience as a Technical Lead, Solutions Architect, Principal Engineer, or hands-on CTO. Experience working directly with international clients and business stakeholders. Experience designing and delivering complex, production-grade systems from scratch. Practical experience with LLMs, AI agents, RAG, and AI-driven automation. Strong knowledge of AWS, Azure, or GCP, Kubernetes, Terraform, and infrastructure automation. Experience working in small, globally distributed engineering teams. Open-source contributions or a demonstrated passion for continuous technical learning. Fully remote work within a small, global engineering team. High autonomy and meaningful ownership of technical decisions. A flat organizational structure that values expertise and contribution over titles. Opportunities to work on technically challenging projects across multiple industries. Direct involvement in system architecture, technology selection, and engineering strategy. A collaborative environment built on mutual trust, professional respect, and accountability. Opportunities to explore emerging technologies and grow professionally.",
-   "tags": [],
-   "puntaje": 8,
-   "motivos": [
-    "+2 Remoto"
-   ],
-   "idioma": "en",
-   "estado": ""
-  },
-  {
-   "id": "getonboard:senior-software-engineer-backend-tech-lead-capital-express-santiago",
-   "fuente": "GetOnBoard",
-   "titulo": "Senior Software Engineer Back-end / Tech Lead",
-   "empresa": "Capital Express",
-   "url": "https://www.getonbrd.com/jobs/senior-software-engineer-backend-tech-lead-capital-express-santiago",
+   "titulo": "Desarrollador Senior Node.js",
+   "empresa": "BC Tecnología",
+   "url": "https://www.getonbrd.com/jobs/desarrollador-senior-node-js-bc-tecnologia-santiago",
    "ubicacion": "Chile (no_remote)",
-   "salario": "CLP 2.400 - 3.500",
-   "publicado": "2026-11-12",
-   "descripcion": "Experiencia senior construyendo y operando sistemas backend en producción. Dominio de Go y/o Node.js , con disposición para trabajar con ambos lenguajes. Capacidad para diseñar servicios, APIs y sistemas integrados mediante eventos o colas. Experiencia sólida con bases de datos relacionales y documentales. Criterio de seguridad: autenticación, autorización, OAuth2/OIDC, JWT y buenas prácticas de OWASP. Experiencia con testing automatizado, CI/CD, contenedores y observabilidad. Experiencia comprobable en liderazgo técnico: mentoría, code review y diseño de arquitectura. Habilidad para colaborar eficazmente tanto con perfiles técnicos como de negocio. Experiencia en el uso de herramientas de IA para el desarrollo, con criterio para delegar tareas y verificar resultados. Diseñar, desarrollar y mantener servicios backend en Go y Node.js . Crear APIs REST y contratos entre servicios documentados con OpenAPI. Modelar datos en PostgreSQL y MongoDB, optimizando el rendimiento y gestionando migraciones. Definir, junto al CTO, la arquitectura y las decisiones de stack tecnológico. Establecer estándares de código, testing, seguridad y documentación. Participar en code reviews, resolver bloqueos técnicos y mentorizar al equipo. Colaborar con el Product Owner en el refinamiento, diseño y estimación de soluciones. Documentar decisiones técnicas, gestionar la deuda técnica y asegurar la operatividad en producción. Liderar el uso responsable de asistentes y agentes de IA, supervisando resultados y promoviendo buenas prácticas. Es deseable contar con conocimientos en AWS y experiencia previa en productos financieros o entornos regulados. Tarde Libre por tu cumpleaños Seguro complementario 3 días de vacaciones adicionales Fruta de la temporada Entre otros..",
+   "salario": "",
+   "publicado": "2026-12-17",
+   "descripcion": "Buscamos un/a Desarrollador Senior Node.js con experiencia en liderazgo técnico, capaz de asegurar soluciones robustas y mantenibles e integrar IA de forma aplicada al desarrollo. Formación en Ingeniería Informática, Computación o carrera afín. Al menos 7 años de experiencia en desarrollo de software. Experiencia en liderazgo técnico de equipos de desarrollo. Dominio avanzado de Node.js. Experiencia en arquitectura hexagonal, principios SOLID y patrones de diseño. Experiencia en microservicios, arquitectura orientada a eventos y brokers de mensajería. Experiencia en AWS y/o Azure. Al menos 1 año de experiencia práctica en desarrollo asistido por IA. Experiencia con Claude Code, Codex u OpenCode. Conocimientos en agentes de IA, Skills, MCP, Context Engineering, Prompting y Evals. Manejo de GitHub, GitHub Actions y CI/CD. Conocimientos en OWASP, SonarQube, Snyk y desarrollo seguro. Conocimientos en HTML, JavaScript y Tailwind CSS. Valoraremos además el trabajo colaborativo, la orientación a la calidad, el pensamiento estructurado para definir arquitectura y la capacidad de comunicar decisiones técnicas al equipo y stakeholders. Trabajaremos en el diseño, desarrollo e implementación de soluciones de software escalables, seguras y de alto rendimiento, incorporando herramientas de Inteligencia Artificial al ciclo de desarrollo. Desarrollar soluciones de software aplicando arquitectura hexagonal, principios SOLID y patrones de diseño. Implementar microservicios y soluciones orientadas a eventos (EDA). Construir y desplegar servicios en AWS y/o Azure. Incorporar agentes de IA y herramientas de desarrollo agéntico. Participar en revisiones de código, asegurando calidad, seguridad y buenas prácticas. Orientar técnicamente al equipo de desarrollo y apoyar las definiciones de arquitectura. Contribuir a la mejora continua y reducción de deuda técnica. Inglés técnico. Certificaciones en arquitectura de software, Cloud, DevSecOps o IA aplicada. Conocimientos en ISO 27001. En BC Tecnología promovemos un ambiente de trabajo colaborativo que valora el compromiso y el aprendizaje constante. Nuestra cultura se orienta al crecimiento profesional a través de la integración y el intercambio de conocimientos entre equipos. La modalidad híbrida que ofrecemos, ubicada en Las Condes, permite combinar la flexibilidad del trabajo remoto con la colaboración presencial, facilitando un mejor equilibrio y dinamismo laboral. Participarás en proyectos innovadores con clientes de alto nivel y sectores diversos, en un entorno que fomenta la inclusión, el respeto y el desarrollo técnico y profesional.",
    "tags": [],
    "puntaje": 8,
    "motivos": [
     "+1 Node",
-    "+1 SQL"
+    "+1 Azure"
    ],
    "idioma": "es",
-   "estado": ""
-  },
-  {
-   "id": "remoteok:1138880",
-   "fuente": "RemoteOK",
-   "titulo": "Senior Software Engineer (Backend, C#/.NET)",
-   "empresa": "Climavision",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-backend-c-net-climavision-1138880",
-   "ubicacion": "US Only",
-   "salario": "USD 115.000 - 160.000/año",
-   "publicado": "2026-12-11",
-   "descripcion": "Senior Software Engineer (Backend, C#/.NET) Remote | United States About Climavision At Climavision, weâre rebuilding climate technology from the ground up and changing the way we see weather. We merge the power of a proprietary, high-resolution weather radar network with advanced weather prediction modeling and decades of industry expertise to reduce existing coverage gaps and drastically improve forecasting ability. Our revolutionary new approach to climate technology weather solutions is poised to help reduce the economic risks of climate change on companies, governments, and societies alike. We are backed by The Rise Fund, the worldâs largest global impact platform committed to achieving measurable, positive social and environmental outcomes alongside competitive financial returns. Climavision is headquartered in Louisville, KY, with research and development operations in Raleigh, NC. The Work We are hiring a Senior Software Engineer to own the backend of our customer-facing weather data APIs. Our APIs reach customers through Azure API Management, and you will build both the services behind the gateway and the gateway layer itself: authentication, routing, rate limiting, versioning, and the experience developers have when they integrate with us. As more customers build on our data, youâll lead major features, improve the platformâs scale and reliability, and raise the bar on the team through mentorship and strong engineering practices. This role suits an experienced backend engineer who wants more ownership and room to grow as a technical leader with us. Responsibilities Design, build, and operate backend services and APIs in C#/.NET, from concept to production. Own how our APIs are published through Azure API Management: authentication and authorization policies, products and subscriptions, versioning, rate limiting, and API documentation. Manage gateway configuration as code, and keep development and production consistent through automated deployments. Lead major features and architectural improvements to the API platform, focusing on performance, reliability, and backward compatibility for customers. Build logging, metrics, and alerting into the services you own, and help resolve production issues. Serve as the teamâs subject matter expert on API design and the gateway, and help shape where the API platform goes next. Mentor junior and mid-level engineers, and lead code reviews and engineering best practices. Collaborate with product, QA, and other cross-functional teams to align software solutions with the companyâs objectives. Work with Climavision meteorologists and scientists to confirm weather data is accurate in the features you deliver. Qualifications Bachelorâs degree in Computer Science, Software Engineering, or a related field, or equivalent experience. 7+ years of software development experience, focused on backend services and APIs. Strong proficiency with C#/.NET (ASP.NET Core) and Docker. Hands-on experience with an API gateway or API management platform, such as Azure API Management, Kong, Apigee, or AWS API Gateway. Solid grasp of API design (REST, OpenAPI, versioning, pagination) and API security (OAuth 2.0 / OpenID Connect, JWT, API keys). Strong understanding of software architecture and design patterns. Experience with Git and GitHub, and with CI/CD pipelines. Experience with cloud computing platforms like AWS, Google Cloud, or Azure, with a very strong preference for Azure. Proven track record of leading complex projects and delivering high-quality software from concept to production. Experience mentoring other engineers. Strong problem-solving skills and the ability to think critically. Excellent communication skills, with the ability to wear many hats. Preferred Azure API Management specifically, including writing APIM policies. Infrastructure as code for Azure (Bicep or Terraform). Azure AD B2C or Microsoft Entra External ID. Experience building and architecting distributed systems.",
-   "tags": [
-    "programming"
-   ],
-   "puntaje": 8,
-   "motivos": [
-    "+4 .NET / C#",
-    "+1 Azure",
-    "+2 Remoto",
-    "-5 Solo EE.UU."
-   ],
-   "idioma": "en",
    "estado": ""
   },
   {
@@ -1390,7 +1365,7 @@
    "ubicacion": "Remoto",
    "salario": "USD 90.000 - 140.000/año",
    "publicado": "2026-12-14",
-   "descripcion": "About Kagi Kagi is your companion for a better web. We're building a friendly internet where you can explore, learn, and interact with confidence - free from ads, tracking, and distractions. Kagi builds advanced, user-centric technology to empower you, not replace you. Our products include Kagi Search, Kagi Assistant, Kagi Mail, Kagi News, Kagi Summarizer, and Kagi Translate. Every product reflects our commitment to a surveillance-free internet, designed around the user. About the Platform Services Team The Platform team is responsible for the foundational services that every Kagi product depends on, including identity, auth, billing, AI . We're building the internal substrate so the rest of Kagi can ship faster and with more confidence. The team is small and moves deliberately. We value correctness, good API contracts, and systems that hold up under pressure. The Role / What You'll Do This is a role for someone who thinks carefully about API contracts and service boundaries, can work with internal stakeholders to anticipate shared needs, and can execute independently through ambiguity. You will: Build and maintain identity services: OIDC, user migration pipelines, SSO, MFA enforcement Build and maintain billing services that support web and native applications correctly and at scale Build compliance and trust tooling: harm reporting, regulatory tooling required to operate in the EU, UK, Australia, and other markets Define internal platform APIs and service contracts that product teams can build reliably on top of Contribute to developer tooling and open source scaffolding to improve engineering velocity across the organization Build tooling that allow the business to understand user needs across the organization while respecting their privacy Must-Haves 5+ years of backend or platform engineering experience in production environments Experience designing and operating distributed services with well-defined boundaries - you know how to split a monolith safely High-level and forward thinking operating mode - you build systems that scale over time, as well as with load Strong understanding of auth and identity systems: OIDC, OAuth 2.0, SSO, token validation, and the failure modes that come with them Comfort with data migration at scale: you've moved users or records between systems without losing data or trust The discipline to write internal services that others can depend on - good API design, useful error messages, clear documentation Please mention the word **RIGHTLY** and tag RMTcyLjIxMC4xNTEuODc= when applying to show you read the job post completely (#RMTcyLjIxMC4xNTEuODc=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "descripcion": "About Kagi Kagi is your companion for a better web. We're building a friendly internet where you can explore, learn, and interact with confidence - free from ads, tracking, and distractions. Kagi builds advanced, user-centric technology to empower you, not replace you. Our products include Kagi Search, Kagi Assistant, Kagi Mail, Kagi News, Kagi Summarizer, and Kagi Translate. Every product reflects our commitment to a surveillance-free internet, designed around the user. About the Platform Services Team The Platform team is responsible for the foundational services that every Kagi product depends on, including identity, auth, billing, AI . We're building the internal substrate so the rest of Kagi can ship faster and with more confidence. The team is small and moves deliberately. We value correctness, good API contracts, and systems that hold up under pressure. The Role / What You'll Do This is a role for someone who thinks carefully about API contracts and service boundaries, can work with internal stakeholders to anticipate shared needs, and can execute independently through ambiguity. You will: Build and maintain identity services: OIDC, user migration pipelines, SSO, MFA enforcement Build and maintain billing services that support web and native applications correctly and at scale Build compliance and trust tooling: harm reporting, regulatory tooling required to operate in the EU, UK, Australia, and other markets Define internal platform APIs and service contracts that product teams can build reliably on top of Contribute to developer tooling and open source scaffolding to improve engineering velocity across the organization Build tooling that allow the business to understand user needs across the organization while respecting their privacy Must-Haves 5+ years of backend or platform engineering experience in production environments Experience designing and operating distributed services with well-defined boundaries - you know how to split a monolith safely High-level and forward thinking operating mode - you build systems that scale over time, as well as with load Strong understanding of auth and identity systems: OIDC, OAuth 2.0, SSO, token validation, and the failure modes that come with them Comfort with data migration at scale: you've moved users or records between systems without losing data or trust The discipline to write internal services that others can depend on - good API design, useful error messages, clear documentation Please mention the word **RIGHTLY** and tag RMy40Mi4xNTcuMTE5 when applying to show you read the job post completely (#RMy40Mi4xNTcuMTE5). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
    "tags": [
     "dev",
     "engineer",
