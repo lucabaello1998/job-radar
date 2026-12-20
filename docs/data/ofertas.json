@@ -1,7 +1,44 @@
 {
- "corrida": "2026-12-19T15:43:44Z",
- "total": 70,
+ "corrida": "2026-12-20T15:59:14Z",
+ "total": 71,
  "ofertas": [
+  {
+   "id": "remotive:2091138",
+   "fuente": "Remotive",
+   "titulo": "Senior React Full-stack Developer",
+   "empresa": "Lemon.io",
+   "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138",
+   "ubicacion": "USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East)",
+   "salario": "",
+   "publicado": "2026-12-18",
+   "descripcion": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. What you get Competitive rate, based on your seniority and skills We find the projects. No client hunting or rate negotiations. We match you manually based on your skills and preferences. Flexible schedule. Work async or with a small overlap with the team’s hours. No micromanagement, no screen trackers Direct work with clients, most of them with technical backgrounds Ongoing support from your application through every project, plus a community of engineers from 75+ countries Who we’re looking for Senior Node & React Developers with: 5+ years of software development experience Relevant commercial experience, meeting one of these combinations: React.js: 3+ years, Node.js: 5+ years React.js: 5+ years, Node.js: 3+ years 2+ years of commercial experience with Next.js Expertise in TypeScript, AWS and AI-assisted coding is a must. Other requirements: You own problems end-to-end: you identify the issue, design and build the solution, and ship it to production. You can demonstrate business impact with concrete results (e.g., faster processing, lower costs, more users, fewer incidents). You have advanced English: you discuss business topics, explain your decisions, raise issues early, and present yourself and your results confidently on client calls. You work remotely on a full-time basis and deliver independently, without close supervision. You ramp up quickly and start shipping within your first few weeks. NOT YOUR TECH STACK? We’re placing senior tech professionals with 4+ years of commercial experience in the following roles: AI Automation Architect, AI Engineer, Animator, Architect (Golang), Architect (Python), BAS Integration Engineer, Back-end: Golang Developer, Back-end: Magento 2 / Adobe Commerce Developer, Back-end: Node & TypeScript Developer, Back-end: Python & LLM Developer, Back-end: Python & Node Developer, Back-end: Rust Developer, Back-end: TypeScript Developer, Blockchain: Solana Developer, Blockchain: Solidity Developer, C++ Developer, Data Annotator, Data Architect, Data Engineer, DevOps, Electron Developer, Embedded Software Engineer, Front-end: Vue & Nuxt Developer, Full-Stack: Angular & .NET Developer, Full-Stack: Angular & Node Developer, Full-Stack: Java & React Developer, Full-Stack: PHP & Angular Developer, Full-Stack: Python & React Developer, Full-Stack: Python & Vue Developer, Full-Stack: React & .NET Developer, Full-Stack: React & Golang Developer, Full-Stack: React & Ruby Developer, Full-Stack: Svelte Developer, Full-Stack: Vue & .NET Developer, Full-Stack/Mobile: React Native & Node Developer, Full-Stack/Mobile: React Native & Python Developer, Full-Stack/Mobile: React Native & Ruby Developer, Infrastructure Security Engineer, Machine Learning Engineer, Manual QA, Mobile: Android & iOS Developer, MLOps, Network Operations Engineer, Observability Engineer, Platform Engineer, Product Manager, Project Manager, Scala Developer, Senior Product Director, Shopify Developer, Site Reliability Engineer, Software Engineer for AI Data Center Infrastructure, Software Engineer for Infra Agent Systems, Solutions Architect, Storage Engineer, Storage Infrastructure Engineer – Ceph Platform, UI/UX Designer, Unreal Engine Engineer, Web & Blockchain Developer, and WordPress Developer. Reach out! We do not provide visa assistance, and our cooperation model does not include the benefits typically offered with direct hire. We work with developers based in 75+ eligible countries across Europe, Latin America and the Caribbean, the U.S. and Canada, selected countries in Asia and the Middle East (Japan, Singapore, South Korea, the Philippines, Indonesia, Malaysia, Vietnam, Thailand, Saudi Arabia, the UAE, and Israel), Oceania (Australia, New Zealand, and Papua New Guinea), and Africa (Morocco and S",
+   "tags": [
+    ".Net",
+    "android",
+    "AWS",
+    "C++",
+    "fullstack",
+    "golang",
+    "ios",
+    "java",
+    "magento",
+    "node.js",
+    "php",
+    "python"
+   ],
+   "puntaje": 72,
+   "motivos": [
+    "+3 Next.js",
+    "+3 React",
+    "+2 TypeScript",
+    "+4 .NET / C#",
+    "+3 Fullstack",
+    "+1 Node",
+    "+2 Región accesible"
+   ],
+   "idioma": "en",
+   "estado": ""
+  },
   {
    "id": "getonboard:desarrollador-a-full-stack-next-js-node-js-ia-agentica-witi-remote",
    "fuente": "GetOnBoard",
@@ -69,29 +106,6 @@
     "+2 Remoto"
    ],
    "idioma": "es",
-   "estado": ""
-  },
-  {
-   "id": "getonboard:full-stack-developer-blueworks-crm-remote",
-   "fuente": "GetOnBoard",
-   "titulo": "Full-Stack Developer",
-   "empresa": "Blueworks CRM",
-   "url": "https://www.getonbrd.com/jobs/full-stack-developer-blueworks-crm-remote",
-   "ubicacion": "Remote (remote_local)",
-   "salario": "1.200 - 1.800",
-   "publicado": "2026-11-16",
-   "descripcion": "ENGLISH C1+ Proactive, communicative and comfortable with feedback Strong with our stack (React/Node/TypeScript/Postgres) AI-native: you use Cursor / Claude Code / etc, but you read, understand code you ship Experience working in similar setup Good English communication Details: Full-time only: this is not a part-time or freelance gig, we want someone fully committed Remote, long-term role with room to grow into a lead position as the team expands Fixed pay + Bonus (based on daily assessment of work, all factors) AI agent UX flows: smooth out and improve core user flows Internal CRM: build our own tool for client follow-ups Security: audit and harden the app (multi-tenant isolation, auth, webhooks) Sentry Coralogix Performance: make the app faster and more efficient Offline mode, big one: techs must be able to work in the field without signal Advanced statistics: big reporting/analytics upgrade of all users Affiliate CRM Plus ongoing smaller features and fixes Fixed pay + Bonus (based on daily assessment of work, all factors) Guaranteed salary growth + bonuses growth Potential Relocation to US",
-   "tags": [],
-   "puntaje": 48,
-   "motivos": [
-    "+3 React",
-    "+2 TypeScript",
-    "+3 Fullstack",
-    "+1 Node",
-    "+1 SQL",
-    "+2 Remoto"
-   ],
-   "idioma": "en",
    "estado": ""
   },
   {
@@ -659,7 +673,7 @@
    "ubicacion": "Latin America",
    "salario": "",
    "publicado": "2026-12-17",
-   "descripcion": "About FinStrat Management FinStrat Management provides outsourced accounting, finance, and strategic advisory services to startups, venture-backed companies, and investment funds. We are developing FinStrat OS , our proprietary accounting and financial agentic platform designed to provide clients with real-time visibility into their accounting operations, financial performance, and business insights. The Role We are seeking a highly experienced Senior Frontend Engineer with strong React expertise, UI/UX design skills, and experience leveraging AI to build enterprise frontend solutions. The ideal candidate combines strong technical expertise with exceptional design sensibility and has hands-on experience creating dashboard- and chart-heavy user interfaces. You will take ownership of transforming complex financial data and accounting workflows into intuitive, scalable, and visually compelling user experiences. Responsibilities Design, develop, and maintain scalable frontend applications using React and TypeScript. Create intuitive and visually compelling UI/UX for enterprise accounting and financial applications. Build interactive dashboards, chart-heavy interfaces, and financial data visualizations. Leverage AI-powered tools to accelerate design, development, prototyping, and product delivery. Translate complex business requirements into intuitive and functional user experiences. Develop reusable UI components and maintain scalable design systems. Collaborate with backend engineers, data engineers, and finance professionals to integrate financial data and APIs. Optimize frontend performance, accessibility, responsiveness, and usability. Take ownership of frontend development from initial design through production deployment. Job Requirements Technical Qualifications 8+ years of professional experience in frontend engineering or UI/UX-focused software development. Strong hands-on expertise in React, TypeScript, JavaScript, HTML, and CSS. Strong UI/UX design skills with proficiency in Figma or similar design tools. Proven experience building enterprise-grade, dashboard- and chart-heavy applications. Experience with data visualization libraries such as Recharts, D3.js, Chart.js, Highcharts, or similar technologies. Demonstrated experience leveraging AI-assisted tools to build enterprise frontend solutions. Experience with API integration, frontend architecture, state management, and reusable design systems. Strong portfolio demonstrating UI/UX design and frontend development capabilities. Preferred Qualifications Experience developing accounting software, FinTech, ERP, or enterprise SaaS applications. Familiarity with financial reporting, accounting workflows, and financial analytics. Experience with Next.js, Tailwind CSS, and AWS. Experience building interfaces for AI-powered applications and Agentic AI solutions. Experience working in startups or fast-paced product development environments. Soft Skills Strong sense of ownership and accountability. Exceptional attention to detail and visual design sensibility. Excellent analytical, creative, and problem-solving skills. Strong communication and collaboration skills. Self-starter with the ability to work independently. Adaptable to emerging technologies and evolving business requirements. What We Offer Fully remote working environment. Competitive compensation. Opportunity to shape an innovative proprietary accounting platform. Exposure to AI-driven financial technology. Professional growth and continuous learning opportunities. Please mention the word **AMUSING** and tag RNTcuMTUxLjgzLjg0 when applying to show you read the job post completely (#RNTcuMTUxLjgzLjg0). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "descripcion": "About FinStrat Management FinStrat Management provides outsourced accounting, finance, and strategic advisory services to startups, venture-backed companies, and investment funds. We are developing FinStrat OS , our proprietary accounting and financial agentic platform designed to provide clients with real-time visibility into their accounting operations, financial performance, and business insights. The Role We are seeking a highly experienced Senior Frontend Engineer with strong React expertise, UI/UX design skills, and experience leveraging AI to build enterprise frontend solutions. The ideal candidate combines strong technical expertise with exceptional design sensibility and has hands-on experience creating dashboard- and chart-heavy user interfaces. You will take ownership of transforming complex financial data and accounting workflows into intuitive, scalable, and visually compelling user experiences. Responsibilities Design, develop, and maintain scalable frontend applications using React and TypeScript. Create intuitive and visually compelling UI/UX for enterprise accounting and financial applications. Build interactive dashboards, chart-heavy interfaces, and financial data visualizations. Leverage AI-powered tools to accelerate design, development, prototyping, and product delivery. Translate complex business requirements into intuitive and functional user experiences. Develop reusable UI components and maintain scalable design systems. Collaborate with backend engineers, data engineers, and finance professionals to integrate financial data and APIs. Optimize frontend performance, accessibility, responsiveness, and usability. Take ownership of frontend development from initial design through production deployment. Job Requirements Technical Qualifications 8+ years of professional experience in frontend engineering or UI/UX-focused software development. Strong hands-on expertise in React, TypeScript, JavaScript, HTML, and CSS. Strong UI/UX design skills with proficiency in Figma or similar design tools. Proven experience building enterprise-grade, dashboard- and chart-heavy applications. Experience with data visualization libraries such as Recharts, D3.js, Chart.js, Highcharts, or similar technologies. Demonstrated experience leveraging AI-assisted tools to build enterprise frontend solutions. Experience with API integration, frontend architecture, state management, and reusable design systems. Strong portfolio demonstrating UI/UX design and frontend development capabilities. Preferred Qualifications Experience developing accounting software, FinTech, ERP, or enterprise SaaS applications. Familiarity with financial reporting, accounting workflows, and financial analytics. Experience with Next.js, Tailwind CSS, and AWS. Experience building interfaces for AI-powered applications and Agentic AI solutions. Experience working in startups or fast-paced product development environments. Soft Skills Strong sense of ownership and accountability. Exceptional attention to detail and visual design sensibility. Excellent analytical, creative, and problem-solving skills. Strong communication and collaboration skills. Self-starter with the ability to work independently. Adaptable to emerging technologies and evolving business requirements. What We Offer Fully remote working environment. Competitive compensation. Opportunity to shape an innovative proprietary accounting platform. Exposure to AI-driven financial technology. Professional growth and continuous learning opportunities. Please mention the word **AMUSING** and tag RMjAuMTcxLjE5OC4xNjk= when applying to show you read the job post completely (#RMjAuMTcxLjE5OC4xNjk=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
    "tags": [
     "programming"
    ],
@@ -1186,6 +1200,26 @@
     "-2 Híbrido"
    ],
    "idioma": "es",
+   "estado": ""
+  },
+  {
+   "id": "getonboard:backend-engineer-ledger-payments-payku-spa-santiago",
+   "fuente": "GetOnBoard",
+   "titulo": "Back-end Engineer Ledger & Payments",
+   "empresa": "Payku Spa",
+   "url": "https://www.getonbrd.com/jobs/backend-engineer-ledger-payments-payku-spa-santiago",
+   "ubicacion": "Chile (no_remote)",
+   "salario": "",
+   "publicado": "2026-12-19",
+   "descripcion": "7+ years as a backend engineer, including at least 2 years leading the design of a system that moves or records money. You have built or run a double-entry ledger, wallet or balance system in production, and you can explain the trade-offs you made. Fluent English, spoken and written. This is required, and part of the interview will be in English. Professional Spanish is also needed. Required Skills: Strong command of idempotency, concurrency control, retries and exactly-once effects in distributed systems. Deep PostgreSQL experience: transactions, isolation levels, indexing and performance at volume. Event-driven architecture: message brokers, webhooks, outbox patterns and replaying events safely. Fluency in at least one of Go, TypeScript, Java or Python. You can sit with an accountant, agree on how a flow should be booked, and turn it into code. A security-first habit: least privilege, secrets handling, audit trails, and code review that treats money bugs as incidents. Hands-on experience with an API-first ledger platform or a domain-specific language for money movements. Go. Workflow engines such as Temporal. Experience at a Chilean bank, prepaid issuer, PSP or other fintech supervised by the CMF. Knowledge of Chilean payment rails: TEF, the CCA, sponsor-bank arrangements and nómina files. Exposure to CMF regulation for payment issuers, or to cybersecurity standards such as RAN 20-10, ISO 27001 or PCI DSS. Kubernetes and AWS. Design PAYKU Emisora’s chart of accounts in our ledger: customer accounts, merchant balances, fees, settlement, and safeguarded funds held at our sponsor bank. Write and maintain the transaction logic for every money flow: pay-ins, transfers, fee splits, holds and captures, refunds, reversals and merchant payouts. Build the services that connect PAYKU’s products to the ledger, with idempotent, concurrency-safe APIs. Own reconciliation between the ledger and bank and provider records. Define the rules, run the evaluations, and resolve the discrepancies. Set engineering standards for the core: testing of money flows, auditability, change control, and incident response. Work with finance, compliance and the integrations lead so the ledger supports accounting close and CMF reporting. Help hire and mentor the team that grows around the core. A founding role: you shape the core of a new regulated entity, not maintain someone else’s legacy. Location: Santiago, Chile Compensation: Depending on experience. Plus benefits: Office transportation service (to and from the office), Supplemental health insurance, Training and professional development grants. Meal allowance card. Direct access to leadership, and budget for the tools and vendor support you need.",
+   "tags": [],
+   "puntaje": 16,
+   "motivos": [
+    "+2 TypeScript",
+    "+1 SQL",
+    "+1 Contenedores"
+   ],
+   "idioma": "en",
    "estado": ""
   },
   {
