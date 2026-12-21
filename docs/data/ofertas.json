@@ -1,6 +1,6 @@
 {
- "corrida": "2026-12-20T15:59:14Z",
- "total": 71,
+ "corrida": "2026-12-21T20:06:34Z",
+ "total": 73,
  "ofertas": [
   {
    "id": "remotive:2091138",
@@ -106,6 +106,29 @@
     "+2 Remoto"
    ],
    "idioma": "es",
+   "estado": ""
+  },
+  {
+   "id": "getonboard:full-stack-developer-blueworks-crm-remote",
+   "fuente": "GetOnBoard",
+   "titulo": "Full-Stack Developer",
+   "empresa": "Blueworks CRM",
+   "url": "https://www.getonbrd.com/jobs/full-stack-developer-blueworks-crm-remote",
+   "ubicacion": "Remote (remote_local)",
+   "salario": "1.200 - 1.800",
+   "publicado": "2026-11-16",
+   "descripcion": "ENGLISH C1+ Proactive, communicative and comfortable with feedback Strong with our stack (React/Node/TypeScript/Postgres) AI-native: you use Cursor / Claude Code / etc, but you read, understand code you ship Experience working in similar setup Good English communication Details: Full-time only: this is not a part-time or freelance gig, we want someone fully committed Remote, long-term role with room to grow into a lead position as the team expands Fixed pay + Bonus (based on daily assessment of work, all factors) AI agent UX flows: smooth out and improve core user flows Internal CRM: build our own tool for client follow-ups Security: audit and harden the app (multi-tenant isolation, auth, webhooks) Sentry Coralogix Performance: make the app faster and more efficient Offline mode, big one: techs must be able to work in the field without signal Advanced statistics: big reporting/analytics upgrade of all users Affiliate CRM Plus ongoing smaller features and fixes Fixed pay + Bonus (based on daily assessment of work, all factors) Guaranteed salary growth + bonuses growth Potential Relocation to US",
+   "tags": [],
+   "puntaje": 48,
+   "motivos": [
+    "+3 React",
+    "+2 TypeScript",
+    "+3 Fullstack",
+    "+1 Node",
+    "+1 SQL",
+    "+2 Remoto"
+   ],
+   "idioma": "en",
    "estado": ""
   },
   {
@@ -282,28 +305,6 @@
    "estado": ""
   },
   {
-   "id": "getonboard:full-stack-engineer-pyxl-remote",
-   "fuente": "GetOnBoard",
-   "titulo": "Full-Stack Engineer",
-   "empresa": "Pyxl",
-   "url": "https://www.getonbrd.com/jobs/full-stack-engineer-pyxl-remote",
-   "ubicacion": "Remote (fully_remote)",
-   "salario": "3.000 - 4.000",
-   "publicado": "2026-12-07",
-   "descripcion": "5+ years of professional full-stack development experience, including ownership of production applications. Currently using AI-native product development workflows to build, test, and deploy production software. Hands-on experience implementing AI agents and automation across the development lifecycle , including requirements, prototyping, coding, testing, code review, documentation, and release. Experience connecting AI development workflows with repositories, CI/CD pipelines, and deployment environments, with appropriate validation and human review. Ability to demonstrate specific projects, explain the workflows you implemented, and show how they improved delivery speed, quality, or reliability. Strong React, TypeScript, Node.js, HTML, and CSS skills. Experience with APIs, third-party integrations, relational databases, authentication, and cloud deployments. Understanding of application security, automated testing, and WCAG accessibility practices. Excellent spoken and written English and availability during U.S. Eastern or Central business hours. Ability to work independently, collaborate directly with clients, and communicate technical decisions and delivery risks clearly. Develop and maintain applications across the front end and back end using React, TypeScript, and Node.js. Translate business requirements and Figma designs into responsive, accessible user experiences. Build APIs, application logic, and integrations connecting CRM, commerce, payment, and operational systems. Design and maintain databases, including schemas, migrations, and query optimization. Implement authentication, user permissions, and secure data handling. Contribute to technical planning, architecture decisions, estimates, and task breakdowns. Write maintainable code, participate in code reviews, and test critical workflows. Apply WCAG accessibility practices and validate functionality across browsers and devices. Troubleshoot production issues and improve application performance, security, and reliability. Support deployments, environment configuration, and ongoing application maintenance. Use AI development tools to accelerate coding, testing, and documentation while validating their output. Collaborate with designers, strategists, engineers, and clients to clarify requirements and recommend practical solutions. Communicate progress, dependencies, and delivery risks proactively. Document key technical decisions and help improve shared engineering practices. Agency or consulting experience delivering software across multiple client engagements. Experience with Next.js, React Native, or PHP/Laravel. Shopify, HubSpot, CRM, ERP, or payment platform integrations. Experience building AI-powered product features using retrieval, tool calling, and model evaluation. Experience modernizing legacy applications and improving performance, reliability, and scalability. Experience mentoring engineers and developing reusable components, technical standards, and delivery workflows. Client-facing experience required: Confidently lead client meetings, present technical recommendations, explain complex concepts, and manage expectations directly with clients. English proficiency: C2 (Proficient) required, with exceptional spoken and written communication. Include your English assessment provider, score, and test date in your application At Pyxl, engineers help shape the solution, work directly with clients, and own what they build through launch. Meaningful technical ownership: Influence architecture, recommend solutions, and see your decisions become working products. AI-native engineering: Apply advanced AI development practices and help improve how the team builds, tests, and deploys software. Varied, challenging work: Build custom applications, enterprise integrations, commerce experiences, and AI-enabled products. An integrated team: Collaborate with experienced designers, strategists, and marketers who bring broader business context to the work. Access to leade",
-   "tags": [],
-   "puntaje": 44,
-   "motivos": [
-    "+3 React",
-    "+2 TypeScript",
-    "+3 Fullstack",
-    "+1 Node",
-    "+2 Remoto"
-   ],
-   "idioma": "en",
-   "estado": ""
-  },
-  {
    "id": "getonboard:lider-tecnico-full-stack-senior-bc-tecnologia-santiago",
    "fuente": "GetOnBoard",
    "titulo": "Líder Técnico Full-Stack Senior",
@@ -415,28 +416,6 @@
    "estado": ""
   },
   {
-   "id": "getonboard:desarrollador-a-backend-integraciones-apis-y-eventos-witi-remote",
-   "fuente": "GetOnBoard",
-   "titulo": "Desarrollador/a Back-end – Integraciones (APIs y Eventos)",
-   "empresa": "WiTi",
-   "url": "https://www.getonbrd.com/jobs/desarrollador-a-backend-integraciones-apis-y-eventos-witi-remote",
-   "ubicacion": "Remote (remote_local)",
-   "salario": "",
-   "publicado": "2026-12-18",
-   "descripcion": "3+ años de desarrollo backend profesional; tu rol actual o más reciente es mayoritariamente backend. Node.js + TypeScript en servicios productivos que escribes y mantienes. Diseño de APIs REST: validaciones, errores, versionado, autenticación entre servicios e idempotencia. Colas o mensajería en producción (Kafka, RabbitMQ, SQS o BullMQ) y manejo de fallas. Integración con sistemas de otros equipos o de terceros, con contrato acordado. SQL relacional: modelado, transacciones y migraciones propias (de preferencia PostgreSQL). Pruebas automatizadas unitarias y de integración. Cambios en React en un proyecto real. Diseñar contratos de integración entre sistemas. Construir y operar el middleware de integración (validar, transformar y registrar). Exponer el dominio de campañas como servicios. Resolver reintentos, duplicados y reconciliación. Asegurar que los datos calcen entre sistemas. Hacer cambios menores en React. Encargarse de pruebas, observabilidad y documentación. NestJS. Monorepos (Nx o Turborepo). AWS. Patrones outbox, sagas y reconciliación. Orquestación de flujos o máquinas de estado. Experiencia en pagos, marketplace, e-commerce o publicidad digital. OpenTelemetry u observabilidad. Inglés B1 para lectura técnica. Plan de carrera personalizado. Certificaciones. Cursos de idiomas. Modalidad 100% remota desde Latinoamérica, con horario coordinado con Chile. Contrato de largo plazo, con inicio estimado en febrero de 2027.",
-   "tags": [],
-   "puntaje": 36,
-   "motivos": [
-    "+3 React",
-    "+2 TypeScript",
-    "+1 Node",
-    "+1 SQL",
-    "+2 Remoto"
-   ],
-   "idioma": "es",
-   "estado": ""
-  },
-  {
    "id": "getonboard:full-stack-seniornode-js-typescript-y-react-con-ia-bc-tecnologia-santiago",
    "fuente": "GetOnBoard",
    "titulo": "Full-Stack SeniorNode.js, TypeScript y React. con IA",
@@ -491,7 +470,7 @@
    "ubicacion": "Chile (no_remote)",
    "salario": "CLP 1.800 - 2.100",
    "publicado": "2026-12-17",
-   "descripcion": "Entre 0 y 3 años de experiencia en desarrollo web. También consideramos recién egresados/as con proyectos propios, portafolio sólido o prácticas profesionales relevantes. Formación en Ingeniería Civil Informática, Ingeniería en Ejecución Informática, Analista Programador o carreras afines. Experiencia en desarrollo Frontend: Manejo de HTML, CSS y JavaScript/TypeScript. Experiencia en desarrollo Backend , creación de APIs y manejo de frameworks de desarrollo web, como Django o NestJS. Conocimientos de lógica de programación, arquitectura y fundamentos de desarrollo web. Manejo de Git para control de versiones. ¡Estamos en búsqueda de un/a Desarrollador/a Web Fullstack Junior para trabajar en Magnet y sumarse al equipo de Innovación y Desarrollo en un proyecto que tenemos con el sector bancario! Buscamos a alguien con ganas de aprender, experimentar y participar en la construcción de soluciones tecnológicas desde cero. Serás parte de un equipo enfocado en desarrollar aplicaciones web que respondan a necesidades del negocio, trabajando tanto en el frontend como en el backend. Tu rol será desarrollar, probar y mantener aplicaciones web de extremo a extremo, integrando APIs y servicios en la nube, y contribuyendo a la mejora continua de los procesos de desarrollo, siempre con foco en entregar soluciones de valor. Si bien esperamos que siempre tengas una opinión sobre cómo debe ser la solución que implementas, siempre podrás apoyarte en nuestro equipo (y particularmente en devs con más experiencia y seniority) para intercambiar ideas, obtener guía en el aprendizaje y apoyo en el diseño de la arquitectura de la solución. Responsabilidades y habilidades Desarrollar, probar y mantener aplicaciones web, tanto en el frontend como en el backend. Construir e integrar APIs y servicios externos. Colaborar con distintas áreas del negocio para comprender sus necesidades y desarrollar soluciones que aporten valor. Participar en la mejora continua de los procesos de desarrollo, con foco en la calidad y el delivery. Contribuir a la construcción de soluciones tecnológicas desde cero. Front-end: Manejo de React (excluyente, no sólo conocimientos al postular). Back-end: Manejo de Python y experiencia desarrollando back-end (excluyente, no sólo conocimientos al postular). Back-end: manejo de Django o Django REST Framework (no sólo conocimientos al postular). Cloud / Infraestructura: Nociones de Google Cloud Platform (GCP) o experiencia realizando despliegues en la nube. Bases de Datos: Manejo de bases de datos SQL (PostgreSQL, MySQL) o NoSQL. Seguro complementario de vida, salud, dental y catastrófico. Descuentos en farmacias y convenios con instituciones. Espacios de capacitación, con acceso a cursos y material. Inducciones para asumir tus responsabilidades. Soporte práctico y teórico, al cual podrás acudir en cualquier momento. Actividades anuales, como el aniversario y el paseíto de fin de año.",
+   "descripcion": "Entre 0 y 3 años de experiencia en desarrollo web. También consideramos recién egresados/as con proyectos propios, portafolio sólido o prácticas profesionales relevantes. Formación en Ingeniería Civil Informática, Ingeniería en Ejecución Informática, Analista Programador o carreras afines. Experiencia en desarrollo Frontend: Manejo de HTML, CSS y JavaScript/TypeScript. Experiencia en desarrollo Backend , creación de APIs y manejo de frameworks de desarrollo web, como Django o NestJS. Conocimientos de lógica de programación y fundamentos de desarrollo web. Manejo de Git para control de versiones. ¡Estamos en búsqueda de un/a Desarrollador/a Web Fullstack Junior para trabajar en Magnet y sumarse al equipo de Innovación y Desarrollo en un proyecto que tenemos con el sector bancario! Buscamos a alguien con ganas de aprender, experimentar y participar en la construcción de soluciones tecnológicas desde cero. Serás parte de un equipo enfocado en desarrollar aplicaciones web que respondan a necesidades del negocio, trabajando tanto en el frontend como en el backend. Tu rol será desarrollar, probar y mantener aplicaciones web de extremo a extremo, integrando APIs y servicios en la nube, y contribuyendo a la mejora continua de los procesos de desarrollo, siempre con foco en entregar soluciones de valor. Si bien esperamos que siempre tengas una opinión sobre cómo debe ser la solución que implementas, siempre podrás apoyarte en nuestro equipo (y particularmente en devs con más experiencia y seniority) para intercambiar ideas, obtener guía en el aprendizaje y apoyo en el diseño de la arquitectura de la solución. Responsabilidades y habilidades Desarrollar, probar y mantener aplicaciones web, tanto en el frontend como en el backend. Construir e integrar APIs y servicios externos. Colaborar con distintas áreas del negocio para comprender sus necesidades y desarrollar soluciones que aporten valor. Participar en la mejora continua de los procesos de desarrollo, con foco en la calidad y el delivery. Contribuir a la construcción de soluciones tecnológicas desde cero. Front-end: Manejo de React (excluyente, no sólo conocimientos al postular). Back-end: Manejo de Python y experiencia desarrollando back-end (excluyente, no sólo conocimientos al postular). Back-end: manejo de Django o Django REST Framework (no sólo conocimientos al postular). Cloud / Infraestructura: Nociones de Google Cloud Platform (GCP) o experiencia realizando despliegues en la nube. Bases de Datos: Manejo de bases de datos SQL (PostgreSQL, MySQL) o NoSQL. Seguro complementario de vida, salud, dental y catastrófico. Descuentos en farmacias y convenios con instituciones. Espacios de capacitación, con acceso a cursos y material. Inducciones para asumir tus responsabilidades. Soporte práctico y teórico, al cual podrás acudir en cualquier momento. Actividades anuales, como el aniversario y el paseíto de fin de año.",
    "tags": [],
    "puntaje": 32,
    "motivos": [
@@ -673,7 +652,7 @@
    "ubicacion": "Latin America",
    "salario": "",
    "publicado": "2026-12-17",
-   "descripcion": "About FinStrat Management FinStrat Management provides outsourced accounting, finance, and strategic advisory services to startups, venture-backed companies, and investment funds. We are developing FinStrat OS , our proprietary accounting and financial agentic platform designed to provide clients with real-time visibility into their accounting operations, financial performance, and business insights. The Role We are seeking a highly experienced Senior Frontend Engineer with strong React expertise, UI/UX design skills, and experience leveraging AI to build enterprise frontend solutions. The ideal candidate combines strong technical expertise with exceptional design sensibility and has hands-on experience creating dashboard- and chart-heavy user interfaces. You will take ownership of transforming complex financial data and accounting workflows into intuitive, scalable, and visually compelling user experiences. Responsibilities Design, develop, and maintain scalable frontend applications using React and TypeScript. Create intuitive and visually compelling UI/UX for enterprise accounting and financial applications. Build interactive dashboards, chart-heavy interfaces, and financial data visualizations. Leverage AI-powered tools to accelerate design, development, prototyping, and product delivery. Translate complex business requirements into intuitive and functional user experiences. Develop reusable UI components and maintain scalable design systems. Collaborate with backend engineers, data engineers, and finance professionals to integrate financial data and APIs. Optimize frontend performance, accessibility, responsiveness, and usability. Take ownership of frontend development from initial design through production deployment. Job Requirements Technical Qualifications 8+ years of professional experience in frontend engineering or UI/UX-focused software development. Strong hands-on expertise in React, TypeScript, JavaScript, HTML, and CSS. Strong UI/UX design skills with proficiency in Figma or similar design tools. Proven experience building enterprise-grade, dashboard- and chart-heavy applications. Experience with data visualization libraries such as Recharts, D3.js, Chart.js, Highcharts, or similar technologies. Demonstrated experience leveraging AI-assisted tools to build enterprise frontend solutions. Experience with API integration, frontend architecture, state management, and reusable design systems. Strong portfolio demonstrating UI/UX design and frontend development capabilities. Preferred Qualifications Experience developing accounting software, FinTech, ERP, or enterprise SaaS applications. Familiarity with financial reporting, accounting workflows, and financial analytics. Experience with Next.js, Tailwind CSS, and AWS. Experience building interfaces for AI-powered applications and Agentic AI solutions. Experience working in startups or fast-paced product development environments. Soft Skills Strong sense of ownership and accountability. Exceptional attention to detail and visual design sensibility. Excellent analytical, creative, and problem-solving skills. Strong communication and collaboration skills. Self-starter with the ability to work independently. Adaptable to emerging technologies and evolving business requirements. What We Offer Fully remote working environment. Competitive compensation. Opportunity to shape an innovative proprietary accounting platform. Exposure to AI-driven financial technology. Professional growth and continuous learning opportunities. Please mention the word **AMUSING** and tag RMjAuMTcxLjE5OC4xNjk= when applying to show you read the job post completely (#RMjAuMTcxLjE5OC4xNjk=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "descripcion": "About FinStrat Management FinStrat Management provides outsourced accounting, finance, and strategic advisory services to startups, venture-backed companies, and investment funds. We are developing FinStrat OS , our proprietary accounting and financial agentic platform designed to provide clients with real-time visibility into their accounting operations, financial performance, and business insights. The Role We are seeking a highly experienced Senior Frontend Engineer with strong React expertise, UI/UX design skills, and experience leveraging AI to build enterprise frontend solutions. The ideal candidate combines strong technical expertise with exceptional design sensibility and has hands-on experience creating dashboard- and chart-heavy user interfaces. You will take ownership of transforming complex financial data and accounting workflows into intuitive, scalable, and visually compelling user experiences. Responsibilities Design, develop, and maintain scalable frontend applications using React and TypeScript. Create intuitive and visually compelling UI/UX for enterprise accounting and financial applications. Build interactive dashboards, chart-heavy interfaces, and financial data visualizations. Leverage AI-powered tools to accelerate design, development, prototyping, and product delivery. Translate complex business requirements into intuitive and functional user experiences. Develop reusable UI components and maintain scalable design systems. Collaborate with backend engineers, data engineers, and finance professionals to integrate financial data and APIs. Optimize frontend performance, accessibility, responsiveness, and usability. Take ownership of frontend development from initial design through production deployment. Job Requirements Technical Qualifications 8+ years of professional experience in frontend engineering or UI/UX-focused software development. Strong hands-on expertise in React, TypeScript, JavaScript, HTML, and CSS. Strong UI/UX design skills with proficiency in Figma or similar design tools. Proven experience building enterprise-grade, dashboard- and chart-heavy applications. Experience with data visualization libraries such as Recharts, D3.js, Chart.js, Highcharts, or similar technologies. Demonstrated experience leveraging AI-assisted tools to build enterprise frontend solutions. Experience with API integration, frontend architecture, state management, and reusable design systems. Strong portfolio demonstrating UI/UX design and frontend development capabilities. Preferred Qualifications Experience developing accounting software, FinTech, ERP, or enterprise SaaS applications. Familiarity with financial reporting, accounting workflows, and financial analytics. Experience with Next.js, Tailwind CSS, and AWS. Experience building interfaces for AI-powered applications and Agentic AI solutions. Experience working in startups or fast-paced product development environments. Soft Skills Strong sense of ownership and accountability. Exceptional attention to detail and visual design sensibility. Excellent analytical, creative, and problem-solving skills. Strong communication and collaboration skills. Self-starter with the ability to work independently. Adaptable to emerging technologies and evolving business requirements. What We Offer Fully remote working environment. Competitive compensation. Opportunity to shape an innovative proprietary accounting platform. Exposure to AI-driven financial technology. Professional growth and continuous learning opportunities. Please mention the word **AMUSING** and tag RNTIuMTU5LjI0Ny41Nw== when applying to show you read the job post completely (#RNTIuMTU5LjI0Ny41Nw==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
    "tags": [
     "programming"
    ],
@@ -945,7 +924,7 @@
    "url": "https://www.getonbrd.com/jobs/semi-senior-developer-backend-golang-bilingue-23people-remote",
    "ubicacion": "Remote (remote_local)",
    "salario": "2.300 - 2.500",
-   "publicado": "2026-12-18",
+   "publicado": "2026-12-21",
    "descripcion": "Al menos 1 año de experiencia desarrollando con Golang en ambientes productivos. Más de 2 años de experiencia construyendo APIs RESTful y/o gRPC, idealmente en arquitecturas de microservicios. Más de 1 año de experiencia trabajando con AWS, utilizando al menos uno o dos de los siguientes servicios: IAM, Lambda, EKS, Neptune, DynamoDB o RDS. Experiencia trabajando con Docker. Formación en Ingeniería en Informática o carrera afín. Nivel de inglés B2, para colaborar con equipos internacionales. Trabajarás como desarrollador backend en la implementación de modelos de detección de fraude en tiempo real, utilizando principalmente Golang para construir soluciones de alto rendimiento y baja latencia en entornos AWS. Te integrarás a una nueva iniciativa de Equifax LATAM, colaborando con un equipo internacional de Estados Unidos y contando con el acompañamiento técnico de profesionales senior. Participarás en un entorno dinámico y ágil, donde los modelos de detección de fraude evolucionan constantemente. Por eso, será importante tu capacidad de adaptación, autonomía y rapidez para resolver problemas. Buscamos una persona proactiva, colaborativa y con orientación al negocio, que disfrute trabajar en equipo, aportar soluciones y tenga interés en seguir desarrollándose profesionalmente. Desarrollo con Python. Manejo de bases de datos relacionales, grafos o NoSQL. Infraestructura como código y despliegues con Terraform y/o Helm. Métricas, monitoreo y herramientas de visualización, como DataDog. Desarrollo de pipelines de datos y procesos ETL. Despliegue de modelos de Machine Learning utilizando frameworks como Spark MLlib, TensorFlow o Scikit-learn. Certificaciones de AWS. Seguro complementario : Seguro de salud, vida y dental, para que estés protegido. Curso de inglés : En nuestro programa de formación en el idioma, ofrecemos dos modalidades para adaptarnos a tus necesidades y objetivos, con profesores nativos. Reembolso de certificaciones internacionales : Apoyamos el crecimiento profesional, por lo que te reembolsamos el costo de un examen de certificación internacional que quieras realizar. Bono de vacaciones : Recibe una compensación económica por cada semana de vacaciones que tomes. Aguinaldos en fiestas patrias y Navidad : Un bono en septiembre y en diciembre, para que la pases bien con tu familia. Día libre de cumpleaños : Puedes tomarlo el día previo, el mismo día, o el posterior a tu cumpleaños. Mejora tu espacio de trabajo: Te reembolsamos parte del costo de equipar tu home office para que trabajes cómodo y a gusto. Betterfly: App de bienestar que premia tus hábitos saludables con telemedicina, psicología y nutrición, sin costo.",
    "tags": [],
    "puntaje": 20,
@@ -1434,6 +1413,26 @@
    "estado": ""
   },
   {
+   "id": "remoteok:1139337",
+   "fuente": "RemoteOK",
+   "titulo": "Customer Engineering Manager",
+   "empresa": "BrowserStack",
+   "url": "https://remoteOK.com/remote-jobs/remote-customer-engineering-manager-browserstack-1139337",
+   "ubicacion": "Asia",
+   "salario": "",
+   "publicado": "2026-12-20",
+   "descripcion": "Who are we and what do we do? BrowserStack is the worldâs leading cloud-based software testing platform, empowering over 50,000 customersâincluding Amazon, Microsoft, Meta, and Googleâto deliver high-quality software at speed. Founded in 2011 by Ritesh Arora and Nakul Aggarwal, the company has grown to support more than two million tests daily across 22 global data centers, providing instant access to 35,000+ real devices and browsers. With over 1,200 employees and a remote-first approach, BrowserStack operates at the intersection of scale, reliability, and innovation. Its suite of products spans manual and automated testing, visual regression, accessibility, and test managementâall designed to simplify the testing process for modern development teams. Behind the scenes, BrowserStack continues to push the boundaries with AI capabilities like smart test case generation and design, flakiness detection, auto-healing and more âhelping teams reduce maintenance overhead, debug faster, and catch issues earlier in the development lifecycle. Recognized for its innovation and growth, BrowserStack has been named to the Forbes Cloud 100 list for four consecutive years. With backing from investors like Accel, Bond, and Insight Partners, the company continues to expand its product offerings and global footprint. Joining BrowserStack means being part of a mission-driven team dedicated to shaping the future of software testing. Location: This is a fully remote position, open to candidates residing anywhere in India. About Customer Engineering Customer Engineers are the technical partners to our customers and our sales teams. We learn how a customer's engineering team builds and ships software, design how our products fit, prove it in a hands-on evaluation, and stay with them as they grow. The work spans many stacks: web and mobile apps, cloud and CI/CD, networking and security, test automation and AI tooling. We hire for strong technical foundations, clear communication and curiosity, not for one tool set. The role in a nutshell You will lead and grow a team of Customer Engineers who partner with Sales to win and grow customers. You will own your team's results, hire and develop strong engineers, and stay technical enough to review their work, coach them through hard problems and step in on critical customer situations. What you will do Lead a team of Customer Engineers: hiring, onboarding, coaching, performance reviews and career growth. Own the team's contribution to the revenue plan with your Sales counterparts: coverage, priorities and forecast. Review and improve the team's technical work, from evaluation plans and solution designs to customer deliverables. Handle escalations, and build strong relationships with customers' engineering leadership. Scale the practice: simplify processes, build playbooks and reusable assets, and measure what works. Partner with Product, Engineering and Support to remove blockers and bring the customer's voice into the roadmap. What we look for 10-15 years of experience, including at least 2-3 years managing engineers or customer-facing technical teams. B2B SaaS experience is a plus. A strong technical background: you can read code, reason about architecture, and spot a weak solution. Experience with customer-facing technical work: solutions engineering, pre-sales, consulting or similar. A track record of hiring, coaching and running fair, evidence-based performance reviews. Clear written and spoken communication, and good judgement under pressure. Benefits: In addition to your total compensation, you will be eligible for following benefits, which will be governed by the Company policy: Medical Insurance: Comprehensive INR 5,00,000 coverage for employee, spouse, up to 2 dependent children, and parents or parents-in-law Statutory Benefits: Gratuity per the Payment of Gratuity Act, 1972 Paid Time Off: 25 days of paid leave annually (Annual & Sick Leave) plus gazetted public holidays and special life-",
+   "tags": [
+    "devops"
+   ],
+   "puntaje": 8,
+   "motivos": [
+    "+2 Remoto"
+   ],
+   "idioma": "en",
+   "estado": ""
+  },
+  {
    "id": "getonboard:senior-engineering-manager-even-remote",
    "fuente": "GetOnBoard",
    "titulo": "Senior Engineering Manager",
@@ -1489,6 +1488,29 @@
    "estado": ""
   },
   {
+   "id": "remoteok:1139306",
+   "fuente": "RemoteOK",
+   "titulo": "Senior Full-Stack Software Engineer, Storage Management Platform - DGX Cloud",
+   "empresa": "NVIDIA",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-storage-management-platform-dgx-cloud-nvidia-1139306",
+   "ubicacion": "US Only",
+   "salario": "",
+   "publicado": "2026-12-20",
+   "descripcion": "We are looking for a Senior Software Engineer to become part of our storage management plane team. The management plane is a web-based application crafted to provide our storage customers the capabilities to handle and supervise our distributed storage infrastructure. Our team is continually dedicated to acquiring and implementing ground breaking technologies to overcome obstacles and innovate solutions for improving our ability to handle large clusters of machines efficiently. What You Will Be Doing: Maintain and develop Kubernetes operators and our Container Storage Interface (CSI) plugin. Develop a web-based solution that manages, operates and monitors our distributed storage. Work closely with other teams to define and implement new APIs. What We Need to See: B.Sc., M.Sc. or Ph.D. in Computer Science, or related discipline, or equivalent experience. 8+ years of experience in web development ( both client and server ) Proven experience with Kubernetes (K8s), including developing or maintaining operators and/or CSI plugins. Experience scripting with Python, Bash or similar. Experience with nodejs is a must At least 5 years of experience working in a Linux OS environment Youâre smart and a quick learner You do what it takes to get the job done Passionate about coding and big challenges Ways to stand out from the crowd: NodeJS for the server side: dominant modules are async & express . Kafka, MongoDB, K8s JavaScript frameworks: React, jQuery, c3j HTML5, CSS3, Bootstrap and Websockets; Scripting ( Python and Bash) as well as Git and Linux NVIDIA has continuously reinvented itself over two decades. NVIDIAâs invention of the GPU in 1999 sparked the growth of the PC gaming market, redefined modern computer graphics, and revolutionized parallel computing. More recently, GPU deep learning ignited modern AI â the next era of computing â with the GPU acting as the brain of computers, robots, and self-driving cars that can perceive and understand the world. This is our lifeâs work â to amplify human imagination and intelligence. With highly competitive salaries and a comprehensive benefits package, NVIDIA is widely considered to be one of the technology worldâs most desirable employers. We have some of the most brilliant and talented people in the world working for us and, due to extraordinary growth, our elite engineering teams are fast-growing fast. If you're a creative and autonomous manager with a sincere real passion for technology, we want to hear from you. Your base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary ranges for this position are: 187,500 USD â 364,000 USD for Level 4; and 232,500 USD â 442,000 USD for Level 5. You will also be eligible for equity and benefits . Applications for this job will be accepted at least until December 19, 2026. This posting is for an existing vacancy.Â NVIDIA uses AI tools in its recruiting processes. NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law. Please mention the word **REVIVAL** and tag RNTIuMTU5LjI0Ny41Nw== when applying to show you read the job post completely (#RNTIuMTU5LjI0Ny41Nw==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "tags": [
+    "programming"
+   ],
+   "puntaje": 8,
+   "motivos": [
+    "+3 React",
+    "+3 Fullstack",
+    "+1 Contenedores",
+    "-5 Solo EE.UU."
+   ],
+   "idioma": "en",
+   "estado": ""
+  },
+  {
    "id": "getonboard:desarrollador-a-de-software-outliers-capital-santiago",
    "fuente": "GetOnBoard",
    "titulo": "Desarrollador(a) de Software",
@@ -1537,6 +1559,24 @@
    "salario": "5.000 - 7.000",
    "publicado": "2026-11-26",
    "descripcion": "5+ years of hands-on Asterisk / VoIP engineering (SIP, dialplan, trunks, NAT/RTP, call-quality debugging) Real VICIdial internals experience — not only clicking the admin UI. You have worked in dialplan, AGI, campaign routing, the hopper, and related MySQL tables Strong PHP and Linux (this codebase is PHP 7.4 on AlmaLinux 9) You have led a small engineering team (hiring, reviewing, or both) Weekday overlap with U.S. Eastern Time Strong English, written and spoken (design docs, code review, and incident calls) Own the reliability, call quality, and engineering roadmap of the hosted dialer Read and change VICIdial internals, Asterisk dialplan, AGI/AMI, and the PHP portal with care for upgrades Design the voicemail-detection path, pacing, number-health, and compliance features above Keep the RingVex layer cleanly separated from the current VICIdial core so a future engine swap is possible Hire, onboard, and lead 1–3 developers; review their work; manage the hiring budget with the owner's approval Write clear designs, tests, and rollback plans; keep work in git Communicate with the owner in English, with weekday Eastern Time overlap Protect customer data: no production secrets in git, no full phone numbers in logs or tickets, no access beyond staging unless the owner explicitly grants it FreeSWITCH Answering-machine detection or other audio / speech machine learning Familiarity with TCPA / DNC constraints as an engineer (we are not asking for legal advice) Experience with carrier SIP (elastic / BYOC-style trunks) MySQL performance work on large call-log tables Full-time remote role USD $5,000–$7,000 per month Latin America preferred, especially Colombia Weekday overlap with U.S. Eastern Time required How employment is structured (for example direct contract or an employer-of-record arrangement) and any benefits are confirmed in the written offer. This posting is not a contract and is not legal advice. Process Intro call — fit, English, and role expectations Technical interview — VICIdial, Asterisk, SIP, and how you would lead a small team Paid short trial on a staging server (sanitized data, limited access, NDA first) If both sides want to continue, a written offer We will not ask you to work on the live production dialer during the trial.",
+   "tags": [],
+   "puntaje": 8,
+   "motivos": [
+    "+2 Remoto"
+   ],
+   "idioma": "en",
+   "estado": ""
+  },
+  {
+   "id": "getonboard:senior-backend-engineer-kotlin-real-time-market-data-scanz-remote",
+   "fuente": "GetOnBoard",
+   "titulo": "Senior Back-end Engineer (Kotlin), Real Time Market Data",
+   "empresa": "Scanz",
+   "url": "https://www.getonbrd.com/jobs/senior-backend-engineer-kotlin-real-time-market-data-scanz-remote",
+   "ubicacion": "Remote (remote_local)",
+   "salario": "4.500 - 6.000",
+   "publicado": "2026-12-21",
+   "descripcion": "4+ years of server-side Kotlin or Java in production, with Kotlin in recent work (not Android). A real-time or streaming system you built and ran in production: the data rates, the latency target, what broke and how you fixed it. Market data is a strong plus. Deep coroutines/Flow or WebFlux/Reactor, including backpressure and concurrency bugs you have hunted down. Daily, ambitious use of AI agents, with a setup you can show us: rules files, custom agents or skills, MCP servers, hooks, eval loops. LLM engineering you have shipped: tools or MCP servers, evals you designed, and what makes agents fail. A high bar on code quality. You can explain every line you ship, and you reject AI output that is wrong, bloated or untested. The real-time market data pipeline Build and maintain the pipeline from the market data feed to the trader's screen: ingest, normalise, compute the metrics behind every scan, and push results out live. Keep it fast and correct when volume spikes 10x at the open: ordering, backpressure, gaps, halts, late data, recovery. Make it provable: replay recorded market days, load tests, and the latency and correctness numbers we watch in Grafana. Own incidents during market hours, end to end. AI engineering, everywhere Do your daily work through coding agents (Claude Code or similar), and keep raising what you hand them. Build the AI tooling around the pipeline: agents that watch it and explain anomalies, MCP servers that give models safe access to market data, evals that catch a regression before traders do. Work on the backend of our AI features: the in-app assistant's tools and data, model routing, cost. Share what works. Your rules files, agents and skills become the team's. PostgreSQL, Docker and Kubernetes on AWS, Gradle build work. Our stack: Kotlin, Java, Spring WebFlux, Kotlin coroutines, RSocket, PostgreSQL (R2DBC, jOOQ), MongoDB, Testcontainers, Gradle; AWS, Docker, Kubernetes, Prometheus, Grafana, Loki; Claude Code, Claude API, OpenRouter, MCP. Long-term, full time. Paid in USD, monthly, through an independent contractor agreement. Fully remote from anywhere in Latin America, on a small team. You overlap US market hours, 9:00 to 15:00 ET, every trading day: 11:00–17:00 in São Paulo and Buenos Aires, 9:00–15:00 in Bogotá, 8:00–14:00 in Mexico City. English at work: written and async first (Slack, Loom), plus calls. You work with the newest AI tools every day.",
    "tags": [],
    "puntaje": 8,
    "motivos": [
