@@ -1,6 +1,6 @@
 {
- "corrida": "2026-12-21T20:06:34Z",
- "total": 73,
+ "corrida": "2026-12-22T17:52:50Z",
+ "total": 72,
  "ofertas": [
   {
    "id": "remotive:2091138",
@@ -370,6 +370,30 @@
    "estado": ""
   },
   {
+   "id": "getonboard:desarrollador-full-stack-bc-tecnologia-santiago-b211",
+   "fuente": "GetOnBoard",
+   "titulo": "Full-Stack Semi Senior – Node.js / TypeScript / React / IA",
+   "empresa": "BC Tecnología",
+   "url": "https://www.getonbrd.com/jobs/desarrollador-full-stack-bc-tecnologia-santiago-b211",
+   "ubicacion": "Chile (hybrid)",
+   "salario": "CLP 2.000 - 2.000",
+   "publicado": "2026-11-13",
+   "descripcion": "Formación técnica o profesional en Informática, Ingeniería de Software o carrera afín. Experiencia mínima de 2 años en desarrollo de software . Conocimientos sólidos en Node.js, TypeScript, React y bases de datos SQL . Experiencia desarrollando APIs REST e integraciones con servicios externos. Conocimientos en Inteligencia Artificial aplicada al desarrollo de software , incluyendo herramientas de IA generativa y asistentes de programación. Experiencia con pruebas unitarias, principios SOLID, Clean Code y análisis estático. Conocimientos de autenticación y seguridad mediante OAuth2, JWT y API Keys. Experiencia utilizando servicios Cloud, CI/CD y buenas prácticas OWASP. Experiencia trabajando con metodologías ágiles. Desarrollar nuevas funcionalidades y servicios tanto en frontend como backend. Participar en decisiones técnicas, diseño de soluciones y propuestas de mejora. Realizar revisión de código, pruebas unitarias y análisis estático. Resolver incidencias, bugs, deuda técnica y realizar refactorizaciones. Desarrollar soluciones utilizando Node.js, TypeScript, React y bases de datos SQL. Implementar integraciones mediante APIs REST, SDKs y Webhooks. Aplicar herramientas de Inteligencia Artificial para apoyar el desarrollo, automatización y optimización de procesos. Colaborar con el equipo bajo metodologías ágiles. Promover buenas prácticas de desarrollo, seguridad y documentación. NestJS. Arquitectura hexagonal, BFF y microservicios. Kubernetes y API Gateway. Arquitecturas basadas en eventos y automatizaciones. Azure Service Bus, Key Vault y App Services. Integraciones complejas con proveedores externos. Contrato Indefinido",
+   "tags": [],
+   "puntaje": 36,
+   "motivos": [
+    "+3 React",
+    "+2 TypeScript",
+    "+3 Fullstack",
+    "+1 Node",
+    "+1 SQL",
+    "+1 Contenedores",
+    "-2 Híbrido"
+   ],
+   "idioma": "es",
+   "estado": ""
+  },
+  {
    "id": "getonboard:desarrollador-a-full-stack-boosmap-ciudad-de-mexico",
    "fuente": "GetOnBoard",
    "titulo": "Desarrollador/a Full-Stack",
@@ -539,26 +563,6 @@
    "estado": ""
   },
   {
-   "id": "getonboard:tech-lead-desarrollo-de-software-ia-bc-tecnologia-remote",
-   "fuente": "GetOnBoard",
-   "titulo": "Tech Lead – Desarrollo de Software + IA",
-   "empresa": "BC Tecnología",
-   "url": "https://www.getonbrd.com/jobs/tech-lead-desarrollo-de-software-ia-bc-tecnologia-remote",
-   "ubicacion": "Remote (fully_remote)",
-   "salario": "3.000 - 3.600",
-   "publicado": "2026-12-17",
-   "descripcion": "Buscamos un perfil con sólidos fundamentos de desarrollo de software, experiencia liderando equipos y que se mantenga muy hands-on, participando activamente en diseño, desarrollo, mantención y evolución de sistemas productivos. Experiencia esperada: Desarrollo de software Senior y liderazgo técnico. Desarrollo Full Stack. Sistemas productivos, APIs y servicios web. Buenas prácticas, calidad de código y testing. Uso práctico de IA y agentes aplicados al desarrollo de software. Integración con LLMs, Function Calling y workflows agénticos. Stack de referencia: Lenguajes: Java, Kotlin, Python, Groovy, TypeScript, Swift y Go. Frameworks: Spring, Micronaut y Grails. Nota: No será necesario dominar todo el stack. Se valorarán especialmente los buenos fundamentos técnicos y la capacidad de aprender rápidamente nuevas tecnologías. Valoraremos además habilidades de trabajo colaborativo, comunicación clara para alinear decisiones técnicas con el equipo, pensamiento orientado a la calidad (testing y buenas prácticas), y una mentalidad de mejora continua para evolucionar sistemas en producción y resolver incidentes con foco en impacto. Como Tech Lead en BC Tecnología, seremos responsables de liderar técnicamente al equipo y acompañar a otros desarrolladores, manteniendo un rol activo y muy hands-on. Liderar técnicamente al equipo y acompañar a otros desarrolladores. Diseñar, desarrollar y mantener soluciones Front-end y Back-end. Comprender y evolucionar sistemas existentes en producción. Investigar y resolver errores e incidentes productivos. Desarrollar nuevas funcionalidades, refactorizaciones y pruebas. Utilizar agentes de IA para análisis de código, debugging, desarrollo, testing y documentación. Diseñar soluciones basadas en IA o agentes cuando corresponda. MCP · RAG · Embeddings. Sistemas multiagente. Kubernetes. Microservicios. AWS · GCP · OCI. Machine Learning. Alta transaccionalidad. La modalidad híbrida que ofrecemos, ubicada en Las Condes, permite combinar la flexibilidad del trabajo remoto con la colaboración presencial, facilitando un mejor equilibrio y dinamismo laboral. Trabajarás en un entorno que fomenta la inclusión, el respeto y el desarrollo técnico y profesional, participando en proyectos innovadores con clientes de alto nivel y sectores diversos. 100% teletrabajo. 40 horas semanales con horario flexible. Una semana de guardia aproximadamente cada dos meses. Seguro complementario de salud. Beneficio de salud mental. Cultura de innovación y aprendizaje. Si te interesa liderar con foco en calidad, sistemas productivos y el uso práctico de IA, en BC Tecnología queremos conocerte.",
-   "tags": [],
-   "puntaje": 28,
-   "motivos": [
-    "+2 TypeScript",
-    "+3 Fullstack",
-    "+2 Remoto"
-   ],
-   "idioma": "es",
-   "estado": ""
-  },
-  {
    "id": "getonboard:tech-lead-full-stack-ia-agentica-bc-tecnologia-remote",
    "fuente": "GetOnBoard",
    "titulo": "Tech Lead (Full-Stack)+IA Agéntica",
@@ -641,28 +645,6 @@
     "-2 Híbrido"
    ],
    "idioma": "es",
-   "estado": ""
-  },
-  {
-   "id": "remoteok:1139081",
-   "fuente": "RemoteOK",
-   "titulo": "Senior Frontend Engineer (React",
-   "empresa": "FinStrat Management",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-frontend-engineer-react-finstrat-management-1139081",
-   "ubicacion": "Latin America",
-   "salario": "",
-   "publicado": "2026-12-17",
-   "descripcion": "About FinStrat Management FinStrat Management provides outsourced accounting, finance, and strategic advisory services to startups, venture-backed companies, and investment funds. We are developing FinStrat OS , our proprietary accounting and financial agentic platform designed to provide clients with real-time visibility into their accounting operations, financial performance, and business insights. The Role We are seeking a highly experienced Senior Frontend Engineer with strong React expertise, UI/UX design skills, and experience leveraging AI to build enterprise frontend solutions. The ideal candidate combines strong technical expertise with exceptional design sensibility and has hands-on experience creating dashboard- and chart-heavy user interfaces. You will take ownership of transforming complex financial data and accounting workflows into intuitive, scalable, and visually compelling user experiences. Responsibilities Design, develop, and maintain scalable frontend applications using React and TypeScript. Create intuitive and visually compelling UI/UX for enterprise accounting and financial applications. Build interactive dashboards, chart-heavy interfaces, and financial data visualizations. Leverage AI-powered tools to accelerate design, development, prototyping, and product delivery. Translate complex business requirements into intuitive and functional user experiences. Develop reusable UI components and maintain scalable design systems. Collaborate with backend engineers, data engineers, and finance professionals to integrate financial data and APIs. Optimize frontend performance, accessibility, responsiveness, and usability. Take ownership of frontend development from initial design through production deployment. Job Requirements Technical Qualifications 8+ years of professional experience in frontend engineering or UI/UX-focused software development. Strong hands-on expertise in React, TypeScript, JavaScript, HTML, and CSS. Strong UI/UX design skills with proficiency in Figma or similar design tools. Proven experience building enterprise-grade, dashboard- and chart-heavy applications. Experience with data visualization libraries such as Recharts, D3.js, Chart.js, Highcharts, or similar technologies. Demonstrated experience leveraging AI-assisted tools to build enterprise frontend solutions. Experience with API integration, frontend architecture, state management, and reusable design systems. Strong portfolio demonstrating UI/UX design and frontend development capabilities. Preferred Qualifications Experience developing accounting software, FinTech, ERP, or enterprise SaaS applications. Familiarity with financial reporting, accounting workflows, and financial analytics. Experience with Next.js, Tailwind CSS, and AWS. Experience building interfaces for AI-powered applications and Agentic AI solutions. Experience working in startups or fast-paced product development environments. Soft Skills Strong sense of ownership and accountability. Exceptional attention to detail and visual design sensibility. Excellent analytical, creative, and problem-solving skills. Strong communication and collaboration skills. Self-starter with the ability to work independently. Adaptable to emerging technologies and evolving business requirements. What We Offer Fully remote working environment. Competitive compensation. Opportunity to shape an innovative proprietary accounting platform. Exposure to AI-driven financial technology. Professional growth and continuous learning opportunities. Please mention the word **AMUSING** and tag RNTIuMTU5LjI0Ny41Nw== when applying to show you read the job post completely (#RNTIuMTU5LjI0Ny41Nw==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
-   "tags": [
-    "programming"
-   ],
-   "puntaje": 28,
-   "motivos": [
-    "+3 React",
-    "+2 TypeScript",
-    "+2 Región accesible"
-   ],
-   "idioma": "en",
    "estado": ""
   },
   {
@@ -924,7 +906,7 @@
    "url": "https://www.getonbrd.com/jobs/semi-senior-developer-backend-golang-bilingue-23people-remote",
    "ubicacion": "Remote (remote_local)",
    "salario": "2.300 - 2.500",
-   "publicado": "2026-12-21",
+   "publicado": "2026-12-22",
    "descripcion": "Al menos 1 año de experiencia desarrollando con Golang en ambientes productivos. Más de 2 años de experiencia construyendo APIs RESTful y/o gRPC, idealmente en arquitecturas de microservicios. Más de 1 año de experiencia trabajando con AWS, utilizando al menos uno o dos de los siguientes servicios: IAM, Lambda, EKS, Neptune, DynamoDB o RDS. Experiencia trabajando con Docker. Formación en Ingeniería en Informática o carrera afín. Nivel de inglés B2, para colaborar con equipos internacionales. Trabajarás como desarrollador backend en la implementación de modelos de detección de fraude en tiempo real, utilizando principalmente Golang para construir soluciones de alto rendimiento y baja latencia en entornos AWS. Te integrarás a una nueva iniciativa de Equifax LATAM, colaborando con un equipo internacional de Estados Unidos y contando con el acompañamiento técnico de profesionales senior. Participarás en un entorno dinámico y ágil, donde los modelos de detección de fraude evolucionan constantemente. Por eso, será importante tu capacidad de adaptación, autonomía y rapidez para resolver problemas. Buscamos una persona proactiva, colaborativa y con orientación al negocio, que disfrute trabajar en equipo, aportar soluciones y tenga interés en seguir desarrollándose profesionalmente. Desarrollo con Python. Manejo de bases de datos relacionales, grafos o NoSQL. Infraestructura como código y despliegues con Terraform y/o Helm. Métricas, monitoreo y herramientas de visualización, como DataDog. Desarrollo de pipelines de datos y procesos ETL. Despliegue de modelos de Machine Learning utilizando frameworks como Spark MLlib, TensorFlow o Scikit-learn. Certificaciones de AWS. Seguro complementario : Seguro de salud, vida y dental, para que estés protegido. Curso de inglés : En nuestro programa de formación en el idioma, ofrecemos dos modalidades para adaptarnos a tus necesidades y objetivos, con profesores nativos. Reembolso de certificaciones internacionales : Apoyamos el crecimiento profesional, por lo que te reembolsamos el costo de un examen de certificación internacional que quieras realizar. Bono de vacaciones : Recibe una compensación económica por cada semana de vacaciones que tomes. Aguinaldos en fiestas patrias y Navidad : Un bono en septiembre y en diciembre, para que la pases bien con tu familia. Día libre de cumpleaños : Puedes tomarlo el día previo, el mismo día, o el posterior a tu cumpleaños. Mejora tu espacio de trabajo: Te reembolsamos parte del costo de equipar tu home office para que trabajes cómodo y a gusto. Betterfly: App de bienestar que premia tus hábitos saludables con telemedicina, psicología y nutrición, sin costo.",
    "tags": [],
    "puntaje": 20,
@@ -954,28 +936,6 @@
     "+1 Node",
     "+1 SQL",
     "-3 Stack fuera de foco"
-   ],
-   "idioma": "es",
-   "estado": ""
-  },
-  {
-   "id": "getonboard:desarrollador-a-full-stack-grupo-sud-santiago",
-   "fuente": "GetOnBoard",
-   "titulo": "Desarrollador(a) Full-Stack",
-   "empresa": "GRUPO SUD",
-   "url": "https://www.getonbrd.com/jobs/desarrollador-a-full-stack-grupo-sud-santiago",
-   "ubicacion": "Chile (hybrid)",
-   "salario": "CLP 2.400 - 3.100",
-   "publicado": "2026-12-02",
-   "descripcion": "Título profesional universitario o técnico de nivel superior en informática (Ingeniería Civil Informática, Ejecución en Computación, Analista Programador o afines). Entre 3 y 5 años como desarrollador(a) Full Stack en proyectos en producción. Python: APIs REST con FastAPI (o Flask/Django) y Pydantic, programación asíncrona y diseño por capas. Angular con TypeScript (componentes standalone, servicios, formularios reactivos) y maquetación con Bootstrap o similar. PostgreSQL y SQL escrito a mano: consultas, índices, transacciones y migraciones reversibles. Git, ramas y pull requests en GitHub, y revisión de código propio y de terceros. Pruebas automatizadas: pytest en backend y pruebas unitarias en frontend. Docker y pipelines de CI/CD (GitHub Actions o Jenkins). Integración de APIs de terceros (autenticación, webhooks, manejo de errores y reintentos). Haber integrado al menos un modelo de lenguaje vía API (Gemini, Claude u OpenAI), con manejo de prompts, control de costos y validación de respuestas. Inglés técnico nivel B1 o superior. Trabajo en equipo, pensamiento analítico, orientación al usuario, autonomía y comunicación clara. Reportarás al Líder Técnico, en la Gerencia de Transformación Digital y Operaciones. Desarrollo de nuevos módulos y proyectos (aprox. 55%): construir módulos y mejoras de los sistemas del grupo, desde el diseño técnico hasta producción, respetando la arquitectura común (modelo de datos, permisos por rol y alcance, y auditoría). Integración de desarrollos externos (aprox. 25%): revisar pull requests de proveedores contra criterios de aceptación, probar en QA, resolver la conexión con APIs, sesión y permisos internos, y dejar el código bajo los estándares del área. Soluciones con inteligencia artificial (aprox. 20%): llevar a producción funcionalidades con IA integrando modelos vía API y, junto al Líder Técnico, agentes y herramientas sobre las APIs internas, con control de costos, medición de calidad y confirmación humana para acciones que cambian datos. Preparar tus cambios para despliegue en los pipelines de CI/CD y apoyar el diagnóstico de incidencias en desarrollo, QA y producción. Mantener integraciones con plataformas del grupo como Defontana, Duemint y Unabase. Escribir pruebas automatizadas, trabajar con revisión de código vía pull request y documentar APIs, modelos de datos e integraciones. Aplicar buenas prácticas de seguridad y cumplir la Ley N° 21.719 de protección de datos personales. Integraciones con ERP contables, plataformas de pago o cobranza y facturación electrónica en Latinoamérica. Experiencia en sistemas de gestión empresarial (ERP, CRM, finanzas o tesorería). Modelos de permisos RBAC y sistemas multi-país y multi-sociedad. Azure (App Service, Static Web Apps) y Google Cloud (almacenamiento, BigQuery). Agentes y herramientas sobre APIs (por ejemplo, MCP), RAG con bases vectoriales y evaluación y observabilidad de soluciones con IA. Certificación Azure o Google Cloud, cursos de IA aplicada o metodologías ágiles. Conocimiento de la Ley N° 21.719. Contrato indefinido, jornada completa. Modalidad híbrida en Santiago. Proyectos con alcance regional (Chile, Perú, Colombia y México) e impacto directo en la operación del grupo. Trabajo con IA aplicada en producción y un stack moderno.",
-   "tags": [],
-   "puntaje": 20,
-   "motivos": [
-    "+2 TypeScript",
-    "+3 Fullstack",
-    "+1 SQL",
-    "+1 Contenedores",
-    "-2 Híbrido"
    ],
    "idioma": "es",
    "estado": ""
@@ -1394,6 +1354,26 @@
    "estado": ""
   },
   {
+   "id": "remoteok:1139369",
+   "fuente": "RemoteOK",
+   "titulo": "Frontend Engineer",
+   "empresa": "Airalo",
+   "url": "https://remoteOK.com/remote-jobs/remote-frontend-engineer-airalo-1139369",
+   "ubicacion": "UK Only",
+   "salario": "USD 72.400 - 108.600/año",
+   "publicado": "2026-12-21",
+   "descripcion": "Help Us Build The Future of Travel At Airalo, we're making it easier for people to stay connected wherever they travel. As the world's first eSIM store, we help millions of travelers access affordable mobile data in 200+ countries and regions around the world. Today, we're a team of 400+ people across 60+ countries, building a product used by travelers every day. We've grown quickly, but we've worked hard to keep what matters: trust, ownership, and the freedom for people to do great work without unnecessary layers or bureaucracy. We're fully remote by design, genuinely global, and united by a shared mission to make travel simpler for everyone. Your Next Destination Location: Remote, anywhere in Spain or the UK. Contract: Spain: Full-time, permanent contrato indefinido via Deel (our employer of record in Spain) UK: Full-time, permanent Benefits: Learn more about our benefits here in this link - https://airalo-public.notion.site/Benefits-25396a97ffca81fb9bc1f0be479f1be3?pvs=74 Â Languages: English is our main working language day to day, so you'll need to be comfortable communicating in it both in meetings and async. Curious what it's actually like to work at Airalo? We've put together a guide for each of the hubs we hire from most, covering our benefits, remote culture, employment setup, and what our team values most: Life at Airalo Â· EspaÃ±a : https://airalo-public.notion.site/life-at-airalo-espana Life at Airalo Â· United Kingdom : https://airalo-public.notion.site/life-at-airalo-united-kingdom We are looking for a proactive Frontend Engineer to join our expert team in evolving our core platform. You will focus on building high-quality, scalable components and delivering seamless user experiences that help connect travelers worldwide. We value developers who are detail-oriented, collaborative, and passionate about writing clean, maintainable code in a fast-paced environment. What You'll Do: Feature Development: Build and maintain high-quality software components and scalable features based on product specifications. Performance & SEO: Optimize user interaction and improve SEO to ensure a fast, responsive, and seamless single-page application (SPA). Code Quality: Apply unit testing, SOLID principles, and clean code practices to ensure the long-term health of the codebase. Collaboration: Work closely with cross-functional teams (Product, Design, and Backend) to estimate tasks, provide progress updates, and troubleshoot technical issues. Implementation: Translate business requirements into elegant frontend code using modern build pipelines and tools. Does This Sound Like You: 3â5 years of professional frontend experience with strong proficiency in JavaScript and CSS . 2+ years of hands-on experience building SPAs using VueJS . Good understanding of OOP , SOLID principles, and common design patterns. Solid experience working with RESTful services , Git , and containerization tools like Docker . AI Proficiency: Ability to effectively use AI tools during technical tasks; we value engineers who know how to prompt, validate, and iterate with AI to build better software faster Experience writing automated tests (unit/integration) and a strong eye for responsive, cross-browser compatible design . Familiarity with Agile methodologies and working in a sprint-based environment. Fluent English with the ability to communicate technical concepts clearly to both technical and non-technical teammates. Â Bonus: Knowledge ofÂ UI/UX best practices and experience with A/B testing . Experience in TravelTech , eSIM , or GSMA technologies. Familiarity with cloud application architectures (AWS/GCP). If you are interested in this position, please apply via the link. Why People Join Us ðªð¸ Why people join us in Spain We started Airalo to make staying connected effortless, wherever you are in the world. Today, millions of travelers rely on our eSIMs, and many of the people building the product were customers first. Our team is united by a shared ",
+   "tags": [
+    "programming"
+   ],
+   "puntaje": 8,
+   "motivos": [
+    "+2 Remoto"
+   ],
+   "idioma": "en",
+   "estado": ""
+  },
+  {
    "id": "getonboard:desarrollador-senior-node-js-bc-tecnologia-santiago",
    "fuente": "GetOnBoard",
    "titulo": "Desarrollador Senior Node.js",
@@ -1451,6 +1431,26 @@
    "estado": ""
   },
   {
+   "id": "remoteok:1139343",
+   "fuente": "RemoteOK",
+   "titulo": "Senior Manager, Software Engineering",
+   "empresa": "Freenome",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-manager-software-engineering-freenome-1139343",
+   "ubicacion": "Worldwide",
+   "salario": "",
+   "publicado": "2026-12-21",
+   "descripcion": "About this opportunity: As a Senior Manager, Software Engineering you will join our team to build and manage a team developing Freenomeâs engineering software platform that is part of our diagnostic products. You will partner cross-functionally with our product, regulatory, quality and science teams to lead the development of our platform and contribute to the success of Engineering and Freenome as a whole. This high-impact role will have ownership for key engineering elements for our diagnostic tests changing the landscape on early cancer detection. The role reports to the Vice President, Engineering. This role will be a remote role. What youâll do: Lead a team of software engineers through clear priorities and hands-on management to enable focused execution in alignment with company objectives. Develop the team, building technical capabilities and coaching for high-performance proficiency. Member of the software engineering leadership team, partnering to establish establish unified principles for software development at Freenome. Evaluate the team's performance, utilizing Freenome talent programs and engineering leveling matrices. Elevate team performance, charting out personal growth plans for direct reports in alignment with Freenome and engineering needs. Work with Technical Project Managers and Product Managers to ensure the high-quality delivery and success of software systems. Help drive the vision and strategy of Freenome's technical roadmap with a focus on improving all of Engineeringâs culture and execution. Assure the availability, scalability, and performance of application software delivered by your team. Build out the team's feature and product roadmap in support of the Freenomeâs long-term milestones. Set the technical direction and review results from engineers. Aid in the translation of business needs into technical requirements and actions for engineering sprints. Must haves: BS, MS or Ph.D. in Computer Science, Engineering or a related field; or equivalent training, fellowship, or equivalent work experience. 8+ years of progressive experience in software development, with a track record of building and deploying scalable solutions in the cloud. 4+ years of experience building, leading, and developing high-performance engineering teams. Passion for getting in the trenches, leading by example, and influencing engineering excellence across the department. Experience leading Agile sprint planning. Demonstrated experience with project management, prioritization, and resource planning. A demonstrated ability to structure, grow, and optimize a team for execution, including attracting top tier talent and filling out gaps in the existing team quickly to accommodate growth. Exceptional executive communication skills, with a proven ability to distill complex data into clear, concise, and impactful insights to facilitate high-velocity, informed decision making. Experience with LIMS systems and collaboration with clinical labs. Nice to haves: Experience in risk management and resource planning, particularly in startup environments. Experience with Python, Kubernetes, Java, and cloud providers (GCP, Azure). Scrum Lead experience. Exposure to âbig dataâ, especially biological and clinical data. Experience in biotechnology, bioinformatics, machine learning or a similar field. Experience partnering with scientists and researchers to build infrastructure that supports experimentation. Benefits and additional information: The US target range of our base salary rate for new hires is $201,450.00 - $286,650.00. Â You will also be eligible to receive equity, cash bonuses, and a full range of medical, financial, and other benefits depending on the position offered.Â Please note that individual total compensation for this position will be determined at the Companyâs sole discretion and may vary based on several factors, including but not limited to, location, skill level, years and depth of relevant experience, and ed",
+   "tags": [
+    "programming"
+   ],
+   "puntaje": 8,
+   "motivos": [
+    "+2 Remoto"
+   ],
+   "idioma": "en",
+   "estado": ""
+  },
+  {
    "id": "getonboard:senior-product-engineer-kudert-remote",
    "fuente": "GetOnBoard",
    "titulo": "Senior Product Engineer",
@@ -1496,7 +1496,7 @@
    "ubicacion": "US Only",
    "salario": "",
    "publicado": "2026-12-20",
-   "descripcion": "We are looking for a Senior Software Engineer to become part of our storage management plane team. The management plane is a web-based application crafted to provide our storage customers the capabilities to handle and supervise our distributed storage infrastructure. Our team is continually dedicated to acquiring and implementing ground breaking technologies to overcome obstacles and innovate solutions for improving our ability to handle large clusters of machines efficiently. What You Will Be Doing: Maintain and develop Kubernetes operators and our Container Storage Interface (CSI) plugin. Develop a web-based solution that manages, operates and monitors our distributed storage. Work closely with other teams to define and implement new APIs. What We Need to See: B.Sc., M.Sc. or Ph.D. in Computer Science, or related discipline, or equivalent experience. 8+ years of experience in web development ( both client and server ) Proven experience with Kubernetes (K8s), including developing or maintaining operators and/or CSI plugins. Experience scripting with Python, Bash or similar. Experience with nodejs is a must At least 5 years of experience working in a Linux OS environment Youâre smart and a quick learner You do what it takes to get the job done Passionate about coding and big challenges Ways to stand out from the crowd: NodeJS for the server side: dominant modules are async & express . Kafka, MongoDB, K8s JavaScript frameworks: React, jQuery, c3j HTML5, CSS3, Bootstrap and Websockets; Scripting ( Python and Bash) as well as Git and Linux NVIDIA has continuously reinvented itself over two decades. NVIDIAâs invention of the GPU in 1999 sparked the growth of the PC gaming market, redefined modern computer graphics, and revolutionized parallel computing. More recently, GPU deep learning ignited modern AI â the next era of computing â with the GPU acting as the brain of computers, robots, and self-driving cars that can perceive and understand the world. This is our lifeâs work â to amplify human imagination and intelligence. With highly competitive salaries and a comprehensive benefits package, NVIDIA is widely considered to be one of the technology worldâs most desirable employers. We have some of the most brilliant and talented people in the world working for us and, due to extraordinary growth, our elite engineering teams are fast-growing fast. If you're a creative and autonomous manager with a sincere real passion for technology, we want to hear from you. Your base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary ranges for this position are: 187,500 USD â 364,000 USD for Level 4; and 232,500 USD â 442,000 USD for Level 5. You will also be eligible for equity and benefits . Applications for this job will be accepted at least until December 19, 2026. This posting is for an existing vacancy.Â NVIDIA uses AI tools in its recruiting processes. NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law. Please mention the word **REVIVAL** and tag RNTIuMTU5LjI0Ny41Nw== when applying to show you read the job post completely (#RNTIuMTU5LjI0Ny41Nw==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "descripcion": "We are looking for a Senior Software Engineer to become part of our storage management plane team. The management plane is a web-based application crafted to provide our storage customers the capabilities to handle and supervise our distributed storage infrastructure. Our team is continually dedicated to acquiring and implementing ground breaking technologies to overcome obstacles and innovate solutions for improving our ability to handle large clusters of machines efficiently. What You Will Be Doing: Maintain and develop Kubernetes operators and our Container Storage Interface (CSI) plugin. Develop a web-based solution that manages, operates and monitors our distributed storage. Work closely with other teams to define and implement new APIs. What We Need to See: B.Sc., M.Sc. or Ph.D. in Computer Science, or related discipline, or equivalent experience. 8+ years of experience in web development ( both client and server ) Proven experience with Kubernetes (K8s), including developing or maintaining operators and/or CSI plugins. Experience scripting with Python, Bash or similar. Experience with nodejs is a must At least 5 years of experience working in a Linux OS environment Youâre smart and a quick learner You do what it takes to get the job done Passionate about coding and big challenges Ways to stand out from the crowd: NodeJS for the server side: dominant modules are async & express . Kafka, MongoDB, K8s JavaScript frameworks: React, jQuery, c3j HTML5, CSS3, Bootstrap and Websockets; Scripting ( Python and Bash) as well as Git and Linux NVIDIA has continuously reinvented itself over two decades. NVIDIAâs invention of the GPU in 1999 sparked the growth of the PC gaming market, redefined modern computer graphics, and revolutionized parallel computing. More recently, GPU deep learning ignited modern AI â the next era of computing â with the GPU acting as the brain of computers, robots, and self-driving cars that can perceive and understand the world. This is our lifeâs work â to amplify human imagination and intelligence. With highly competitive salaries and a comprehensive benefits package, NVIDIA is widely considered to be one of the technology worldâs most desirable employers. We have some of the most brilliant and talented people in the world working for us and, due to extraordinary growth, our elite engineering teams are fast-growing fast. If you're a creative and autonomous manager with a sincere real passion for technology, we want to hear from you. Your base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary ranges for this position are: 187,500 USD â 364,000 USD for Level 4; and 232,500 USD â 442,000 USD for Level 5. You will also be eligible for equity and benefits . Applications for this job will be accepted at least until December 19, 2026. This posting is for an existing vacancy.Â NVIDIA uses AI tools in its recruiting processes. NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law. Please mention the word **REVIVAL** and tag RMjAuNTcuMTk4LjE3NQ== when applying to show you read the job post completely (#RMjAuNTcuMTk4LjE3NQ==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
    "tags": [
     "programming"
    ],
@@ -1529,24 +1529,6 @@
     "-2 Híbrido"
    ],
    "idioma": "es",
-   "estado": ""
-  },
-  {
-   "id": "getonboard:senior-msp-engineer-l3-pacific-cloud-cyber-remote",
-   "fuente": "GetOnBoard",
-   "titulo": "Senior Msp Engineer (L3)",
-   "empresa": "Pacific Cloud Cyber",
-   "url": "https://www.getonbrd.com/jobs/senior-msp-engineer-l3-pacific-cloud-cyber-remote",
-   "ubicacion": "Remote (remote_local)",
-   "salario": "2.500 - 3.300",
-   "publicado": "2026-12-15",
-   "descripcion": "REQUIRED Deep, broad experience resolving complex issues in an MSP or multi-client environment Advanced networking expertise (firewalls, VLANs, routing, VPN, DNS, SASE/SD-WAN) Advanced Microsoft 365 and identity experience (Entra ID, Intune, Exchange, Conditional Access) Hands-on experience with modern identity platforms (Okta, Beyond Identity, or similar) Strong endpoint security experience (EDR, application control, hardening) Multi-platform device management experience (Windows, macOS, mobile) Solid understanding of compliance and GRC tooling (Vanta, Drata, or equivalent) Scripting and automation experience (PowerShell preferred) Excellent troubleshooting and root-cause analysis under pressure Strong communication skills with technical and non-technical audiences A deep desire to deliver an exceptional client experience TECHNICAL ESCALATION Serve as the final escalation point for the service desk on complex and high-impact issues Diagnose and resolve advanced problems across networking, identity, endpoint security, device management, and cloud Lead root-cause analysis and permanent fixes for recurring or systemic issues Own major incidents end to end, coordinating resources and communication until resolution Make sound technical decisions quickly during outages and high-pressure situations COMPLEX PROJECT & ARCHITECTURE WORK Design and implement complex solutions across client environments Lead the most technically demanding projects and migrations Review and improve client architecture for reliability, performance, and security Set and enforce technical standards and configuration baselines CUSTOMER EXPERIENCE Deliver a high-quality, professional, and consultative client experience Communicate clearly with stakeholders during complex issues and changes Act as a trusted senior technical advisor for clients and internal teams Ensure minimal disruption to client operations during high-impact work USE OF TICKETING/PROJECT SYSTEMS Accurately log all time, notes, and work performed in Pylon (ticketing system of record) Track project deliverables and tasks in Linear Capture root-cause findings and resolutions so they become reusable knowledge Ensure all deliverables are properly recorded and transitioned PLATFORM EXPERTISE Operate at an expert level across the MSSP toolstack, including: Ticketing/PSA: Pylon (system of record), HaloPSA (contracts and billing) Endpoint security: CrowdStrike with Flight Control (multi-tenant), ThreatLocker, Senteon Identity: Okta, Beyond Identity, Keeper Network: Cato Networks, FortiGate, Island Enterprise Browser Device management: NinjaOne, Addigy, Intune, Apple Business Manager Compliance/GRC: Vanta, Drata Identify and drive improvements to tooling, standards, and automation Partner with the Automation Engineer to eliminate recurring manual work Hands-on experience with tools in our stack (CrowdStrike, ThreatLocker, Okta, Beyond Identity, Cato Networks, NinjaOne, Addigy, Pylon) Experience leading major incidents and complex migrations Certifications such as: Microsoft role-based certs (e.g., AZ-104, AZ-305, MS-102) Networking (CCNA or vendor-specific firewall certifications) Identity/IAM certifications (Okta or similar) ITIL/ITSM Experience contributing to automation and standardization initiatives Experience or strong interest in LLM-based projects, including evaluating and integrating AI solutions like automation, data analysis, knowledge retrieval, and conversational systems in business or technical settings.",
-   "tags": [],
-   "puntaje": 8,
-   "motivos": [
-    "+2 Remoto"
-   ],
-   "idioma": "en",
    "estado": ""
   },
   {
