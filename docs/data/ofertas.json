@@ -1,6 +1,6 @@
 {
- "corrida": "2026-12-22T17:52:50Z",
- "total": 72,
+ "corrida": "2026-12-23T17:46:56Z",
+ "total": 70,
  "ofertas": [
   {
    "id": "remotive:2091138",
@@ -40,15 +40,15 @@
    "estado": ""
   },
   {
-   "id": "getonboard:desarrollador-a-full-stack-next-js-node-js-ia-agentica-witi-remote",
+   "id": "getonboard:desarrollador-a-full-stack-next-js-node-js-ia-agentica-witi-remote-87fb",
    "fuente": "GetOnBoard",
    "titulo": "Desarrollador/a Full-Stack (Next.JS · Node.js · IA Agéntica)",
    "empresa": "WiTi",
-   "url": "https://www.getonbrd.com/jobs/desarrollador-a-full-stack-next-js-node-js-ia-agentica-witi-remote",
+   "url": "https://www.getonbrd.com/jobs/desarrollador-a-full-stack-next-js-node-js-ia-agentica-witi-remote-87fb",
    "ubicacion": "Remote (remote_local)",
    "salario": "",
-   "publicado": "2026-12-18",
-   "descripcion": "5 o más años de experiencia en desarrollo Full Stack. Experiencia sólida con React, Next.js y TypeScript en producción. Experiencia desarrollando backend con Node.js (servicios y APIs). Experiencia usando agentes de IA en tu flujo de desarrollo (Claude Code, Cursor, GitHub Copilot en modo agente u otros). Comunicación clara, autonomía y trabajo en equipo. Residir en Latinoamérica. Desarrollar funcionalidades web de punta a punta con React, Next.js y TypeScript. Construir y mantener servicios y APIs en Node.js. Usar agentes de IA para acelerar el desarrollo (código, pruebas, revisión y documentación). Proponer y aplicar workflows agénticos en el trabajo del equipo. Tomar tareas con autonomía: análisis, implementación, pruebas y despliegue. Velar por la calidad, el rendimiento y las buenas prácticas del código. Comunicar avances y decisiones técnicas con claridad al equipo y al negocio. Experiencia construyendo agentes de IA (APIs de LLM, tool calling, frameworks de agentes). NestJS o Express. Bases de datos PostgreSQL o MongoDB. Cloud AWS o GCP. Experiencia en retail o e-commerce. Inglés. Plan de carrera personalizado. Certificaciones. Cursos de idiomas. Modalidad 100% remota desde Latinoamérica. Inicio a principios de enero de 2027.",
+   "publicado": "2026-12-22",
+   "descripcion": "4 o más años de experiencia en desarrollo Full Stack. Experiencia sólida con React, Next.js y TypeScript en producción. Experiencia desarrollando backend con Node.js (servicios y APIs). Uso estructurado de agentes de IA en tu flujo de desarrollo (Claude Code, Cursor, GitHub Copilot en modo agente u otros), no solo vibe coding, con bases para armar un entorno (harness) para ellos. Comunicación clara, autonomía y trabajo en equipo. Residir en Santiago o alrededores, con disponibilidad para asistir a reuniones presenciales ocasionales en las oficinas del cliente en Santiago (el traslado es por cuenta propia). Desarrollar funcionalidades web de punta a punta con React, Next.js y TypeScript. Construir y mantener servicios y APIs en Node.js (NestJS). Trabajar con agentes de IA de forma estructurada, no solo vibe coding: definir contexto, reglas, herramientas y validaciones para que trabajen bien (harness). Proponer y aplicar workflows agénticos en el trabajo del equipo. Escribir pruebas unitarias y e2e y aplicar patrones de diseño. Tomar tareas con autonomía: análisis, implementación, pruebas y despliegue. Comunicar avances y decisiones técnicas con claridad al equipo y al negocio. NestJS. Pruebas unitarias y e2e. Storybook y Tailwind CSS. Patrones de diseño. AWS con Terraform (plus). Experiencia construyendo agentes de IA. Bases de datos PostgreSQL o MongoDB. Experiencia en e-commerce, idealmente con VTEX. Inglés técnico de lectura y escritura. Plan de carrera personalizado. Certificaciones. Cursos de idiomas. Inicio a principios de enero de 2027.",
    "tags": [],
    "puntaje": 60,
    "motivos": [
@@ -106,29 +106,6 @@
     "+2 Remoto"
    ],
    "idioma": "es",
-   "estado": ""
-  },
-  {
-   "id": "getonboard:full-stack-developer-blueworks-crm-remote",
-   "fuente": "GetOnBoard",
-   "titulo": "Full-Stack Developer",
-   "empresa": "Blueworks CRM",
-   "url": "https://www.getonbrd.com/jobs/full-stack-developer-blueworks-crm-remote",
-   "ubicacion": "Remote (remote_local)",
-   "salario": "1.200 - 1.800",
-   "publicado": "2026-11-16",
-   "descripcion": "ENGLISH C1+ Proactive, communicative and comfortable with feedback Strong with our stack (React/Node/TypeScript/Postgres) AI-native: you use Cursor / Claude Code / etc, but you read, understand code you ship Experience working in similar setup Good English communication Details: Full-time only: this is not a part-time or freelance gig, we want someone fully committed Remote, long-term role with room to grow into a lead position as the team expands Fixed pay + Bonus (based on daily assessment of work, all factors) AI agent UX flows: smooth out and improve core user flows Internal CRM: build our own tool for client follow-ups Security: audit and harden the app (multi-tenant isolation, auth, webhooks) Sentry Coralogix Performance: make the app faster and more efficient Offline mode, big one: techs must be able to work in the field without signal Advanced statistics: big reporting/analytics upgrade of all users Affiliate CRM Plus ongoing smaller features and fixes Fixed pay + Bonus (based on daily assessment of work, all factors) Guaranteed salary growth + bonuses growth Potential Relocation to US",
-   "tags": [],
-   "puntaje": 48,
-   "motivos": [
-    "+3 React",
-    "+2 TypeScript",
-    "+3 Fullstack",
-    "+1 Node",
-    "+1 SQL",
-    "+2 Remoto"
-   ],
-   "idioma": "en",
    "estado": ""
   },
   {
@@ -190,27 +167,26 @@
    "estado": ""
   },
   {
-   "id": "remoteok:1139236",
-   "fuente": "RemoteOK",
-   "titulo": "Senior Full Stack Software Engineer (C#/.NET and Angular)",
-   "empresa": "Motorola Solutions",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-c-net-and-angular-motorola-solutions-1139236",
-   "ubicacion": "Latin America",
+   "id": "getonboard:desarrollador-backend-cloud-lisit-remote",
+   "fuente": "GetOnBoard",
+   "titulo": "Desarrollador Back-end / Cloud",
+   "empresa": "Lisit",
+   "url": "https://www.getonbrd.com/jobs/desarrollador-backend-cloud-lisit-remote",
+   "ubicacion": "Remote (fully_remote)",
    "salario": "",
-   "publicado": "2026-12-18",
-   "descripcion": "Company Overview At Motorola Solutions, we believe that everything starts with our people. Weâre a global close-knit community, united by the relentless pursuit to help keep people safer everywhere. We build and connect technologies to help protect people, property and places. Our solutions foster the collaboration thatâs critical for safer communities, safer schools, safer hospitals, safer businesses, and ultimately, safer nations. Connect with a career that matters, and help us build a safer future. Department Overview Welcome to Motorola Solutions. You'll join the CC Insights team as the product moves from pilot to general availability. The team is remote and spread across the US, South Africa, Brazil and India. We build a unified reporting application that combines several analytics products into one AI-assisted experience. Its core is an AI Chat that lets public safety customers query operational data (CAD, 911 call records, evidence management and more) in natural language and turn the answers into custom dashboard widgets. It runs on an internal Data Platform (Databricks and Azure Synapse) with embedded Power BI. Job Description We're looking for two Senior Full Stack Engineers to build features end to end across our Angular frontend, .NET backend and data layer. A large part of our roadmap is the AI Chat, so you'll also work on LLM-powered features: grounding the model in our data, tool calling, accuracy and explainability. You'll work closely with our Data Engineers, our SDET and the other Full Stack Engineers who build the AI Chat. LLM experience isn't required. If you're a strong full stack engineer who is curious about AI and wants to grow in it, we'd like to hear from you. Key Responsibilities Full stack features: Design, build and ship features across an Angular (NgRx) frontend and .NET REST APIs, from UI to database. AI Chat: Extend our natural-language-to-SQL assistant: prompt and system-instruction tuning, schema/ontology grounding, retrieval (RAG), tool/function calling, multi-domain query routing, and conversational refinement of AI-generated charts and widgets. Explainability and trust: Build features that show users how an answer was derived and which data sources were used. Data access and tenancy: Work with Entity Framework Core and SQL Server in a multi-tenant architecture, query Synapse, and make sure tenant isolation and row-level security are respected (including in AI-generated answers). Analytics UI: Build data-rich interfaces, including data grids, charts and embedded Power BI reports. Quality: Write unit and integration tests as part of normal development, and work with the SDET on API, UI and AI regression coverage. Delivery and operations: Use GitHub Actions CI/CD, add structured logging and tracing, and help diagnose production issues. Engineering practice: Take part in design discussions, give constructive code reviews and use AI-assisted development tools effectively. Basic Requirements Bachelor's degree in Computer Science, Computer Engineering or a related field. 5+ years of professional software engineering experience in full stack web application development. Backend: Strong C# and modern .NET ( ASP.NET Core): RESTful APIs, dependency injection, layered/interface-driven design. Frontend: Strong Angular and TypeScript (2+ years of modern Angular), component design, RxJS, and state management with NgRx or a similar pattern. Database: SQL Server and Entity Framework Core: relational schema design and query optimisation. Testing: Writing automated unit and integration tests as a routine part of development. DevOps: Git, pull-request-based workflows and CI/CD pipelines (GitHub Actions or Azure DevOps). Daily use of AI-assisted development tools (e.g. GitHub Copilot, Claude Code, Cursor) as part of your workflow. Advanced (C1) English, written and spoken, for working with globally distributed teams. Travel Requirements None Relocation Provided None Position Type Experienced Referral Paymen",
-   "tags": [
-    "programming"
-   ],
+   "publicado": "2026-12-22",
+   "descripcion": "Formación en Ingeniería Informática, Ingeniería en Sistemas o carrera afín. Idealmente, al menos 5 años de experiencia en desarrollo Backend o Full Stack. Experiencia con Node.js y TypeScript. Experiencia con Next.js. Manejo de PostgreSQL y SQL. Experiencia en desarrollo e integración de APIs REST. Conocimientos de Payload CMS o gestores de contenido similares. Experiencia con AWS o infraestructura cloud. Conocimientos de Linux, Nginx y Git. Experiencia en procesos de migración de información. Conocimientos de Python. Desarrollo de servicios Backend y APIs. Implementación y configuración de Payload CMS. Administración y optimización de bases de datos PostgreSQL. Migración de información, contenidos y documentos. Implementación de buscadores e indexación de documentos PDF. Desarrollo de procesos de extracción de texto y reconocimiento óptico de caracteres (OCR). Configuración de infraestructura y despliegue en la nube. Implementación de mecanismos de seguridad y respaldo. Documentación técnica y resolución de incidencias. Experiencia con OCR, Tesseract y OCRmyPDF. Procesamiento e indexación de documentos PDF. Búsqueda de texto completo en PostgreSQL. Experiencia con CI/CD. Conocimientos de seguridad de aplicaciones web. Experiencia en proyectos del sector público. Duración: 10 semanas. Dedicación: 111 HH totales durante el proyecto. Modalidad: por confirmar, con posibilidad de trabajo remoto. Incorporación: sujeta a adjudicación del proyecto.",
+   "tags": [],
    "puntaje": 48,
    "motivos": [
-    "+4 .NET / C#",
+    "+3 Next.js",
+    "+2 TypeScript",
     "+3 Fullstack",
-    "+1 Azure",
-    "+2 Remoto",
-    "+2 Región accesible"
+    "+1 Node",
+    "+1 SQL",
+    "+2 Remoto"
    ],
-   "idioma": "en",
+   "idioma": "es",
    "estado": ""
   },
   {
@@ -370,30 +346,6 @@
    "estado": ""
   },
   {
-   "id": "getonboard:desarrollador-full-stack-bc-tecnologia-santiago-b211",
-   "fuente": "GetOnBoard",
-   "titulo": "Full-Stack Semi Senior – Node.js / TypeScript / React / IA",
-   "empresa": "BC Tecnología",
-   "url": "https://www.getonbrd.com/jobs/desarrollador-full-stack-bc-tecnologia-santiago-b211",
-   "ubicacion": "Chile (hybrid)",
-   "salario": "CLP 2.000 - 2.000",
-   "publicado": "2026-11-13",
-   "descripcion": "Formación técnica o profesional en Informática, Ingeniería de Software o carrera afín. Experiencia mínima de 2 años en desarrollo de software . Conocimientos sólidos en Node.js, TypeScript, React y bases de datos SQL . Experiencia desarrollando APIs REST e integraciones con servicios externos. Conocimientos en Inteligencia Artificial aplicada al desarrollo de software , incluyendo herramientas de IA generativa y asistentes de programación. Experiencia con pruebas unitarias, principios SOLID, Clean Code y análisis estático. Conocimientos de autenticación y seguridad mediante OAuth2, JWT y API Keys. Experiencia utilizando servicios Cloud, CI/CD y buenas prácticas OWASP. Experiencia trabajando con metodologías ágiles. Desarrollar nuevas funcionalidades y servicios tanto en frontend como backend. Participar en decisiones técnicas, diseño de soluciones y propuestas de mejora. Realizar revisión de código, pruebas unitarias y análisis estático. Resolver incidencias, bugs, deuda técnica y realizar refactorizaciones. Desarrollar soluciones utilizando Node.js, TypeScript, React y bases de datos SQL. Implementar integraciones mediante APIs REST, SDKs y Webhooks. Aplicar herramientas de Inteligencia Artificial para apoyar el desarrollo, automatización y optimización de procesos. Colaborar con el equipo bajo metodologías ágiles. Promover buenas prácticas de desarrollo, seguridad y documentación. NestJS. Arquitectura hexagonal, BFF y microservicios. Kubernetes y API Gateway. Arquitecturas basadas en eventos y automatizaciones. Azure Service Bus, Key Vault y App Services. Integraciones complejas con proveedores externos. Contrato Indefinido",
-   "tags": [],
-   "puntaje": 36,
-   "motivos": [
-    "+3 React",
-    "+2 TypeScript",
-    "+3 Fullstack",
-    "+1 Node",
-    "+1 SQL",
-    "+1 Contenedores",
-    "-2 Híbrido"
-   ],
-   "idioma": "es",
-   "estado": ""
-  },
-  {
    "id": "getonboard:desarrollador-a-full-stack-boosmap-ciudad-de-mexico",
    "fuente": "GetOnBoard",
    "titulo": "Desarrollador/a Full-Stack",
@@ -480,6 +432,28 @@
     "+3 Fullstack",
     "+1 SQL",
     "+1 Contenedores",
+    "-2 Híbrido"
+   ],
+   "idioma": "es",
+   "estado": ""
+  },
+  {
+   "id": "getonboard:desarrollador-a-frontend-react-performance-dsac-chile-buenos-aires",
+   "fuente": "GetOnBoard",
+   "titulo": "Desarrollador/a Front-end React (Performance)",
+   "empresa": "DSAC Chile",
+   "url": "https://www.getonbrd.com/jobs/desarrollador-a-frontend-react-performance-dsac-chile-buenos-aires",
+   "ubicacion": "Argentina (hybrid)",
+   "salario": "",
+   "publicado": "2026-12-23",
+   "descripcion": "Buscamos una persona con experiencia sólida en desarrollo frontend, capaz de construir interfaces con foco en performance, mantenibilidad y buenas prácticas. Experiencia sólida en desarrollo frontend con React y TypeScript en proyectos productivos. Dominio de JavaScript moderno, HTML y CSS . Consumo de APIs REST y trabajo con Git . Valoramos especialmente el pensamiento orientado a resultados: medir, detectar cuellos de botella y proponer mejoras que se traduzcan en mejores tiempos de carga y métricas de experiencia. También esperamos comunicación efectiva para coordinar con diseño, backend y producto, y responsabilidad en la calidad del código a través de revisiones y estándares compartidos. Te sumarás a un proyecto de ecommerce de largo plazo para Cencosud y tendrás foco en mejorar la experiencia de compra en interfaces web de alto tráfico. Desarrollar y mantener componentes y vistas en React y TypeScript . Mejorar el rendimiento del sitio: tiempos de carga, renderizado y Core Web Vitals . Trabajar junto a diseño, backend y producto para llevar funcionalidades a producción. Participar en revisiones de código y proponer buenas prácticas. Buscamos que tu aporte impacte directamente en la performance percibida por el usuario y en la calidad del producto. Experiencia optimizando performance web (Lighthouse, Core Web Vitals, code splitting , lazy loading ). Next.js o renderizado del lado del servidor. Experiencia en ecommerce, NestJS o SEO técnico. Con esto, te será más fácil contribuir a mejoras de rendimiento, escalabilidad y calidad técnica en el ciclo de producto. Modalidad: híbrida en Buenos Aires . Contrato: prestación de servicios con DSAC . Pago: en USD . Jornada: full time. Si te interesa trabajar en un ecommerce de largo plazo para Cencosud y enfocarte en performance, esta es una gran oportunidad para aportar calidad y velocidad a la experiencia de compra.",
+   "tags": [],
+   "puntaje": 32,
+   "motivos": [
+    "+3 Next.js",
+    "+3 React",
+    "+2 TypeScript",
+    "+2 Región accesible",
     "-2 Híbrido"
    ],
    "idioma": "es",
@@ -906,7 +880,7 @@
    "url": "https://www.getonbrd.com/jobs/semi-senior-developer-backend-golang-bilingue-23people-remote",
    "ubicacion": "Remote (remote_local)",
    "salario": "2.300 - 2.500",
-   "publicado": "2026-12-22",
+   "publicado": "2026-12-23",
    "descripcion": "Al menos 1 año de experiencia desarrollando con Golang en ambientes productivos. Más de 2 años de experiencia construyendo APIs RESTful y/o gRPC, idealmente en arquitecturas de microservicios. Más de 1 año de experiencia trabajando con AWS, utilizando al menos uno o dos de los siguientes servicios: IAM, Lambda, EKS, Neptune, DynamoDB o RDS. Experiencia trabajando con Docker. Formación en Ingeniería en Informática o carrera afín. Nivel de inglés B2, para colaborar con equipos internacionales. Trabajarás como desarrollador backend en la implementación de modelos de detección de fraude en tiempo real, utilizando principalmente Golang para construir soluciones de alto rendimiento y baja latencia en entornos AWS. Te integrarás a una nueva iniciativa de Equifax LATAM, colaborando con un equipo internacional de Estados Unidos y contando con el acompañamiento técnico de profesionales senior. Participarás en un entorno dinámico y ágil, donde los modelos de detección de fraude evolucionan constantemente. Por eso, será importante tu capacidad de adaptación, autonomía y rapidez para resolver problemas. Buscamos una persona proactiva, colaborativa y con orientación al negocio, que disfrute trabajar en equipo, aportar soluciones y tenga interés en seguir desarrollándose profesionalmente. Desarrollo con Python. Manejo de bases de datos relacionales, grafos o NoSQL. Infraestructura como código y despliegues con Terraform y/o Helm. Métricas, monitoreo y herramientas de visualización, como DataDog. Desarrollo de pipelines de datos y procesos ETL. Despliegue de modelos de Machine Learning utilizando frameworks como Spark MLlib, TensorFlow o Scikit-learn. Certificaciones de AWS. Seguro complementario : Seguro de salud, vida y dental, para que estés protegido. Curso de inglés : En nuestro programa de formación en el idioma, ofrecemos dos modalidades para adaptarnos a tus necesidades y objetivos, con profesores nativos. Reembolso de certificaciones internacionales : Apoyamos el crecimiento profesional, por lo que te reembolsamos el costo de un examen de certificación internacional que quieras realizar. Bono de vacaciones : Recibe una compensación económica por cada semana de vacaciones que tomes. Aguinaldos en fiestas patrias y Navidad : Un bono en septiembre y en diciembre, para que la pases bien con tu familia. Día libre de cumpleaños : Puedes tomarlo el día previo, el mismo día, o el posterior a tu cumpleaños. Mejora tu espacio de trabajo: Te reembolsamos parte del costo de equipar tu home office para que trabajes cómodo y a gusto. Betterfly: App de bienestar que premia tus hábitos saludables con telemedicina, psicología y nutrición, sin costo.",
    "tags": [],
    "puntaje": 20,
@@ -938,38 +912,6 @@
     "-3 Stack fuera de foco"
    ],
    "idioma": "es",
-   "estado": ""
-  },
-  {
-   "id": "remoteok:1139217",
-   "fuente": "RemoteOK",
-   "titulo": "Senior Engineering Manager",
-   "empresa": "Nectar",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-engineering-manager-nectar-1139217",
-   "ubicacion": "Palo Alto",
-   "salario": "USD 250.000 - 300.000/año",
-   "publicado": "2026-12-18",
-   "descripcion": "About Us We're living through a fundamental shift in how people discover, evaluate, and purchase products. The next generation doesn't respond to traditional marketing -- they build relationships with brands through authentic social interactions, seek recommendations from communities they trust, and expect personalized experiences that feel human, not corporate. At Nectar, we're building the AI-native social operating system that enables this new era of commerce. We believe every social interaction should deepen the relationship between brands and their communities while creating genuine value for both sides. Founded by ex-Meta product and engineering leaders, we've raised over $30M in total capital from investors including GV and True Ventures. We work with brands like Oura Health, Caraway, e.l.f. Cosmetics, Kosas, OLIPOP, and many more. We're building the future of social commerce -- where community, conversation, and commerce converge. The Role We are looking for a senior engineering leader who operates with a strong product mindset to lead, support, and scale our core engineering teams. Our engineering organization includes groups focused on customer-facing product development. In this role, you will manage software engineers and tech leads building high-throughput systems that ingest large volumes of social data, run real-time AI agents, and deliver insights through analytics and automation. This is a senior management role that bridges technical execution, team development, and product strategy. You will be responsible for fostering a high-performing engineering culture, driving delivery excellence, and helping guide your teams as our engineering organization scales from ~50 people into our next phase of growth. What You'll Be Doing Team Leadership & People Management: Directly manage, mentor, and grow a team of Software Engineers and Tech Leads. Conduct regular 1:1s, support career progression, and foster an inclusive, high-performance engineering culture. Product & Strategic Execution: Partner closely with Product Managers, Designers, and engineering leadership to translate product roadmaps into executable engineering plans, manage capacity, and ensure predictable project delivery. Technical Quality & Architecture: Oversee technical design and code quality within your teams. Guide architectural trade-off decisions for high-volume real-time data systems and AI agentic workflows without needing to write production code daily. Delivery Excellence & Process: Establish and refine agile practices, sprint planning, and operational processes. Track delivery velocity, system reliability, and code quality metrics to continuously improve team performance. Cross-Functional Collaboration: Work alongside Customer Success and Sales to understand customer pain points and ensure technical initiatives deliver strong business value. Hiring & Team Building: Partner with Talent Acquisition to recruit, interview, and onboard exceptional engineering talent to expand your teams. What We're Looking For Experience Level: 7+ years of software engineering experience, with 3+ years of direct people management experience leading software engineering teams. Team Growth & Development: Track record of recruiting, onboarding, and developing high-performing engineers and tech leads. Product & Business Acumen: Ability to align technical execution with product goals, break down complex requirements into milestones, and manage team bandwidth effectively. Technical Background: Solid technical background in software development to meaningfully evaluate architectural designs, guide technical decisions, and hold teams to high engineering standards. Execution & Process: Proven experience improving team delivery cadences, code review practices, and incident response processes in fast-paced environments. Communication: Strong written and verbal communication skills with the ability to bridge technical and non-technical discussions across teams. Bonus Points Domai",
-   "tags": [
-    "exec",
-    "design",
-    "saas",
-    "react",
-    "sys admin",
-    "technical",
-    "customer support",
-    "dev",
-    "marketing",
-    "web dev",
-    "cloud",
-    "typescript"
-   ],
-   "puntaje": 20,
-   "motivos": [
-    "+3 React",
-    "+2 TypeScript"
-   ],
-   "idioma": "en",
    "estado": ""
   },
   {
@@ -1225,6 +1167,26 @@
    "estado": ""
   },
   {
+   "id": "getonboard:desenvolvedor-a-frontend-react-performance-cencosud-dsac-chile-sao-paulo",
+   "fuente": "GetOnBoard",
+   "titulo": "Desenvolvedor(a) Front-end React (Performance)",
+   "empresa": "DSAC Chile",
+   "url": "https://www.getonbrd.com/jobs/desenvolvedor-a-frontend-react-performance-cencosud-dsac-chile-sao-paulo",
+   "ubicacion": "Brasil (hybrid)",
+   "salario": "",
+   "publicado": "2026-12-22",
+   "descripcion": "Buscamos um(a) Desenvolvedor(a) Frontend com perfil semi senior , com experiência sólida em aplicações web em produção e foco em performance. Experiência em desenvolvimento frontend com React e TypeScript em projetos reais. Domínio de JavaScript moderno, HTML e CSS . Consumo de APIs REST e integração com serviços externos. Uso de Git no fluxo de desenvolvimento e colaboração. Capacidade de trabalhar em conjunto com design, produto e backend para transformar requisitos em entregas. Compromisso com qualidade: atenção a detalhes, organização e postura profissional em code reviews. Valorizamos pessoas que cuidam de métricas, entendem impacto para o usuário e conseguem propor melhorias com base em dados. Na Cencosud, você vai fazer parte de um projeto de e-commerce de longo prazo e atuar diretamente na evolução das experiências web com foco em performance. Desenvolver e manter componentes e telas usando React e TypeScript . Melhorar continuamente a performance do site: tempo de carregamento , renderização e Core Web Vitals . Trabalhar em parceria com design , backend e produto para levar funcionalidades com qualidade para a produção. Executar code reviews e propor boas práticas de engenharia. Garantir consistência técnica e evoluir a base de front-end com atenção a escalabilidade e manutenção. Nosso objetivo é que a experiência do usuário seja rápida, estável e confiável, mantendo um padrão alto de qualidade no código e na entrega. Experiência com otimização de performance web , usando Lighthouse e análise de Core Web Vitals . Conhecimento de estratégias como code splitting e lazy loading . Experiência com Next.js ou renderização no servidor . Experiência em e-commerce e/ou SEO técnico . Experiência com NestJS (desejável, como diferencial de ecossistema). Modelo híbrido em São Paulo. Contratação como prestação de serviços (PJ) com a DSAC, com pagamento em USD. O início é na primeira semana de janeiro. Ao se candidatar, informe sua disponibilidade e sua pretensão mensal em USD.",
+   "tags": [],
+   "puntaje": 12,
+   "motivos": [
+    "+3 React",
+    "+2 TypeScript",
+    "-2 Híbrido"
+   ],
+   "idioma": "es",
+   "estado": ""
+  },
+  {
    "id": "getonboard:software-engineer-grupo-lagos-santiago-543b",
    "fuente": "GetOnBoard",
    "titulo": "Software Engineer (6 Meses)",
@@ -1331,6 +1293,24 @@
     "+2 Remoto"
    ],
    "idioma": "en",
+   "estado": ""
+  },
+  {
+   "id": "getonboard:semi-senior-java-python-developer-23people-remote-c0cf",
+   "fuente": "GetOnBoard",
+   "titulo": "Semi Senior Java/Python Developer",
+   "empresa": "23people",
+   "url": "https://www.getonbrd.com/jobs/semi-senior-java-python-developer-23people-remote-c0cf",
+   "ubicacion": "Remote (remote_local)",
+   "salario": "2.000 - 2.200",
+   "publicado": "2026-12-23",
+   "descripcion": "Experiencia en desarrollo de software con Python . Experiencia en desarrollo de software con Java . Conocimientos y experiencia en desarrollo e implementación de funcionalidades. Capacidad para identificar, analizar y resolver bugs.. Autonomía, pensamiento analítico, comunicación efectiva y trabajo en equipo. Te integrarás al equipo Datafabric, participando en el desarrollo y evolución de productos tecnológicos en la nube. Entre tus principales responsabilidades estarán: Desarrollar e implementar nuevas funcionalidades para productos en la nube. Participar en la estandarización y mejora de productos. Revisar, identificar y resolver bugs. Colaborar con el equipo en la evolución y optimización de las soluciones tecnológicas. Conocimientos o experiencia trabajando con GCP (Google Cloud Platform) Seguro complementario : Seguro de salud, vida y dental, para que estés protegido. Curso de inglés : En nuestro programa de formación en el idioma, ofrecemos dos modalidades para adaptarnos a tus necesidades y objetivos, con profesores nativos. Reembolso de certificaciones internacionales : Apoyamos el crecimiento profesional, por lo que te reembolsamos el costo de un examen de certificación internacional que quieras realizar. Bono de vacaciones : Recibe una compensación económica por cada semana de vacaciones que tomes. Aguinaldos en fiestas patrias y Navidad : Un bono en septiembre y en diciembre, para que la pases bien con tu familia. Día libre de cumpleaños : Puedes tomarlo el día previo, el mismo día, o el posterior a tu cumpleaños. Mejora tu espacio de trabajo: Te reembolsamos parte del costo de equipar tu home office para que trabajes cómodo y a gusto. Betterfly: App de bienestar que premia tus hábitos saludables con telemedicina, psicología y nutrición, sin costo.",
+   "tags": [],
+   "puntaje": 8,
+   "motivos": [
+    "+2 Remoto"
+   ],
+   "idioma": "es",
    "estado": ""
   },
   {
@@ -1496,7 +1476,7 @@
    "ubicacion": "US Only",
    "salario": "",
    "publicado": "2026-12-20",
-   "descripcion": "We are looking for a Senior Software Engineer to become part of our storage management plane team. The management plane is a web-based application crafted to provide our storage customers the capabilities to handle and supervise our distributed storage infrastructure. Our team is continually dedicated to acquiring and implementing ground breaking technologies to overcome obstacles and innovate solutions for improving our ability to handle large clusters of machines efficiently. What You Will Be Doing: Maintain and develop Kubernetes operators and our Container Storage Interface (CSI) plugin. Develop a web-based solution that manages, operates and monitors our distributed storage. Work closely with other teams to define and implement new APIs. What We Need to See: B.Sc., M.Sc. or Ph.D. in Computer Science, or related discipline, or equivalent experience. 8+ years of experience in web development ( both client and server ) Proven experience with Kubernetes (K8s), including developing or maintaining operators and/or CSI plugins. Experience scripting with Python, Bash or similar. Experience with nodejs is a must At least 5 years of experience working in a Linux OS environment Youâre smart and a quick learner You do what it takes to get the job done Passionate about coding and big challenges Ways to stand out from the crowd: NodeJS for the server side: dominant modules are async & express . Kafka, MongoDB, K8s JavaScript frameworks: React, jQuery, c3j HTML5, CSS3, Bootstrap and Websockets; Scripting ( Python and Bash) as well as Git and Linux NVIDIA has continuously reinvented itself over two decades. NVIDIAâs invention of the GPU in 1999 sparked the growth of the PC gaming market, redefined modern computer graphics, and revolutionized parallel computing. More recently, GPU deep learning ignited modern AI â the next era of computing â with the GPU acting as the brain of computers, robots, and self-driving cars that can perceive and understand the world. This is our lifeâs work â to amplify human imagination and intelligence. With highly competitive salaries and a comprehensive benefits package, NVIDIA is widely considered to be one of the technology worldâs most desirable employers. We have some of the most brilliant and talented people in the world working for us and, due to extraordinary growth, our elite engineering teams are fast-growing fast. If you're a creative and autonomous manager with a sincere real passion for technology, we want to hear from you. Your base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary ranges for this position are: 187,500 USD â 364,000 USD for Level 4; and 232,500 USD â 442,000 USD for Level 5. You will also be eligible for equity and benefits . Applications for this job will be accepted at least until December 19, 2026. This posting is for an existing vacancy.Â NVIDIA uses AI tools in its recruiting processes. NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law. Please mention the word **REVIVAL** and tag RMjAuNTcuMTk4LjE3NQ== when applying to show you read the job post completely (#RMjAuNTcuMTk4LjE3NQ==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "descripcion": "We are looking for a Senior Software Engineer to become part of our storage management plane team. The management plane is a web-based application crafted to provide our storage customers the capabilities to handle and supervise our distributed storage infrastructure. Our team is continually dedicated to acquiring and implementing ground breaking technologies to overcome obstacles and innovate solutions for improving our ability to handle large clusters of machines efficiently. What You Will Be Doing: Maintain and develop Kubernetes operators and our Container Storage Interface (CSI) plugin. Develop a web-based solution that manages, operates and monitors our distributed storage. Work closely with other teams to define and implement new APIs. What We Need to See: B.Sc., M.Sc. or Ph.D. in Computer Science, or related discipline, or equivalent experience. 8+ years of experience in web development ( both client and server ) Proven experience with Kubernetes (K8s), including developing or maintaining operators and/or CSI plugins. Experience scripting with Python, Bash or similar. Experience with nodejs is a must At least 5 years of experience working in a Linux OS environment Youâre smart and a quick learner You do what it takes to get the job done Passionate about coding and big challenges Ways to stand out from the crowd: NodeJS for the server side: dominant modules are async & express . Kafka, MongoDB, K8s JavaScript frameworks: React, jQuery, c3j HTML5, CSS3, Bootstrap and Websockets; Scripting ( Python and Bash) as well as Git and Linux NVIDIA has continuously reinvented itself over two decades. NVIDIAâs invention of the GPU in 1999 sparked the growth of the PC gaming market, redefined modern computer graphics, and revolutionized parallel computing. More recently, GPU deep learning ignited modern AI â the next era of computing â with the GPU acting as the brain of computers, robots, and self-driving cars that can perceive and understand the world. This is our lifeâs work â to amplify human imagination and intelligence. With highly competitive salaries and a comprehensive benefits package, NVIDIA is widely considered to be one of the technology worldâs most desirable employers. We have some of the most brilliant and talented people in the world working for us and, due to extraordinary growth, our elite engineering teams are fast-growing fast. If you're a creative and autonomous manager with a sincere real passion for technology, we want to hear from you. Your base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary ranges for this position are: 187,500 USD â 364,000 USD for Level 4; and 232,500 USD â 442,000 USD for Level 5. You will also be eligible for equity and benefits . Applications for this job will be accepted at least until December 19, 2026. This posting is for an existing vacancy.Â NVIDIA uses AI tools in its recruiting processes. NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law. Please mention the word **REVIVAL** and tag RMy40Mi4xNTcuMTIx when applying to show you read the job post completely (#RMy40Mi4xNTcuMTIx). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
    "tags": [
     "programming"
    ],
@@ -1508,27 +1488,6 @@
     "-5 Solo EE.UU."
    ],
    "idioma": "en",
-   "estado": ""
-  },
-  {
-   "id": "getonboard:desarrollador-a-de-software-outliers-capital-santiago",
-   "fuente": "GetOnBoard",
-   "titulo": "Desarrollador(a) de Software",
-   "empresa": "Outliers capital",
-   "url": "https://www.getonbrd.com/jobs/desarrollador-a-de-software-outliers-capital-santiago",
-   "ubicacion": "Chile (hybrid)",
-   "salario": "CLP 1.200 - 1.800",
-   "publicado": "2026-12-16",
-   "descripcion": "Cómo trabajamos: desarrollo AI-native Las herramientas de IA son el flujo de trabajo diario del equipo. Tenemos un toolkit interno de skills y agentes (arquitectura, implementación, revisión de código, testing) y la revisión automática de IA es un gate obligatorio antes de integrar cambios. Evaluamos qué tan bien diriges estas herramientas y qué tan riguroso eres verificando lo que producen. Todo cambio pasa por revisión adversaria y validaciones automáticas, sin importar quién lo escribió. Qué buscamos 1 a 4 años de experiencia desarrollando software, con exposición a productos financieros (mesa de dinero, corredora, banco o fintech de pagos o inversiones). TypeScript y Node.js (el equipo usa NestJS; se aprende, pero esperamos base sólida de Node). SQL y PostgreSQL: consultas, modelamiento y migraciones. Git con flujo de pull requests y participación real en revisión de código. Desarrollo AI-native: dirigir herramientas de IA y verificar con rigor lo que producen. Es requisito, no un plus. Español para trabajar directo con la mesa e inglés técnico de lectura. Robustecer las plataformas: verificación de firma de webhooks de pago, parametrización del acceso a datos, autenticación y autorización de servicios, validación de pertenencia en endpoints y de montos en órdenes y retiros. Desarrollar el blotter de órdenes y transacciones: ingreso manual de operaciones, máquina de estados de la orden, vistas de consulta para la mesa y alertas de órdenes no atendidas. Escribir y mantener pruebas automatizadas, corregir y mejorar el backoffice y las pantallas de operación, sumar reporte de errores y verificación de dependencias a la integración continua, y apoyar despliegues a ambientes de prueba. React y Next.js. Docker, integración continua y despliegue en contenedores. Spot de moneda extranjera, forwards o ciclo de vida de una orden hacia un sistema de ruteo. Modelos de permisos, JWT y proveedores de identidad. WebSockets y comunicación en tiempo real. Integración con APIs de terceros y consumo de webhooks. Contrato indefinido, jornada de 44 horas semanales. Equipo Mac de trabajo desde el día uno. Acceso al cluster de cómputo de la firma cuando tu trabajo lo requiera. Responsabilidad real desde temprano, con revisión adversaria y validaciones automáticas como red de seguridad. Cultura AI-first con toolkit interno de agentes. Equipo chico, sin burocracia. Modalidad híbrida en Vitacura, Santiago.",
-   "tags": [],
-   "puntaje": 8,
-   "motivos": [
-    "+2 TypeScript",
-    "+1 Node",
-    "+1 SQL",
-    "-2 Híbrido"
-   ],
-   "idioma": "es",
    "estado": ""
   },
   {
@@ -1560,26 +1519,6 @@
    "publicado": "2026-12-21",
    "descripcion": "4+ years of server-side Kotlin or Java in production, with Kotlin in recent work (not Android). A real-time or streaming system you built and ran in production: the data rates, the latency target, what broke and how you fixed it. Market data is a strong plus. Deep coroutines/Flow or WebFlux/Reactor, including backpressure and concurrency bugs you have hunted down. Daily, ambitious use of AI agents, with a setup you can show us: rules files, custom agents or skills, MCP servers, hooks, eval loops. LLM engineering you have shipped: tools or MCP servers, evals you designed, and what makes agents fail. A high bar on code quality. You can explain every line you ship, and you reject AI output that is wrong, bloated or untested. The real-time market data pipeline Build and maintain the pipeline from the market data feed to the trader's screen: ingest, normalise, compute the metrics behind every scan, and push results out live. Keep it fast and correct when volume spikes 10x at the open: ordering, backpressure, gaps, halts, late data, recovery. Make it provable: replay recorded market days, load tests, and the latency and correctness numbers we watch in Grafana. Own incidents during market hours, end to end. AI engineering, everywhere Do your daily work through coding agents (Claude Code or similar), and keep raising what you hand them. Build the AI tooling around the pipeline: agents that watch it and explain anomalies, MCP servers that give models safe access to market data, evals that catch a regression before traders do. Work on the backend of our AI features: the in-app assistant's tools and data, model routing, cost. Share what works. Your rules files, agents and skills become the team's. PostgreSQL, Docker and Kubernetes on AWS, Gradle build work. Our stack: Kotlin, Java, Spring WebFlux, Kotlin coroutines, RSocket, PostgreSQL (R2DBC, jOOQ), MongoDB, Testcontainers, Gradle; AWS, Docker, Kubernetes, Prometheus, Grafana, Loki; Claude Code, Claude API, OpenRouter, MCP. Long-term, full time. Paid in USD, monthly, through an independent contractor agreement. Fully remote from anywhere in Latin America, on a small team. You overlap US market hours, 9:00 to 15:00 ET, every trading day: 11:00–17:00 in São Paulo and Buenos Aires, 9:00–15:00 in Bogotá, 8:00–14:00 in Mexico City. English at work: written and async first (Slack, Loom), plus calls. You work with the newest AI tools every day.",
    "tags": [],
-   "puntaje": 8,
-   "motivos": [
-    "+2 Remoto"
-   ],
-   "idioma": "en",
-   "estado": ""
-  },
-  {
-   "id": "remoteok:1139233",
-   "fuente": "RemoteOK",
-   "titulo": "Developer Relations Manager - WDK",
-   "empresa": "Tether Operations Limited",
-   "url": "https://remoteOK.com/remote-jobs/remote-developer-relations-manager-wdk-tether-operations-limited-1139233",
-   "ubicacion": "UK Only",
-   "salario": "",
-   "publicado": "2026-12-18",
-   "descripcion": "Join Tether and Shape the Future of Digital Finance At Tether, weâre not just building products, weâre pioneering a global financial revolution. Our cutting-edge solutions empower businessesâfrom exchanges and wallets to payment processors and ATMsâto seamlessly integrate reserve-backed tokens across blockchains. By harnessing the power of blockchain technology, Tether enables you to store, send, and receive digital tokens instantly, securely, and globally, all at a fraction of the cost. Transparency is the bedrock of everything we do, ensuring trust in every transaction. Innovate with Tether Tether Finance: Our innovative product suite features the worldâs most trusted stablecoin, USDT , relied upon by hundreds of millions worldwide, alongside pioneering digital asset tokenization services. But thatâs just the beginning: Tether Power: Driving sustainable growth, our energy solutions optimize excess power for Bitcoin mining using eco-friendly practices in state-of-the-art, geo-diverse facilities. Tether Data: Fueling breakthroughs in AI and peer-to-peer technology, we reduce infrastructure costs and enhance global communications with cutting-edge solutions like KEET , our flagship app that redefines secure and private data sharing. Tether Education : Democratizing access to top-tier digital learning, we empower individuals to thrive in the digital and gig economies, driving global growth and opportunity. Why Join Us? Our team is a global talent powerhouse, working remotely from every corner of the world. If youâre passionate about making a mark in the fintech space, this is your opportunity to collaborate with some of the brightest minds, pushing boundaries and setting new standards. Weâve grown fast, stayed lean, and secured our place as a leader in the industry. If you have excellent English communication skills and are ready to contribute to the most innovative platform on the planet, Tether is the place for you. Are you ready to be part of the future? About the job The primary goal of the Developer Relations Manager - WDK is to own and drive the go-to-market strategy that positions WDK as the go-to SDK for building multichain wallets, while ensuring seamless collaboration with the product team and key stakeholders. WDK (Wallet Development Kit) is Tetherâs open-source, modular and chain-agnostic toolkit for building self-custodial wallets and blockchain apps. It runs wherever apps run, from Bare and Node.js to React Native, Swift and Kotlin, and powers Tetherâs own products as well as a growing number of partner integrations. Our 2027 north stars are a production-grade kit for every platform, a best-in-class developer experience and a thriving ecosystem.Â Tetherâs open source products also include: QVAC : a platform to sovereign AI on your device, delivering local execution, complete privacy, and total control on your terms. Pears : introduces a revolutionary framework that liberates developers from traditional infrastructure constraints in P2P application development. Responsibilities Developer Relations Strategy & Go-to-Market Build and nurture relationships with developers, partners, and open-source communities. Own and drive the go-to-market strategy to position WDK as the go-to SDK for building multichain wallets, while supporting the adoption and positioning of QVAC and Pears within their respective developer ecosystems. Define and execute the Developer Relations strategy, aligning initiatives with company objectives, product priorities, and business goals across the technology portfolio. Establish KPIs and success metrics to measure developer adoption, engagement, and ecosystem growth. Cross-Functional Collaboration Partner with product, engineering, and marketing leads to align DevRel priorities with the product roadmap and advocate for developer experience improvements. Coordinate DevRelâs role in developer-facing launches, including technical content, demos, and community outreach across op",
-   "tags": [
-    "programming"
-   ],
    "puntaje": 8,
    "motivos": [
     "+2 Remoto"
