@@ -1,5 +1,5 @@
 {
- "corrida": "2026-12-25T17:31:17Z",
+ "corrida": "2026-12-26T16:48:03Z",
  "total": 67,
  "ofertas": [
   {
@@ -915,30 +915,6 @@
    "estado": ""
   },
   {
-   "id": "remotive:2091179",
-   "fuente": "Remotive",
-   "titulo": "WordPress Theme & Plugin Developer",
-   "empresa": "Steward Web Development",
-   "url": "https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179",
-   "ubicacion": "Americas, LATAM, Canada, USA timezones",
-   "salario": "$57K - $67K",
-   "publicado": "2026-11-24",
-   "descripcion": "About the Role We're seeking a talented Fullstack WordPress Developer with strong expertise in custom theme and plugin development. You'll work on WordPress projects, including theme and plugin development, and potentially some Joomla projects (with appropriate support, depending on your familiarity). This is a contract role for full-time work over a 5 month contract. However, you'll work as if you were a full-time employee, participating in team meetings, communicating via Slack, and coordinating with other people on our team. Key Responsibilities Build custom WordPress themes that closely match designs with meticulous attention to detail Develop custom WordPress plugins with clean, well-structured code Take ownership of WordPress projects from concept to completion Refactor and update existing themes and templates Address other occasional full-stack developer tasks as needed for non-WordPress systems and situations (e.g. newsletter development) Provide limited support for clients who have issues or problems (secondary responsibility) Work Hours & Meetings You must be available to participate in meetings between 8:00 AM – 12:00 PM Los Angeles time (UTC-8) Your work hours will be negotiable. However, this is a full-time position, and the condition of this contract work is that you only work on our projects and on a full-time basis. Preference will be given to candidates that can closely align with our US timezone schedule. You have: At least 4 years of experience building custom WordPress themes and plugins Strong front-end development skills with an eye for detail Deep understanding of code organization, patterns, and OOP Strong English communication skills (written and verbal) The ability to work independently and complete objectives without explicit direction The ability to deliver polished work, self-review, and catch bugs before others do. This means that for any front-end development you do, it should be near pixel-perfect in alignment with the design you're working from.",
-   "tags": [
-    "fullstack",
-    "wordpress",
-    "OOP",
-    "themes"
-   ],
-   "puntaje": 20,
-   "motivos": [
-    "+3 Fullstack",
-    "+2 Región accesible"
-   ],
-   "idioma": "en",
-   "estado": ""
-  },
-  {
    "id": "getonboard:software-engineer-full-stack-xintec-santiago",
    "fuente": "GetOnBoard",
    "titulo": "Software Engineer Full-Stack",
@@ -1338,6 +1314,26 @@
    "salario": "",
    "publicado": "2026-12-22",
    "descripcion": "Please Note: 1. If you are a first time user, please create your candidateÂ login account before you apply for a job. (Click Sign In > Create Account) 2. If you already have a Candidate Account, please Sign-In before you apply. Job Description: KEY RESPONSIBILITIES Talent Retention, Onboarding & IC Development Â·Â Â Â Â Â Â Retain & Develop Top Talent: Lead, mentor, and retain high-performing Individual Contributors (ICs), fostering continuous career growth and technical depth across cloud infrastructure and modern application security. Â·Â Â Â Â Â Â Accelerate New-Hire Ramp: Design and execute structured onboarding and technical enablement strategies to reduce the ramp time of newly hired SEs so they reach full productivity faster. Â·Â Â Â Â Â Â Build a World-Class Culture: Apply clear, consistent leadership principles to cultivate a high-performing, accountable, and world-class Technical Sales Organization. Revenue Growth, GTM Strategy & Technical Engagement Â·Â Â Â Â Â Â Drive Revenue Acceleration: Develop and execute targeted GTM initiatives and programs aimed at driving and doubling revenue growth across APJ, with dedicated focus on the India business. Â·Â Â Â Â Â Â Identify Market Opportunities: Assess the regional landscape to uncover primary opportunities for Broadcom to capture incremental growth across enterprise private cloud and secure software supply chain modernization. Â·Â Â Â Â Â Â Lead High-Impact Customer Discovery & POCs: Guide SE teams in engaging customer application, platform, infrastructure, and security teams to evaluate SDLCs, toolchains, release cadences, and open-source dependency exposureâand oversee impactful VMware Cloud Foundation and TrueSource Proofs of Concept (POCs), including validation on customers' own code and repositories. Operational Excellence Â·Â Â Â Â Â Â Run the Business: Establish and manage the day-to-day operational cadence of the SE organization, ensuring predictability, accountability, and alignment with revenue targets. Â·Â Â Â Â Â Â Systems, Tools & Processes: Implement, standardize, and optimize the systems, tools, and processes required to operate a scalable and efficient technical sales function. Cross-Functional & Executive Partnership Â·Â Â Â Â Â Â Sales Leadership Alignment: Partner closely with Sales Leaders to align technical sales coverage, deal strategy, and execution with regional revenue objectives. Â·Â Â Â Â Â Â Executive Planning & Communication: Deliver a clear 30-60-90 day execution plan, articulate a 2â3 year vision for organizational success, and proactively communicate key requirements needed from Broadcom leadership to achieve team goals. TECHNICAL DOMAIN & SOLUTION SKILLS VMware Cloud Foundation (VCF) Â·Â Â Â Â Â Â Private Cloud & SDDC Architecture: Deep understanding of VMware Cloud Foundation as a unified enterprise private cloud platform, including full-stack compute, storage, networking, and security virtualization (vSphere, vSAN, NSX) and cloud operations/automation. Â·Â Â Â Â Â Â Enterprise Cloud Modernization & Value Positioning: Ability to guide SEs in positioning VCF for workload consolidation, hybrid/private cloud transformation, TCO optimization, resiliency, and supporting modern containerized and AI-ready workloads. Â·Â Â Â Â Â Â Executive Technical Credibility: Capable of advising CIOs, CTOs, and enterprise infrastructure architects on multi-year VCF adoption roadmaps, migration strategies, and operationalizing private cloud at scale. Â SDLC & Open-Source Software Supply Chain Â·Â Â Â Â Â Â SDLC & Customer Toolchain Discovery: Ability to lead engagements with customer application, platform, and security teams to understand their software development lifecycle (SDLC), CI/CD toolchains, release cadence, and open-source dependency exposure. Â·Â Â Â Â Â Â TrueSource Demonstrations & Code-Level POCs: Proficiency in positioning, demonstrating, and overseeing POCs for TrueSourceâincluding Spring Enterprise, Trusted Artifacts, and Data Services",
+   "tags": [
+    "devops"
+   ],
+   "puntaje": 8,
+   "motivos": [
+    "+2 Remoto"
+   ],
+   "idioma": "en",
+   "estado": ""
+  },
+  {
+   "id": "remoteok:1139527",
+   "fuente": "RemoteOK",
+   "titulo": "Platform Professional Services Architect (Remote, MEX)",
+   "empresa": "CrowdStrike",
+   "url": "https://remoteOK.com/remote-jobs/remote-platform-professional-services-architect-remote-mex-crowdstrike-1139527",
+   "ubicacion": "North America",
+   "salario": "",
+   "publicado": "2026-12-25",
+   "descripcion": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a mission-driven company leveraging AI to transform the way we work. CrowdStrikers drive their careers through flexibility and autonomy while also being expected to contribute to a culture of responsible AI adoption, experimentation, and innovation. We use an AI-first mindset as a force multiplier to proactively and continuously accelerate execution, build expertise, uncover insights, and solve complex problems. Weâre always looking to add talented CrowdStrikers to the team who have limitless passion, a relentless focus on innovation and a fanatical commitment to our customers, our community and each other. Ready to join a mission that matters? The future of cybersecurity starts with you. About the Role: CrowdStrike Services is seeking a hands-on Platform Architect to help customers and delivery teams design, implement, and optimize modern security operations capabilities. This role brings together SIEM architecture, security telemetry and observability, and automationâincluding AI-enabled capabilities such as Falcon Guardian where they fit customer needs. Youâll help Platform Professional Services deliver consistent, scalable outcomes by turning customer and field experience into practical architectures, implementation guidance, and repeatable best practices. Youâll partner across Services, Product, and Engineering, and enable consultants and partners to apply those practices in complex environments. What Youâll Do: Design the reference architectures and consult on critical strategic projects to build scalable SIEM and security operations solutions, covering detection, investigation, response, and security data engineering. Design and improve telemetry pipelines and observability practices, including data collection, normalization, enrichment, validation, governance, and fault detection. Advise on deploying, configuring, tuning, and optimizing CrowdStrike platform capabilities, including NG-SIEM and relevant Falcon Guardian, Falcon Fusion, and Foundry capabilities. Integrate SIEM, observability, and automation workflows with customer security tools, cloud platforms, identity systems, and broader technology ecosystems. Develop scripts, API-based integrations, playbooks, and workflow patterns that improve security operations while applying appropriate human oversight and operational controls. Create and maintain reusable reference architectures, implementation guidance, playbooks, and delivery best practices; manage their review, publication, versioning, and lifecycle. Partner with delivery consultants and managers on complex customer challenges, troubleshooting, escalations, and performance bottlenecks. Work with Services, Product, and Engineering to translate customer and field insights into improved platform outcomes, service approaches, and consultant enablement. Deliver technical enablement, workshops, and customer-facing materials for consultants, partners/subcontractors, and other stakeholders. Help assess adoption of best practices and use the findings to improve delivery methodology and enablement. Maintain awareness of evolving CrowdStrike platform capabilities, security threats, SIEM and observability technologies, and industry practices. What Youâll Need: Bachelorâs degree in Computer Science, Information Technology, Computer Engineering, or a related discipline, or equivalent practical experience. 8+ years of exper",
    "tags": [
     "devops"
    ],
