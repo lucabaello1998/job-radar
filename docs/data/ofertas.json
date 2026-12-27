@@ -1,6 +1,6 @@
 {
- "corrida": "2026-12-26T16:48:03Z",
- "total": 67,
+ "corrida": "2026-12-27T17:17:50Z",
+ "total": 68,
  "ofertas": [
   {
    "id": "remotive:2091138",
@@ -276,6 +276,41 @@
     "+1 SQL",
     "+2 Remoto",
     "+2 Región accesible"
+   ],
+   "idioma": "en",
+   "estado": ""
+  },
+  {
+   "id": "remoteok:1139530",
+   "fuente": "RemoteOK",
+   "titulo": "Full Stack Software Engineer",
+   "empresa": "SkyCell AG",
+   "url": "https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530",
+   "ubicacion": "Remoto",
+   "salario": "",
+   "publicado": "2026-12-26",
+   "descripcion": "Software is not just vital but a strategic cornerstone of our operations. We're looking for a Full-Stack Software Engineer (Java/TypeScript) to build the software our customers rely on - from pharma cold-chain visibility that helps temperature-sensitive medicines move safely around the world, to ULD tracking for airlines. You'll own features from refinement to production, across backend and frontend, in a regulated environment where quality and reliability matter. ð Location: We are open to candidates based anywhere within Poland, Spain and Romania, with remote full working available within these countries . Founded in Switzerland in 2012, SkyCell is transforming global pharmaceutical supply chains through a combination of advanced temperature-controlled containers, IoT connectivity, and digital solutions. Our integrated product ecosystem helps leading pharmaceutical companies reduce risk, improve operational efficiency, and ensure the safe delivery of life-saving medicines worldwide. Today, SkyCell operates at the intersection of hardware, software, data, and logistics - combining Swiss engineering excellence with a growing digital platform to shape the future of connected pharma supply chains. Why SkyCell? ð± Purpose-Driven Work: Make a real difference by contributing to a more sustainable future in global logistics and healthcare. ð Innovation at Heart: Work with cutting-edge technology and be at the forefront of supply chain innovation. ð Stronger together: Join a supportive team of talented individuals from over 40 countries, where we work together every step of the way. ð¡ Growth Opportunities: We believe in investing in our people â continuous learning and development are key pillars of SkyCell. ð Award-Winning Culture: Join a workplace recognized for its commitment to excellence with a âGreat Place to workâ award, as well as a Platinum Ecovadis rating highlighting our sustainability and employee well-being. What You'll Do: You'll work closely with Product Managers, QA and designers, owning features across our Java/Quarkus backend and TypeScript/React frontend. Our customers are pharmaceutical companies, so our software is built to GxP standards: security, testing and documentation are part of everyday work. You will: Own features end to end, from refinement to production: backend (Java, Quarkus), frontend (TypeScript, React) and the API contract between them Design and evolve REST APIs and event-driven integrations (Kafka), with clear contracts, validation, error codes and backward compatibility Clarify requirements with Product Owners and QA, spotting gaps and edge cases early and proposing solutions with clear reasoning Build UI that matches designs, with attention to UX, accessibility and internationalisation Write secure, clean and maintainable code, and review colleagues' code quickly and constructively Develop and maintain automated tests (unit, integration, Gherkin, Playwright) Keep technical documentation for new and existing systems up to date Build and maintain AI-powered features (LLM integration, model versioning, evaluation) in a GxP-regulated context Make sure our software meets regulatory standards such as FDA 21 CFR Part 11 and EU GMP Annex 11 Monitor, troubleshoot and improve performance and reliability in production, along with the services, tools and processes around them What You'll Bring: Professional experience building and running software in production, on both backend and frontend Strong Java and TypeScript, with hands-on experience of Quarkus or Spring, and React Solid PostgreSQL/SQL skills, including query optimisation and migrations Experience with Domain-Driven Design or similar architectural patterns Secure coding in practice, including authentication and authorisation (OAuth2/OIDC, role-based access) Good testing habits and experience with CI/CD, such as GitHub Actions and Docker Everyday use of AI coding assistants, with the judgement to review and verify what they ",
+   "tags": [
+    "full stack",
+    "dev",
+    "design",
+    "react",
+    "front end",
+    "infosec",
+    "docker",
+    "technical",
+    "customer support",
+    "testing",
+    "marketing",
+    "quality assurance"
+   ],
+   "puntaje": 44,
+   "motivos": [
+    "+3 React",
+    "+2 TypeScript",
+    "+3 Fullstack",
+    "+1 Contenedores",
+    "+2 Remoto"
    ],
    "idioma": "en",
    "estado": ""
